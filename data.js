@@ -14063,6 +14063,36 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 4.2
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "calories": 977,
+   "protein_g": 82,
+   "carbs_g": 98.3,
+   "fat_g": 31.5,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Orgain Organic Vegan Protein Powder (Plant-Based), 2 scoops (46g) + Matcha powder, 8g, mixed w/ water",
+     "calories": 177,
+     "protein_g": 21,
+     "carbs_g": 20.3,
+     "fat_g": 4.5,
+     "fiber_g": 9.7,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "White meat turkey 154g + turkey gravy 111g + white rice 154g cooked + Grandma's mayo-sugar macaroni salad 126g (leftovers)",
+     "calories": 800,
+     "protein_g": 61,
+     "carbs_g": 78,
+     "fat_g": 27,
+     "fiber_g": 2.5,
+     "confidence": "medium"
+    }
+   ],
+   "fiber_g": 12.2
   }
  },
  "WEIGHT_HISTORY": [
