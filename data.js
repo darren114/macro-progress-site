@@ -14868,6 +14868,38 @@ window.MACRO_DATA = {
   {
    "date": "2026-11-20",
    "weight_lbs": 164.9
+  },
+  {
+   "date": "2026-11-21",
+   "weight_lbs": 163.1
+  },
+  {
+   "date": "2026-11-22",
+   "weight_lbs": 162.3
+  },
+  {
+   "date": "2026-11-23",
+   "weight_lbs": 162.7
+  },
+  {
+   "date": "2026-11-24",
+   "weight_lbs": 162.5
+  },
+  {
+   "date": "2026-11-25",
+   "weight_lbs": 162.3
+  },
+  {
+   "date": "2026-11-26",
+   "weight_lbs": 163.1
+  },
+  {
+   "date": "2026-11-27",
+   "weight_lbs": 163.6
+  },
+  {
+   "date": "2026-11-28",
+   "weight_lbs": 164.5
   }
  ],
  "STEPS_HISTORY": [
