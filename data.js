@@ -14183,10 +14183,10 @@ window.MACRO_DATA = {
   },
   "2026-11-28": {
    "date": "2026-11-28",
-   "calories": 977,
-   "protein_g": 82,
-   "carbs_g": 98.3,
-   "fat_g": 31.5,
+   "calories": 3299,
+   "protein_g": 167.9,
+   "carbs_g": 372,
+   "fat_g": 127.7,
    "meals": [
     {
      "time": "morning",
@@ -14207,9 +14207,69 @@ window.MACRO_DATA = {
      "fat_g": 27,
      "fiber_g": 2.5,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Original Joe's: sourdough bread ~3 pieces (90g) + butter 14g",
+     "calories": 343,
+     "protein_g": 10,
+     "carbs_g": 47,
+     "fat_g": 12.7,
+     "fiber_g": 2.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Original Joe's: meatball and a half (~100g each, mozzarella-stuffed, marinara)",
+     "calories": 415,
+     "protein_g": 25,
+     "carbs_g": 14,
+     "fat_g": 28,
+     "fiber_g": 1.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Original Joe's: red wine braised short rib (~180g boneless) with mashed potatoes (~150g), glazed carrots, jus, crispy shallots",
+     "calories": 880,
+     "protein_g": 48.5,
+     "carbs_g": 44,
+     "fat_g": 55.5,
+     "fiber_g": 3.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Jameson on the rocks, 3 x 1.5oz (at Original Joe's)",
+     "calories": 291,
+     "protein_g": 0,
+     "carbs_g": 72.8,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Long Weekend bar: 2 Corona (12oz each)",
+     "calories": 296,
+     "protein_g": 2.4,
+     "carbs_g": 71.6,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Long Weekend bar: Jameson on the rocks, 1 x 1.5oz",
+     "calories": 97,
+     "protein_g": 0,
+     "carbs_g": 24.3,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 12.2
+   "fiber_g": 19.7
   }
  },
  "WEIGHT_HISTORY": [
