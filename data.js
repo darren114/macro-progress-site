@@ -14183,10 +14183,10 @@ window.MACRO_DATA = {
   },
   "2026-11-28": {
    "date": "2026-11-28",
-   "calories": 3299,
-   "protein_g": 167.9,
-   "carbs_g": 372,
-   "fat_g": 127.7,
+   "calories": 3416,
+   "protein_g": 171.2,
+   "carbs_g": 387.7,
+   "fat_g": 132.2,
    "meals": [
     {
      "time": "morning",
@@ -14249,6 +14249,16 @@ window.MACRO_DATA = {
      "confidence": "medium"
     },
     {
+     "time": "dinner",
+     "description": "Original Joe's: 1 more piece sourdough (~30g) + a little butter (~5g)",
+     "calories": 117,
+     "protein_g": 3.3,
+     "carbs_g": 15.7,
+     "fat_g": 4.5,
+     "fiber_g": 0.8,
+     "confidence": "low"
+    },
+    {
      "time": "evening",
      "description": "Long Weekend bar: 2 Corona (12oz each)",
      "calories": 296,
@@ -14269,7 +14279,7 @@ window.MACRO_DATA = {
      "confidence": "medium"
     }
    ],
-   "fiber_g": 19.7
+   "fiber_g": 20.5
   }
  },
  "WEIGHT_HISTORY": [
