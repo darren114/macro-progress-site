@@ -14283,10 +14283,10 @@ window.MACRO_DATA = {
   },
   "2026-11-29": {
    "date": "2026-11-29",
-   "calories": 1002,
-   "protein_g": 89.8,
-   "carbs_g": 92.7,
-   "fat_g": 33.4,
+   "calories": 1494,
+   "protein_g": 107.7,
+   "carbs_g": 195.2,
+   "fat_g": 34.9,
    "meals": [
     {
      "time": "morning",
@@ -14317,9 +14317,19 @@ window.MACRO_DATA = {
      "fat_g": 9.4,
      "fiber_g": 2.7,
      "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Kix cereal 59g + Fairlife fat-free milk 249g + True Nutrition HBCD dextrin 35g + manuka honey 16g",
+     "calories": 492,
+     "protein_g": 17.9,
+     "carbs_g": 102.5,
+     "fat_g": 1.5,
+     "fiber_g": 4.4,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 14.2
+   "fiber_g": 18.6
   }
  },
  "WEIGHT_HISTORY": [
