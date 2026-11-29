@@ -14013,10 +14013,10 @@ window.MACRO_DATA = {
   },
   "2026-11-27": {
    "date": "2026-11-27",
-   "calories": 1252,
-   "protein_g": 92.3,
-   "carbs_g": 93.8,
-   "fat_g": 56.3,
+   "calories": 4293,
+   "protein_g": 202.7,
+   "carbs_g": 459.7,
+   "fat_g": 185.5,
    "meals": [
     {
      "time": "lunch",
@@ -14067,9 +14067,119 @@ window.MACRO_DATA = {
      "fat_g": 19,
      "fiber_g": 0,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Jollibee Chickenjoy: 2 drumsticks + 1 thigh",
+     "calories": 820,
+     "protein_g": 67,
+     "carbs_g": 11,
+     "fat_g": 56,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Jollibee spaghetti, 100g (per Darren)",
+     "calories": 148,
+     "protein_g": 5.6,
+     "carbs_g": 18.5,
+     "fat_g": 5.6,
+     "fiber_g": 1,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Jollibee mashed potatoes with gravy, 2 spoonfuls (~1 regular, 170g)",
+     "calories": 170,
+     "protein_g": 3,
+     "carbs_g": 33,
+     "fat_g": 4.5,
+     "fiber_g": 2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Extra gravy on chicken, 3 spoonfuls (~90g)",
+     "calories": 45,
+     "protein_g": 1,
+     "carbs_g": 6,
+     "fat_g": 1.5,
+     "fiber_g": 0.2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Homemade green beans + choy sum, ~260g with a little oil",
+     "calories": 140,
+     "protein_g": 5,
+     "carbs_g": 12,
+     "fat_g": 10,
+     "fiber_g": 6.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Hot apple cider 8oz + 1.5oz Japanese whiskey",
+     "calories": 226,
+     "protein_g": 0,
+     "carbs_g": 56.5,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Red wine, 4 glasses x 5oz (Clif Family Kit's Killer Cab)",
+     "calories": 500,
+     "protein_g": 0,
+     "carbs_g": 125,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Ceviche (tilapia, shrimp, avocado, tomato, red onion, cucumber, lime) ~150g + tortilla chips ~45g",
+     "calories": 380,
+     "protein_g": 18,
+     "carbs_g": 36,
+     "fat_g": 19,
+     "fiber_g": 6.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Egg custard pie (dan tat), 1 slice 100g",
+     "calories": 260,
+     "protein_g": 5,
+     "carbs_g": 28,
+     "fat_g": 14,
+     "fiber_g": 0.3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Lady M matcha crepe cake, half slice 45g",
+     "calories": 122,
+     "protein_g": 1.8,
+     "carbs_g": 9.9,
+     "fat_g": 8.1,
+     "fiber_g": 0.3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Pumpkin pie, 1 slice ~100g (Thanksgiving leftover from Veeva)",
+     "calories": 230,
+     "protein_g": 4,
+     "carbs_g": 30,
+     "fat_g": 10.5,
+     "fiber_g": 1.3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 4.2
+   "fiber_g": 22.3
   },
   "2026-11-28": {
    "date": "2026-11-28",
