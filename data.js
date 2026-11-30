@@ -17884,6 +17884,14 @@ window.MACRO_DATA = {
    "reps": 12,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Back Squat",
+   "weight_lbs": 165,
+   "reps": 11,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
