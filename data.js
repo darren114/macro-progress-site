@@ -14283,10 +14283,10 @@ window.MACRO_DATA = {
   },
   "2026-11-29": {
    "date": "2026-11-29",
-   "calories": 2756,
-   "protein_g": 185.2,
-   "carbs_g": 352.9,
-   "fat_g": 71.1,
+   "calories": 2850,
+   "protein_g": 186.5,
+   "carbs_g": 367.7,
+   "fat_g": 74.5,
    "meals": [
     {
      "time": "morning",
@@ -14407,6 +14407,16 @@ window.MACRO_DATA = {
      "fat_g": 0.4,
      "fiber_g": 0.6,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Trader Joe's O' Nog non-dairy oat beverage, 161g",
+     "calories": 94,
+     "protein_g": 1.3,
+     "carbs_g": 14.8,
+     "fat_g": 3.4,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
    "fiber_g": 25.8
