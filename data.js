@@ -14283,10 +14283,10 @@ window.MACRO_DATA = {
   },
   "2026-11-29": {
    "date": "2026-11-29",
-   "calories": 1494,
-   "protein_g": 107.7,
-   "carbs_g": 195.2,
-   "fat_g": 34.9,
+   "calories": 2801,
+   "protein_g": 185.2,
+   "carbs_g": 352.9,
+   "fat_g": 76.1,
    "meals": [
     {
      "time": "morning",
@@ -14327,9 +14327,89 @@ window.MACRO_DATA = {
      "fat_g": 1.5,
      "fiber_g": 4.4,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Chili wontons x4 (pork, chili oil, sesame, scallion)",
+     "calories": 300,
+     "protein_g": 14,
+     "carbs_g": 28,
+     "fat_g": 15,
+     "fiber_g": 1.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Fish fillet knife-cut noodle soup (photo 3): 75g noodles + 75g broth + ~30g fish + pickled greens",
+     "calories": 150,
+     "protein_g": 10,
+     "carbs_g": 23,
+     "fat_g": 1.5,
+     "fiber_g": 1,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Fish knife-cut noodle soup (photo 5): 100g noodles + 50g broth",
+     "calories": 148,
+     "protein_g": 5,
+     "carbs_g": 29.5,
+     "fat_g": 1.3,
+     "fiber_g": 1.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Spicy beef rib noodle soup (photo 6): 100g hand-pulled noodles + 1/2 hard boiled egg + 100g broth + bok choy",
+     "calories": 219,
+     "protein_g": 10.7,
+     "carbs_g": 31.5,
+     "fat_g": 6.5,
+     "fiber_g": 1.7,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Braised beef rib meat 50g (small bit of bone attached)",
+     "calories": 130,
+     "protein_g": 12,
+     "carbs_g": 1,
+     "fat_g": 8.5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Braised beef rib meat 35g",
+     "calories": 90,
+     "protein_g": 8.5,
+     "carbs_g": 0.7,
+     "fat_g": 6,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Fish fillet noodle soup (photo 9): 50g fish + 100g noodles + 50g broth",
+     "calories": 200,
+     "protein_g": 15,
+     "carbs_g": 29.5,
+     "fat_g": 2,
+     "fiber_g": 1.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Knife-cut noodles 50g (fish noodle dish)",
+     "calories": 70,
+     "protein_g": 2.3,
+     "carbs_g": 14.5,
+     "fat_g": 0.4,
+     "fiber_g": 0.6,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 18.6
+   "fiber_g": 25.8
   }
  },
  "WEIGHT_HISTORY": [
