@@ -14283,10 +14283,10 @@ window.MACRO_DATA = {
   },
   "2026-11-29": {
    "date": "2026-11-29",
-   "calories": 2801,
+   "calories": 2756,
    "protein_g": 185.2,
    "carbs_g": 352.9,
-   "fat_g": 76.1,
+   "fat_g": 71.1,
    "meals": [
     {
      "time": "morning",
@@ -14331,10 +14331,10 @@ window.MACRO_DATA = {
     {
      "time": "dinner",
      "description": "Chili wontons x4 (pork, chili oil, sesame, scallion)",
-     "calories": 300,
+     "calories": 255,
      "protein_g": 14,
      "carbs_g": 28,
-     "fat_g": 15,
+     "fat_g": 10,
      "fiber_g": 1.5,
      "confidence": "low"
     },
