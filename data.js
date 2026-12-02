@@ -14433,10 +14433,10 @@ window.MACRO_DATA = {
   },
   "2026-11-30": {
    "date": "2026-11-30",
-   "calories": 1370,
-   "protein_g": 83.3,
-   "carbs_g": 185.8,
-   "fat_g": 34.3,
+   "calories": 2670,
+   "protein_g": 145.3,
+   "carbs_g": 340.3,
+   "fat_g": 80.8,
    "meals": [
     {
      "time": "morning",
@@ -14477,16 +14477,36 @@ window.MACRO_DATA = {
      "fat_g": 29.8,
      "fiber_g": 5.8,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Stick & Steam Millbrae Hainanese chicken rice: chicken-fat rice 194g, poached chicken w/ skin 206g (minus ~20g wing bone), fried shallot garnish ~10g, cabbage 134g, dark soy sauce half cup (~30mL)",
+     "calories": 900,
+     "protein_g": 55,
+     "carbs_g": 79.5,
+     "fat_g": 38.5,
+     "fiber_g": 4.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "UMe Tea Oat Burst Sticky Rice Yogurt drink (regular, 30% sugar, 1 oat popping boba, 1 yogurt)",
+     "calories": 400,
+     "protein_g": 7,
+     "carbs_g": 75,
+     "fat_g": 8,
+     "fiber_g": 3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 15.5
+   "fiber_g": 23
   },
   "2026-12-01": {
    "date": "2026-12-01",
-   "calories": 177,
-   "protein_g": 21,
-   "carbs_g": 20.3,
-   "fat_g": 4.5,
+   "calories": 1754,
+   "protein_g": 117.8,
+   "carbs_g": 240.4,
+   "fat_g": 34.7,
    "meals": [
     {
      "time": "afternoon",
@@ -14497,9 +14517,39 @@ window.MACRO_DATA = {
      "fat_g": 4.5,
      "fiber_g": 9.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Kellogg's Corn Pops cereal 49g with Fairlife fat-free milk 243g",
+     "calories": 265,
+     "protein_g": 15.6,
+     "carbs_g": 50.2,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Spaghetti leftovers: 198g cooked Flour + Water spaghetti, 158g white meat turkey (no skin), 185g Rao's Marinara",
+     "calories": 762,
+     "protein_g": 62.2,
+     "carbs_g": 77.9,
+     "fat_g": 19.2,
+     "fiber_g": 4.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Stick & Steam wonton rice-noodle soup: rice noodles 283g, vegetables 29g, shrimp+pork wontons 130g, chicken broth 433g",
+     "calories": 550,
+     "protein_g": 19,
+     "carbs_g": 92,
+     "fat_g": 11,
+     "fiber_g": 2,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 9.7
+   "fiber_g": 16.6
   }
  },
  "WEIGHT_HISTORY": [
