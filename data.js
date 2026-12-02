@@ -14433,10 +14433,10 @@ window.MACRO_DATA = {
   },
   "2026-11-30": {
    "date": "2026-11-30",
-   "calories": 452,
-   "protein_g": 21.5,
-   "carbs_g": 93,
-   "fat_g": 4.5,
+   "calories": 1370,
+   "protein_g": 83.3,
+   "carbs_g": 185.8,
+   "fat_g": 34.3,
    "meals": [
     {
      "time": "morning",
@@ -14467,9 +14467,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Spaghetti leftovers: 235g cooked Flour + Water spaghetti, 158g dark meat turkey (no skin), 228g Rao's Marinara",
+     "calories": 918,
+     "protein_g": 61.8,
+     "carbs_g": 92.8,
+     "fat_g": 29.8,
+     "fiber_g": 5.8,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 9.7
+   "fiber_g": 15.5
   },
   "2026-12-01": {
    "date": "2026-12-01",
