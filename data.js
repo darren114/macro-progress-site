@@ -14560,6 +14560,26 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 16.6
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "calories": 177,
+   "protein_g": 21,
+   "carbs_g": 20.3,
+   "fat_g": 4.5,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Orgain Organic Vegan Protein Powder (Plant-Based), 2 scoops (46g) + Matcha powder, 8g, mixed w/ water",
+     "calories": 177,
+     "protein_g": 21,
+     "carbs_g": 20.3,
+     "fat_g": 4.5,
+     "fiber_g": 9.7,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 9.7
   }
  },
  "WEIGHT_HISTORY": [
