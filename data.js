@@ -18243,6 +18243,14 @@ window.MACRO_DATA = {
    "reps": 12,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-02",
+   "exercise": "Barbell Bent-Over Row",
+   "weight_lbs": 135,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
