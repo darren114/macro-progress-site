@@ -18251,6 +18251,14 @@ window.MACRO_DATA = {
    "reps": 12,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-02",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 6,
+   "sets": 1,
+   "rpe": 9
   }
  ],
  "EXCLUDED_DAYS": [
