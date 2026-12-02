@@ -14433,9 +14433,9 @@ window.MACRO_DATA = {
   },
   "2026-11-30": {
    "date": "2026-11-30",
-   "calories": 177,
-   "protein_g": 21,
-   "carbs_g": 20.3,
+   "calories": 452,
+   "protein_g": 21.5,
+   "carbs_g": 93,
    "fat_g": 4.5,
    "meals": [
     {
@@ -14446,6 +14446,26 @@ window.MACRO_DATA = {
      "carbs_g": 20.3,
      "fat_g": 4.5,
      "fiber_g": 9.7,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "True Nutrition Highly Branched Cyclic Dextrin (HBCD), unflavored, 35g",
+     "calories": 124,
+     "protein_g": 0,
+     "carbs_g": 32.9,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Welch's 100% Concord Grape Juice, 258g",
+     "calories": 151,
+     "protein_g": 0.5,
+     "carbs_g": 39.8,
+     "fat_g": 0,
+     "fiber_g": 0,
      "confidence": "high"
     }
    ],
