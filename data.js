@@ -18315,6 +18315,14 @@ window.MACRO_DATA = {
    "reps": 13,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-02",
+   "exercise": "Rear-Delt Fly",
+   "weight_lbs": 17.5,
+   "reps": 14,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
