@@ -14563,10 +14563,10 @@ window.MACRO_DATA = {
   },
   "2026-12-02": {
    "date": "2026-12-02",
-   "calories": 413,
-   "protein_g": 21,
-   "carbs_g": 81.5,
-   "fat_g": 4.5,
+   "calories": 1136,
+   "protein_g": 68.6,
+   "carbs_g": 157.2,
+   "fat_g": 28.2,
    "meals": [
     {
      "time": "morning",
@@ -14587,9 +14587,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Spaghetti leftovers: 176g cooked Garofalo Organic spaghetti, 129g Mazra rotisserie chicken (no skin), 235g Rao's Marinara",
+     "calories": 723,
+     "protein_g": 47.6,
+     "carbs_g": 75.7,
+     "fat_g": 23.7,
+     "fiber_g": 4.9,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 9.7
+   "fiber_g": 14.6
   }
  },
  "WEIGHT_HISTORY": [
