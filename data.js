@@ -14430,6 +14430,46 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 25.8
+  },
+  "2026-11-30": {
+   "date": "2026-11-30",
+   "calories": 177,
+   "protein_g": 21,
+   "carbs_g": 20.3,
+   "fat_g": 4.5,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Orgain Organic Vegan Protein Powder (Plant-Based), 2 scoops (46g) + Matcha powder, 8g, mixed w/ water",
+     "calories": 177,
+     "protein_g": 21,
+     "carbs_g": 20.3,
+     "fat_g": 4.5,
+     "fiber_g": 9.7,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 9.7
+  },
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "calories": 177,
+   "protein_g": 21,
+   "carbs_g": 20.3,
+   "fat_g": 4.5,
+   "meals": [
+    {
+     "time": "afternoon",
+     "description": "Orgain Organic Vegan Protein Powder (Plant-Based), 2 scoops (46g) + Matcha powder, 8g, mixed w/ water",
+     "calories": 177,
+     "protein_g": 21,
+     "carbs_g": 20.3,
+     "fat_g": 4.5,
+     "fiber_g": 9.7,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 9.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -17890,6 +17930,211 @@ window.MACRO_DATA = {
    "exercise": "Back Squat",
    "weight_lbs": 165,
    "reps": 11,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Back Squat",
+   "weight_lbs": 165,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Back Squat",
+   "weight_lbs": 165,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Barbell RDL",
+   "weight_lbs": 185,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Plank (seconds)",
+   "weight_lbs": 0,
+   "reps": 60,
+   "sets": 1
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Barbell RDL",
+   "weight_lbs": 185,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Plank (seconds)",
+   "weight_lbs": 0,
+   "reps": 60,
+   "sets": 1
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Barbell RDL",
+   "weight_lbs": 185,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Plank (seconds)",
+   "weight_lbs": 0,
+   "reps": 60,
+   "sets": 1
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "DB Step-Up",
+   "weight_lbs": 52.5,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "DB Step-Up",
+   "weight_lbs": 52.5,
+   "reps": 7,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Barbell Hip Thrust",
+   "weight_lbs": 155,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Barbell Hip Thrust",
+   "weight_lbs": 155,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-11-30",
+   "exercise": "Barbell Hip Thrust",
+   "weight_lbs": 155,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Bench Press",
+   "weight_lbs": 145,
+   "reps": 7,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Bench Press",
+   "weight_lbs": 145,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Bench Press",
+   "weight_lbs": 145,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Overhead Press",
+   "weight_lbs": 75,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Overhead Press",
+   "weight_lbs": 95,
+   "reps": 7,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Overhead Press",
+   "weight_lbs": 95,
+   "reps": 7,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 115,
+   "reps": 7,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 115,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 115,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Lateral Raise",
+   "weight_lbs": 17.5,
+   "reps": 15,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Overhead Triceps Extension",
+   "weight_lbs": 40,
+   "reps": 14,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Lateral Raise",
+   "weight_lbs": 20,
+   "reps": 13,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-01",
+   "exercise": "Overhead Triceps Extension",
+   "weight_lbs": 45,
+   "reps": 12,
    "sets": 1,
    "rpe": 10
   }
