@@ -14563,10 +14563,10 @@ window.MACRO_DATA = {
   },
   "2026-12-02": {
    "date": "2026-12-02",
-   "calories": 2081,
-   "protein_g": 138.1,
-   "carbs_g": 211.2,
-   "fat_g": 78.2,
+   "calories": 3436,
+   "protein_g": 233.9,
+   "carbs_g": 380.1,
+   "fat_g": 110.9,
    "meals": [
     {
      "time": "morning",
@@ -14627,9 +14627,39 @@ window.MACRO_DATA = {
      "fat_g": 35,
      "fiber_g": 0,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Yuanbao Jiaozi: Shiitake mushroom & sole fish dumplings, 203g",
+     "calories": 305,
+     "protein_g": 14.1,
+     "carbs_g": 48.4,
+     "fat_g": 6.2,
+     "fiber_g": 2.7,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Yuanbao Jiaozi: pork dumpling x1 (wife's, chili-oil dressed), 32g",
+     "calories": 100,
+     "protein_g": 5,
+     "carbs_g": 10,
+     "fat_g": 5,
+     "fiber_g": 0.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Yuanbao Jiaozi house special beef noodle soup: 362g hand-pulled noodles, 422g beef broth (all drunk), 60g beef slices (28g+32g), 99g brisket cubes (64g + 35g from wife's bowl), 47g bok choy",
+     "calories": 950,
+     "protein_g": 76.7,
+     "carbs_g": 110.5,
+     "fat_g": 21.5,
+     "fiber_g": 5.1,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 15.5
+   "fiber_g": 23.8
   },
   "2026-12-03": {
    "date": "2026-12-03",
