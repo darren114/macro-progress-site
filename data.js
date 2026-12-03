@@ -18477,6 +18477,22 @@ window.MACRO_DATA = {
    "reps": 18,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-03",
+   "exercise": "Barbell Lying Triceps Extension",
+   "weight_lbs": 75,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-03",
+   "exercise": "Push-Up",
+   "weight_lbs": 0,
+   "reps": 14,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
