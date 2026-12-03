@@ -14613,10 +14613,10 @@ window.MACRO_DATA = {
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "calories": 413,
-   "protein_g": 21,
-   "carbs_g": 81.5,
-   "fat_g": 4.5,
+   "calories": 834,
+   "protein_g": 40.4,
+   "carbs_g": 148.2,
+   "fat_g": 13,
    "meals": [
     {
      "time": "morning",
@@ -14637,9 +14637,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Yuanbao Jiaozi: Shiitake mushroom & sole fish dumplings, 280g (~8 pcs)",
+     "calories": 421,
+     "protein_g": 19.4,
+     "carbs_g": 66.7,
+     "fat_g": 8.5,
+     "fiber_g": 3.7,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 9.7
+   "fiber_g": 13.4
   }
  },
  "WEIGHT_HISTORY": [
