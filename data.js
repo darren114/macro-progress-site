@@ -18513,7 +18513,7 @@ window.MACRO_DATA = {
   {
    "date": "2026-12-03",
    "exercise": "Barbell Shrug",
-   "weight_lbs": 175,
+   "weight_lbs": 185,
    "reps": 19,
    "sets": 1,
    "rpe": 10
