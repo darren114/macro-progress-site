@@ -14613,9 +14613,9 @@ window.MACRO_DATA = {
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "calories": 834,
+   "calories": 964,
    "protein_g": 40.4,
-   "carbs_g": 148.2,
+   "carbs_g": 181.2,
    "fat_g": 13,
    "meals": [
     {
@@ -14647,6 +14647,16 @@ window.MACRO_DATA = {
      "fat_g": 8.5,
      "fiber_g": 3.7,
      "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) mixed in water",
+     "calories": 130,
+     "protein_g": 0,
+     "carbs_g": 33,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
    "fiber_g": 13.4
