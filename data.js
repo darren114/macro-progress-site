@@ -14563,10 +14563,10 @@ window.MACRO_DATA = {
   },
   "2026-12-02": {
    "date": "2026-12-02",
-   "calories": 1266,
-   "protein_g": 68.6,
-   "carbs_g": 190.2,
-   "fat_g": 28.2,
+   "calories": 2081,
+   "protein_g": 138.1,
+   "carbs_g": 211.2,
+   "fat_g": 78.2,
    "meals": [
     {
      "time": "morning",
@@ -14607,9 +14607,29 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "CQ Noodles spicy beef rib noodle soup (wife's leftovers): 64g braised beef rib meat + 64g hand-pulled noodles + 110g spicy beef broth",
+     "calories": 300,
+     "protein_g": 21,
+     "carbs_g": 21,
+     "fat_g": 15,
+     "fiber_g": 0.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Leftover Thanksgiving roasted pork spare rib meat, 196g weighed minus 13g fat pulled out and uneaten",
+     "calories": 515,
+     "protein_g": 48.5,
+     "carbs_g": 0,
+     "fat_g": 35,
+     "fiber_g": 0,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 14.6
+   "fiber_g": 15.5
   },
   "2026-12-03": {
    "date": "2026-12-03",
