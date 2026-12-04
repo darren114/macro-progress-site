@@ -14563,10 +14563,10 @@ window.MACRO_DATA = {
   },
   "2026-12-02": {
    "date": "2026-12-02",
-   "calories": 3436,
-   "protein_g": 233.9,
-   "carbs_g": 380.1,
-   "fat_g": 110.9,
+   "calories": 3706,
+   "protein_g": 238.9,
+   "carbs_g": 437.4,
+   "fat_g": 113.4,
    "meals": [
     {
      "time": "morning",
@@ -14657,16 +14657,36 @@ window.MACRO_DATA = {
      "fat_g": 21.5,
      "fiber_g": 5.1,
      "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Sushi roll (non-baked specialty roll, scallop slices + tobiko on top, avocado + other filling), 90g",
+     "calories": 140,
+     "protein_g": 5,
+     "carbs_g": 24.3,
+     "fat_g": 2.5,
+     "fiber_g": 0.7,
+     "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) mixed in water",
+     "calories": 130,
+     "protein_g": 0,
+     "carbs_g": 33,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 23.8
+   "fiber_g": 24.5
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "calories": 964,
-   "protein_g": 40.4,
-   "carbs_g": 181.2,
-   "fat_g": 13,
+   "calories": 1563,
+   "protein_g": 111.7,
+   "carbs_g": 238.3,
+   "fat_g": 20.5,
    "meals": [
     {
      "time": "morning",
@@ -14705,6 +14725,36 @@ window.MACRO_DATA = {
      "protein_g": 0,
      "carbs_g": 33,
      "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Kellogg's Corn Pops cereal, 56g",
+     "calories": 210,
+     "protein_g": 2.8,
+     "carbs_g": 50.4,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Fairlife fat-free ultra-filtered milk, 267g (on Corn Pops)",
+     "calories": 89,
+     "protein_g": 14.5,
+     "carbs_g": 6.7,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Beef jerky (People's Choice, Original), 84g",
+     "calories": 300,
+     "protein_g": 54,
+     "carbs_g": 0,
+     "fat_g": 7.5,
      "fiber_g": 0,
      "confidence": "high"
     }
