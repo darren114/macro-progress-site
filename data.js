@@ -14503,9 +14503,9 @@ window.MACRO_DATA = {
   },
   "2026-12-01": {
    "date": "2026-12-01",
-   "calories": 1997,
-   "protein_g": 120.1,
-   "carbs_g": 286.9,
+   "calories": 2053,
+   "protein_g": 120.9,
+   "carbs_g": 300.4,
    "fat_g": 40.7,
    "meals": [
     {
@@ -14566,6 +14566,16 @@ window.MACRO_DATA = {
      "carbs_g": 13.5,
      "fat_g": 6,
      "fiber_g": 0.8,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Kellogg's Corn Pops cereal, 15g (dry)",
+     "calories": 56,
+     "protein_g": 0.8,
+     "carbs_g": 13.5,
+     "fat_g": 0,
+     "fiber_g": 0,
      "confidence": "high"
     }
    ],
