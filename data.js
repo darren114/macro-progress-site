@@ -14853,10 +14853,10 @@ window.MACRO_DATA = {
   },
   "2026-12-04": {
    "date": "2026-12-04",
-   "calories": 1148,
-   "protein_g": 85.3,
-   "carbs_g": 150.1,
-   "fat_g": 27.3,
+   "calories": 1318,
+   "protein_g": 86.3,
+   "carbs_g": 176.1,
+   "fat_g": 33.3,
    "meals": [
     {
      "time": "morning",
@@ -14927,9 +14927,19 @@ window.MACRO_DATA = {
      "fat_g": 0.3,
      "fiber_g": 0.8,
      "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Daelmans Caramel Stroopwafel, 1 wafel (39g)",
+     "calories": 170,
+     "protein_g": 1,
+     "carbs_g": 26,
+     "fat_g": 6,
+     "fiber_g": 0.5,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 12.7
+   "fiber_g": 13.2
   }
  },
  "WEIGHT_HISTORY": [
