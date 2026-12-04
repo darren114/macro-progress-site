@@ -15082,6 +15082,11 @@ window.MACRO_DATA = {
    "date": "2026-11-28",
    "week": 28,
    "weight_lbs": 163
+  },
+  {
+   "date": "2026-12-04",
+   "week": 29,
+   "weight_lbs": 163.6
   }
  ],
  "WEIGHT_DAILY": [
