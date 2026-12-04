@@ -14850,6 +14850,86 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 18.4
+  },
+  "2026-12-04": {
+   "date": "2026-12-04",
+   "calories": 1060,
+   "protein_g": 88.5,
+   "carbs_g": 150.1,
+   "fat_g": 16.1,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Orgain Organic Vegan Protein Powder (Plant-Based), 2 scoops (46g) + Matcha powder, 8g, mixed w/ water",
+     "calories": 177,
+     "protein_g": 21,
+     "carbs_g": 20.3,
+     "fat_g": 4.5,
+     "fiber_g": 9.7,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 32g, mixed in water",
+     "calories": 243,
+     "protein_g": 0,
+     "carbs_g": 63.1,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Kellogg's Corn Pops cereal, 53g",
+     "calories": 199,
+     "protein_g": 2.7,
+     "carbs_g": 47.7,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Fairlife fat-free ultra-filtered milk, 258g (on Corn Pops)",
+     "calories": 86,
+     "protein_g": 14,
+     "carbs_g": 6.5,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Leftover Thanksgiving roasted pork, 195g weighed minus 35g bone = 160g",
+     "calories": 272,
+     "protein_g": 48,
+     "carbs_g": 0,
+     "fat_g": 8.8,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Green beans in creamy dressing, 78g",
+     "calories": 55,
+     "protein_g": 2.2,
+     "carbs_g": 6.5,
+     "fat_g": 2.5,
+     "fiber_g": 2.2,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Braised pearl onions, 45g (84g weighed minus 39g uneaten)",
+     "calories": 28,
+     "protein_g": 0.6,
+     "carbs_g": 6,
+     "fat_g": 0.3,
+     "fiber_g": 0.8,
+     "confidence": "low"
+    }
+   ],
+   "fiber_g": 12.7
   }
  },
  "WEIGHT_HISTORY": [
