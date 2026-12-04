@@ -14683,10 +14683,10 @@ window.MACRO_DATA = {
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "calories": 1563,
-   "protein_g": 111.7,
-   "carbs_g": 238.3,
-   "fat_g": 20.5,
+   "calories": 2029,
+   "protein_g": 128.7,
+   "carbs_g": 317.7,
+   "fat_g": 30.5,
    "meals": [
     {
      "time": "morning",
@@ -14757,9 +14757,39 @@ window.MACRO_DATA = {
      "fat_g": 7.5,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "John's leftover ceviche (white fish, shrimp, avocado, tomato, red onion, cucumber, cilantro, lime), 143g",
+     "calories": 148,
+     "protein_g": 15.9,
+     "carbs_g": 7.4,
+     "fat_g": 6,
+     "fiber_g": 2.2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Tortilla chips with ceviche, 17g",
+     "calories": 82,
+     "protein_g": 1.1,
+     "carbs_g": 10.8,
+     "fat_g": 4,
+     "fiber_g": 0.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 30g, mixed in water",
+     "calories": 236,
+     "protein_g": 0,
+     "carbs_g": 61.2,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 13.4
+   "fiber_g": 16.5
   }
  },
  "WEIGHT_HISTORY": [
