@@ -14503,10 +14503,10 @@ window.MACRO_DATA = {
   },
   "2026-12-01": {
    "date": "2026-12-01",
-   "calories": 1884,
-   "protein_g": 117.8,
-   "carbs_g": 273.4,
-   "fat_g": 34.7,
+   "calories": 1997,
+   "protein_g": 120.1,
+   "carbs_g": 286.9,
+   "fat_g": 40.7,
    "meals": [
     {
      "time": "afternoon",
@@ -14557,9 +14557,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Loacker Quadratini Espresso bite-size cream filled wafer cookies, 6 cookies (~21.75g)",
+     "calories": 113,
+     "protein_g": 2.3,
+     "carbs_g": 13.5,
+     "fat_g": 6,
+     "fiber_g": 0.8,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 16.6
+   "fiber_g": 17.4
   },
   "2026-12-02": {
    "date": "2026-12-02",
