@@ -14683,10 +14683,10 @@ window.MACRO_DATA = {
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "calories": 2381,
-   "protein_g": 190.8,
-   "carbs_g": 317.7,
-   "fat_g": 41.9,
+   "calories": 3071,
+   "protein_g": 201,
+   "carbs_g": 417.6,
+   "fat_g": 69.7,
    "meals": [
     {
      "time": "morning",
@@ -14797,9 +14797,39 @@ window.MACRO_DATA = {
      "fat_g": 11.4,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) mixed in water",
+     "calories": 130,
+     "protein_g": 0,
+     "carbs_g": 33,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Pumpkin pie, 1 slice 126g (Thanksgiving leftover from Veeva)",
+     "calories": 290,
+     "protein_g": 5,
+     "carbs_g": 37.8,
+     "fat_g": 13.2,
+     "fiber_g": 1.6,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Egg custard pie (dan tat), 1 slice 104g (leftover)",
+     "calories": 270,
+     "protein_g": 5.2,
+     "carbs_g": 29.1,
+     "fat_g": 14.6,
+     "fiber_g": 0.3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 16.5
+   "fiber_g": 18.4
   }
  },
  "WEIGHT_HISTORY": [
