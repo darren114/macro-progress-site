@@ -14853,10 +14853,10 @@ window.MACRO_DATA = {
   },
   "2026-12-04": {
    "date": "2026-12-04",
-   "calories": 1060,
-   "protein_g": 88.5,
+   "calories": 1148,
+   "protein_g": 85.3,
    "carbs_g": 150.1,
-   "fat_g": 16.1,
+   "fat_g": 27.3,
    "meals": [
     {
      "time": "morning",
@@ -14901,10 +14901,10 @@ window.MACRO_DATA = {
     {
      "time": "lunch",
      "description": "Leftover Thanksgiving roasted pork, 195g weighed minus 35g bone = 160g",
-     "calories": 272,
-     "protein_g": 48,
+     "calories": 360,
+     "protein_g": 44.8,
      "carbs_g": 0,
-     "fat_g": 8.8,
+     "fat_g": 20,
      "fiber_g": 0,
      "confidence": "medium"
     },
