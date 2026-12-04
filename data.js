@@ -14683,10 +14683,10 @@ window.MACRO_DATA = {
   },
   "2026-12-03": {
    "date": "2026-12-03",
-   "calories": 2029,
-   "protein_g": 128.7,
+   "calories": 2381,
+   "protein_g": 190.8,
    "carbs_g": 317.7,
-   "fat_g": 30.5,
+   "fat_g": 41.9,
    "meals": [
     {
      "time": "morning",
@@ -14787,6 +14787,16 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Roasted/baked boneless pork chops (lean, seasoned crust), 207g cooked",
+     "calories": 352,
+     "protein_g": 62.1,
+     "carbs_g": 0,
+     "fat_g": 11.4,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
    "fiber_g": 16.5
