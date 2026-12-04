@@ -15752,6 +15752,26 @@ window.MACRO_DATA = {
   {
    "date": "2026-11-28",
    "weight_lbs": 164.5
+  },
+  {
+   "date": "2026-11-29",
+   "weight_lbs": 162.7
+  },
+  {
+   "date": "2026-11-30",
+   "weight_lbs": 164.2
+  },
+  {
+   "date": "2026-12-01",
+   "weight_lbs": 162.7
+  },
+  {
+   "date": "2026-12-02",
+   "weight_lbs": 163.6
+  },
+  {
+   "date": "2026-12-04",
+   "weight_lbs": 165.6
   }
  ],
  "STEPS_HISTORY": [
