@@ -14953,10 +14953,10 @@ window.MACRO_DATA = {
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "calories": 382,
-   "protein_g": 22.4,
-   "carbs_g": 69.6,
-   "fat_g": 4.5,
+   "calories": 589,
+   "protein_g": 31.2,
+   "carbs_g": 97.3,
+   "fat_g": 10.1,
    "meals": [
     {
      "time": "morning",
@@ -14977,9 +14977,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 4.2,
      "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Thomas' English Muffin, 1 whole muffin (2 halves, 59g) with scrambled egg 40g",
+     "calories": 207,
+     "protein_g": 8.8,
+     "carbs_g": 27.7,
+     "fat_g": 5.6,
+     "fiber_g": 1,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 13.9
+   "fiber_g": 14.9
   }
  },
  "WEIGHT_HISTORY": [
