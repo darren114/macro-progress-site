@@ -14853,10 +14853,10 @@ window.MACRO_DATA = {
   },
   "2026-12-04": {
    "date": "2026-12-04",
-   "calories": 1938,
-   "protein_g": 159.3,
-   "carbs_g": 176.1,
-   "fat_g": 70.3,
+   "calories": 4156,
+   "protein_g": 280.3,
+   "carbs_g": 421.1,
+   "fat_g": 152.3,
    "meals": [
     {
      "time": "morning",
@@ -14947,9 +14947,89 @@ window.MACRO_DATA = {
      "fat_g": 37,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Champagne, 1 glass (~4.5 oz) at Sushi Sato",
+     "calories": 112,
+     "protein_g": 0,
+     "carbs_g": 28,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi Sato omakase (SF) - opening: Sato Monaka (toro/caviar/uni), mizuma, akamutsu, madai suimono",
+     "calories": 330,
+     "protein_g": 29,
+     "carbs_g": 13,
+     "fat_g": 17.5,
+     "fiber_g": 1.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi Sato omakase - seasonal nigiri: hirame, kan buri, seki aji, ji kinmedai",
+     "calories": 305,
+     "protein_g": 22.5,
+     "carbs_g": 26,
+     "fat_g": 12,
+     "fiber_g": 1,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi Sato omakase - dishes: kinoko nimono (truffle), hotate, zuwai kani",
+     "calories": 200,
+     "protein_g": 19.5,
+     "carbs_g": 12,
+     "fat_g": 7.5,
+     "fiber_g": 1.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi Sato omakase - tuna nigiri: zuke akami, chu-toro, toro",
+     "calories": 277,
+     "protein_g": 19.5,
+     "carbs_g": 20,
+     "fat_g": 13,
+     "fiber_g": 0.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi Sato omakase - Edomae nigiri: masaba, uni, kuruma ebi, anago",
+     "calories": 327,
+     "protein_g": 24,
+     "carbs_g": 32.5,
+     "fat_g": 9.5,
+     "fiber_g": 1,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi Sato omakase - dessert: miso panna cotta with granola and grapefruit, plus ~50g cheesecake (half of ~100g shared slice)",
+     "calories": 350,
+     "protein_g": 6.5,
+     "carbs_g": 34.5,
+     "fat_g": 22.5,
+     "fiber_g": 2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Red wine (burgundy), half of a 750ml bottle (~375ml / 12.7 oz) at Sushi Sato",
+     "calories": 317,
+     "protein_g": 0,
+     "carbs_g": 79,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
     }
    ],
-   "fiber_g": 13.2
+   "fiber_g": 20.7
   },
   "2026-12-05": {
    "date": "2026-12-05",
