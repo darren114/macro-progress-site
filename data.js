@@ -15033,9 +15033,9 @@ window.MACRO_DATA = {
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "calories": 2349,
-   "protein_g": 115.8,
-   "carbs_g": 325.8,
+   "calories": 2479,
+   "protein_g": 116.4,
+   "carbs_g": 356.8,
    "fat_g": 68,
    "meals": [
     {
@@ -15147,9 +15147,19 @@ window.MACRO_DATA = {
      "fat_g": 12.8,
      "fiber_g": 0.5,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Good & Gather Organic Unsweetened Dried Mango, 40g (9 pieces)",
+     "calories": 130,
+     "protein_g": 0.6,
+     "carbs_g": 31,
+     "fat_g": 0,
+     "fiber_g": 0.8,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 25.6
+   "fiber_g": 26.4
   }
  },
  "WEIGHT_HISTORY": [
