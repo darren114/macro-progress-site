@@ -15033,10 +15033,10 @@ window.MACRO_DATA = {
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "calories": 589,
-   "protein_g": 31.2,
-   "carbs_g": 97.3,
-   "fat_g": 10.1,
+   "calories": 1194,
+   "protein_g": 51.2,
+   "carbs_g": 189.3,
+   "fat_g": 27.6,
    "meals": [
     {
      "time": "morning",
@@ -15067,9 +15067,29 @@ window.MACRO_DATA = {
      "fat_g": 5.6,
      "fiber_g": 1,
      "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Sidewalk Juice JJ Tropics (pineapple, apple, carrot, pear), ~16 oz, pure juice",
+     "calories": 220,
+     "protein_g": 2,
+     "carbs_g": 52,
+     "fat_g": 0.5,
+     "fiber_g": 1.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Sidewalk Juice Turkey + Avo sandwich, half (Oven Gold turkey, pepper jack, avocado, lettuce, tomato, onion, Italian dressing, mayo, mustard, toasted bread)",
+     "calories": 385,
+     "protein_g": 18,
+     "carbs_g": 40,
+     "fat_g": 17,
+     "fiber_g": 4,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 14.9
+   "fiber_g": 20.4
   }
  },
  "WEIGHT_HISTORY": [
