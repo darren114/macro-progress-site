@@ -15033,9 +15033,9 @@ window.MACRO_DATA = {
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "calories": 1194,
-   "protein_g": 51.2,
-   "carbs_g": 189.3,
+   "calories": 1430,
+   "protein_g": 52.5,
+   "carbs_g": 249.6,
    "fat_g": 27.6,
    "meals": [
     {
@@ -15087,9 +15087,29 @@ window.MACRO_DATA = {
      "fat_g": 17,
      "fiber_g": 4,
      "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Sun-Maid California raisins, 52g (scale photo)",
+     "calories": 156,
+     "protein_g": 1.3,
+     "carbs_g": 40.3,
+     "fat_g": 0,
+     "fiber_g": 2.6,
+     "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Alpine Spiced Apple Cider instant drink mix, 1 pouch (21g) made with water",
+     "calories": 80,
+     "protein_g": 0,
+     "carbs_g": 20,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 20.4
+   "fiber_g": 23
   }
  },
  "WEIGHT_HISTORY": [
