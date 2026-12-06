@@ -15033,10 +15033,10 @@ window.MACRO_DATA = {
   },
   "2026-12-05": {
    "date": "2026-12-05",
-   "calories": 1430,
-   "protein_g": 52.5,
-   "carbs_g": 249.6,
-   "fat_g": 27.6,
+   "calories": 2349,
+   "protein_g": 115.8,
+   "carbs_g": 325.8,
+   "fat_g": 68,
    "meals": [
     {
      "time": "morning",
@@ -15107,9 +15107,49 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Hana Hawaiian BBQ half plate: BBQ chicken (skin-on thigh), 108g",
+     "calories": 265,
+     "protein_g": 24,
+     "carbs_g": 5.4,
+     "fat_g": 16.7,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Hana Hawaiian BBQ half plate: spicy chicken (skinless thigh), 130g",
+     "calories": 250,
+     "protein_g": 32.5,
+     "carbs_g": 7.8,
+     "fat_g": 10.4,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Hana Hawaiian BBQ half plate: white rice with sauce and a little cabbage, 167g",
+     "calories": 232,
+     "protein_g": 4.5,
+     "carbs_g": 51,
+     "fat_g": 0.5,
+     "fiber_g": 1.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Hana Hawaiian BBQ half plate: macaroni salad, 75g",
+     "calories": 172,
+     "protein_g": 2.3,
+     "carbs_g": 12,
+     "fat_g": 12.8,
+     "fiber_g": 0.5,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 23
+   "fiber_g": 25.6
   }
  },
  "WEIGHT_HISTORY": [
