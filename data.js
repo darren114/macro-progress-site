@@ -15333,9 +15333,9 @@ window.MACRO_DATA = {
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "calories": 1859,
-   "protein_g": 142.4,
-   "carbs_g": 203.4,
+   "calories": 2201,
+   "protein_g": 144.8,
+   "carbs_g": 289.4,
    "fat_g": 57.2,
    "meals": [
     {
@@ -15427,9 +15427,29 @@ window.MACRO_DATA = {
      "fat_g": 4.5,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "afternoon",
+     "description": "Sun-Maid California raisins, 76g (scale photo)",
+     "calories": 228,
+     "protein_g": 1.9,
+     "carbs_g": 58.9,
+     "fat_g": 0,
+     "fiber_g": 3.8,
+     "confidence": "high"
+    },
+    {
+     "time": "afternoon",
+     "description": "Good & Gather Organic Unsweetened Dried Mango, 35g (scale photo)",
+     "calories": 114,
+     "protein_g": 0.5,
+     "carbs_g": 27.1,
+     "fat_g": 0,
+     "fiber_g": 0.7,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 15.4
+   "fiber_g": 19.9
   }
  },
  "WEIGHT_HISTORY": [
