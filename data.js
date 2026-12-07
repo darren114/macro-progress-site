@@ -15333,10 +15333,10 @@ window.MACRO_DATA = {
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "calories": 1242,
-   "protein_g": 81.8,
-   "carbs_g": 145.1,
-   "fat_g": 42.6,
+   "calories": 1859,
+   "protein_g": 142.4,
+   "carbs_g": 203.4,
+   "fat_g": 57.2,
    "meals": [
     {
      "time": "morning",
@@ -15397,9 +15397,39 @@ window.MACRO_DATA = {
      "fat_g": 14.9,
      "fiber_g": 0.6,
      "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Homemade avgolemono leftovers: cooked orzo, 174g",
+     "calories": 261,
+     "protein_g": 9.6,
+     "carbs_g": 52.2,
+     "fat_g": 1.6,
+     "fiber_g": 4,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Homemade avgolemono leftovers: egg-lemon broth (no orzo/carrots/chicken), 305g",
+     "calories": 150,
+     "protein_g": 12.2,
+     "carbs_g": 6.1,
+     "fat_g": 8.5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "White meat chicken (skinless, in avgolemono), 125g",
+     "calories": 206,
+     "protein_g": 38.8,
+     "carbs_g": 0,
+     "fat_g": 4.5,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 11.4
+   "fiber_g": 15.4
   }
  },
  "WEIGHT_HISTORY": [
