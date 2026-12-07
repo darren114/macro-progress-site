@@ -15163,10 +15163,10 @@ window.MACRO_DATA = {
   },
   "2026-12-06": {
    "date": "2026-12-06",
-   "calories": 2864,
-   "protein_g": 208.6,
-   "carbs_g": 282.3,
-   "fat_g": 99.1,
+   "calories": 3195,
+   "protein_g": 211.9,
+   "carbs_g": 343.8,
+   "fat_g": 106.6,
    "meals": [
     {
      "time": "morning",
@@ -15297,9 +15297,29 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Ra Nissòra Brutti e Buoni hazelnut biscuits, 25g (scale photo)",
+     "calories": 106,
+     "protein_g": 1.8,
+     "carbs_g": 7.5,
+     "fat_g": 7.5,
+     "fiber_g": 1.1,
+     "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Natural Delights organic Medjool dates, pitted, 69g (3 dates, scale photo)",
+     "calories": 225,
+     "protein_g": 1.5,
+     "carbs_g": 54,
+     "fat_g": 0,
+     "fiber_g": 4.5,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 24.4
+   "fiber_g": 30
   }
  },
  "WEIGHT_HISTORY": [
