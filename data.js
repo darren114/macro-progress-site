@@ -15163,9 +15163,9 @@ window.MACRO_DATA = {
   },
   "2026-12-06": {
    "date": "2026-12-06",
-   "calories": 2856,
-   "protein_g": 209,
-   "carbs_g": 172.7,
+   "calories": 2864,
+   "protein_g": 208.6,
+   "carbs_g": 282.3,
    "fat_g": 99.1,
    "meals": [
     {
@@ -15290,10 +15290,10 @@ window.MACRO_DATA = {
     },
     {
      "time": "dinner",
-     "description": "Wine: 2 glasses white + 2 glasses red (5 oz each)",
-     "calories": 492,
-     "protein_g": 0.4,
-     "carbs_g": 15.4,
+     "description": "Wine: 2 glasses white + 2 glasses red (4 x 5 oz = 20 oz)",
+     "calories": 500,
+     "protein_g": 0,
+     "carbs_g": 125,
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "low"
