@@ -15163,10 +15163,10 @@ window.MACRO_DATA = {
   },
   "2026-12-06": {
    "date": "2026-12-06",
-   "calories": 478,
-   "protein_g": 41.8,
-   "carbs_g": 69.9,
-   "fat_g": 5.7,
+   "calories": 2856,
+   "protein_g": 209,
+   "carbs_g": 172.7,
+   "fat_g": 99.1,
    "meals": [
     {
      "time": "morning",
@@ -15187,9 +15187,119 @@ window.MACRO_DATA = {
      "fat_g": 1.2,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Dried apricot, 10g",
+     "calories": 24,
+     "protein_g": 0.3,
+     "carbs_g": 6.2,
+     "fat_g": 0,
+     "fiber_g": 0.7,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Dolmades x1 with dab of Greek yogurt",
+     "calories": 55,
+     "protein_g": 1.5,
+     "carbs_g": 6.5,
+     "fat_g": 3,
+     "fiber_g": 0.8,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Chickpea soup, 150g",
+     "calories": 130,
+     "protein_g": 5,
+     "carbs_g": 15,
+     "fat_g": 5,
+     "fiber_g": 3.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Lamb: 2 rib chops (~110g edible) + 120g slightly dry shank",
+     "calories": 544,
+     "protein_g": 63.5,
+     "carbs_g": 0,
+     "fat_g": 30.7,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Homemade avgolemono broth, 295g (150g + 145g), no chicken",
+     "calories": 148,
+     "protein_g": 11.8,
+     "carbs_g": 5.9,
+     "fat_g": 8.3,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "White meat chicken (in avgolemono), 212g (60g + 152g)",
+     "calories": 350,
+     "protein_g": 65.7,
+     "carbs_g": 0,
+     "fat_g": 7.6,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Santorini salad (tomato, feta, olives, cucumber, red onion, dill, oil), small bowl ~150g",
+     "calories": 150,
+     "protein_g": 5,
+     "carbs_g": 9,
+     "fat_g": 11,
+     "fiber_g": 2.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Haru cheesecake (chestnut), ~30g",
+     "calories": 95,
+     "protein_g": 2,
+     "carbs_g": 7.5,
+     "fat_g": 6.5,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Prosciutto 2 slices + salami 3 slices",
+     "calories": 100,
+     "protein_g": 8.5,
+     "carbs_g": 0.3,
+     "fat_g": 7.3,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Fries, 100g",
+     "calories": 290,
+     "protein_g": 3.5,
+     "carbs_g": 37,
+     "fat_g": 14,
+     "fiber_g": 3.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Wine: 2 glasses white + 2 glasses red (5 oz each)",
+     "calories": 492,
+     "protein_g": 0.4,
+     "carbs_g": 15.4,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 13.4
+   "fiber_g": 24.4
   }
  },
  "WEIGHT_HISTORY": [
