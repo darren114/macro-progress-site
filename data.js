@@ -15333,10 +15333,10 @@ window.MACRO_DATA = {
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "calories": 427,
-   "protein_g": 21,
-   "carbs_g": 85.3,
-   "fat_g": 4.5,
+   "calories": 1242,
+   "protein_g": 81.8,
+   "carbs_g": 145.1,
+   "fat_g": 42.6,
    "meals": [
     {
      "time": "morning",
@@ -15357,9 +15357,49 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Hana Hawaiian BBQ leftovers: BBQ chicken (mostly skinless thigh), 119g",
+     "calories": 247,
+     "protein_g": 26.2,
+     "carbs_g": 6,
+     "fat_g": 13.4,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Hana Hawaiian BBQ leftovers: spicy chicken (thigh), 116g",
+     "calories": 220,
+     "protein_g": 29,
+     "carbs_g": 7,
+     "fat_g": 9.3,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Hana Hawaiian BBQ leftovers: white rice with sauce and a little cabbage, 108g",
+     "calories": 148,
+     "protein_g": 2.9,
+     "carbs_g": 32.9,
+     "fat_g": 0.5,
+     "fiber_g": 0.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Hana Hawaiian BBQ leftovers: macaroni salad, 87g",
+     "calories": 200,
+     "protein_g": 2.7,
+     "carbs_g": 13.9,
+     "fat_g": 14.9,
+     "fiber_g": 0.6,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 9.7
+   "fiber_g": 11.4
   }
  },
  "WEIGHT_HISTORY": [
