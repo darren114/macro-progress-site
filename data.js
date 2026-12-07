@@ -19426,6 +19426,92 @@ window.MACRO_DATA = {
    "reps": 13,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Back Squat",
+   "weight_lbs": 185,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Back Squat",
+   "weight_lbs": 185,
+   "reps": 11,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Back Squat",
+   "weight_lbs": 185,
+   "reps": 11,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Barbell RDL",
+   "weight_lbs": 205,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Barbell RDL",
+   "weight_lbs": 205,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Plank (seconds)",
+   "weight_lbs": 0,
+   "reps": 60,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Barbell RDL",
+   "weight_lbs": 205,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Plank (seconds)",
+   "weight_lbs": 0,
+   "reps": 60,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Bulgarian Split Squat",
+   "weight_lbs": 25,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Bulgarian Split Squat",
+   "weight_lbs": 25,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-12-07",
+   "exercise": "Bulgarian Split Squat",
+   "weight_lbs": 45,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
