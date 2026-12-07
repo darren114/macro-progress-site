@@ -15330,6 +15330,36 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 33.1
+  },
+  "2026-12-07": {
+   "date": "2026-12-07",
+   "calories": 427,
+   "protein_g": 21,
+   "carbs_g": 85.3,
+   "fat_g": 4.5,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Orgain Organic Vegan Protein Powder (Plant-Based), 2 scoops (46g) + Matcha powder, 8g, mixed w/ water",
+     "calories": 177,
+     "protein_g": 21,
+     "carbs_g": 20.3,
+     "fat_g": 4.5,
+     "fiber_g": 9.7,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 1 scoop (34g), mixed in water",
+     "calories": 250,
+     "protein_g": 0,
+     "carbs_g": 65,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 9.7
   }
  },
  "WEIGHT_HISTORY": [
