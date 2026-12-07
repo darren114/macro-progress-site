@@ -15163,9 +15163,9 @@ window.MACRO_DATA = {
   },
   "2026-12-06": {
    "date": "2026-12-06",
-   "calories": 3195,
-   "protein_g": 211.9,
-   "carbs_g": 343.8,
+   "calories": 3348,
+   "protein_g": 212.9,
+   "carbs_g": 380.6,
    "fat_g": 106.6,
    "meals": [
     {
@@ -15317,9 +15317,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 4.5,
      "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Natural Delights organic Medjool dates, pitted, 47g (additional, scale)",
+     "calories": 153,
+     "protein_g": 1,
+     "carbs_g": 36.8,
+     "fat_g": 0,
+     "fiber_g": 3.1,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 30
+   "fiber_g": 33.1
   }
  },
  "WEIGHT_HISTORY": [
