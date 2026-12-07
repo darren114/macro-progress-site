@@ -15163,10 +15163,10 @@ window.MACRO_DATA = {
   },
   "2026-12-06": {
    "date": "2026-12-06",
-   "calories": 177,
-   "protein_g": 21,
-   "carbs_g": 20.3,
-   "fat_g": 4.5,
+   "calories": 478,
+   "protein_g": 41.8,
+   "carbs_g": 69.9,
+   "fat_g": 5.7,
    "meals": [
     {
      "time": "morning",
@@ -15177,9 +15177,19 @@ window.MACRO_DATA = {
      "fat_g": 4.5,
      "fiber_g": 9.7,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Kix cereal 49g + Fairlife fat-free milk 315g",
+     "calories": 301,
+     "protein_g": 20.8,
+     "carbs_g": 49.6,
+     "fat_g": 1.2,
+     "fiber_g": 3.7,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 9.7
+   "fiber_g": 13.4
   }
  },
  "WEIGHT_HISTORY": [
