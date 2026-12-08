@@ -19740,6 +19740,22 @@ window.MACRO_DATA = {
    "reps": 12,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-08",
+   "exercise": "Lateral Raise",
+   "weight_lbs": 20,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-12-08",
+   "exercise": "Overhead Triceps Extension",
+   "weight_lbs": 45,
+   "reps": 15,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
