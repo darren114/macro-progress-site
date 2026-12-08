@@ -15333,10 +15333,10 @@ window.MACRO_DATA = {
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "calories": 2201,
-   "protein_g": 144.8,
-   "carbs_g": 289.4,
-   "fat_g": 57.2,
+   "calories": 2341,
+   "protein_g": 146.8,
+   "carbs_g": 301.4,
+   "fat_g": 66.2,
    "meals": [
     {
      "time": "morning",
@@ -15447,9 +15447,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0.7,
      "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Coconut pudding, small portion cup (~110g)",
+     "calories": 140,
+     "protein_g": 2,
+     "carbs_g": 12,
+     "fat_g": 9,
+     "fiber_g": 0.3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 19.9
+   "fiber_g": 20.2
   }
  },
  "WEIGHT_HISTORY": [
