@@ -15333,10 +15333,10 @@ window.MACRO_DATA = {
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "calories": 2341,
-   "protein_g": 146.8,
-   "carbs_g": 301.4,
-   "fat_g": 66.2,
+   "calories": 3053,
+   "protein_g": 175.1,
+   "carbs_g": 427.8,
+   "fat_g": 77,
    "meals": [
     {
      "time": "morning",
@@ -15457,9 +15457,19 @@ window.MACRO_DATA = {
      "fat_g": 9,
      "fiber_g": 0.3,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Momofuku Soy & Scallion noodles x2 packets (192g) + 1 poached egg",
+     "calories": 712,
+     "protein_g": 28.3,
+     "carbs_g": 126.4,
+     "fat_g": 10.8,
+     "fiber_g": 4,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 20.2
+   "fiber_g": 24.2
   }
  },
  "WEIGHT_HISTORY": [
