@@ -19963,7 +19963,7 @@ window.MACRO_DATA = {
    "date": "2026-12-09",
    "exercise": "Pull-Up",
    "weight_lbs": 0,
-   "reps": 6,
+   "reps": 7,
    "sets": 1,
    "rpe": 10
   }
