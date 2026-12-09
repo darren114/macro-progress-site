@@ -15473,10 +15473,10 @@ window.MACRO_DATA = {
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "calories": 219,
-   "protein_g": 38.5,
-   "carbs_g": 11.2,
-   "fat_g": 3.3,
+   "calories": 1414,
+   "protein_g": 90.8,
+   "carbs_g": 210.5,
+   "fat_g": 25.6,
    "meals": [
     {
      "time": "morning",
@@ -15487,9 +15487,69 @@ window.MACRO_DATA = {
      "fat_g": 3.3,
      "fiber_g": 4.9,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 1 scoop (34g), mixed in water",
+     "calories": 250,
+     "protein_g": 0,
+     "carbs_g": 65,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Kix cereal 50g + fat-free milk 277g",
+     "calories": 292,
+     "protein_g": 18.8,
+     "carbs_g": 49.4,
+     "fat_g": 1.3,
+     "fiber_g": 3.8,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Basmati rice 232g (cooked)",
+     "calories": 302,
+     "protein_g": 6.3,
+     "carbs_g": 65,
+     "fat_g": 0.7,
+     "fiber_g": 0.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Hana Hawaiian BBQ leftover chicken thigh, 99g",
+     "calories": 213,
+     "protein_g": 23.8,
+     "carbs_g": 5.4,
+     "fat_g": 12.4,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Stir-fried cabbage with chili sauce, 154g",
+     "calories": 90,
+     "protein_g": 2,
+     "carbs_g": 10.5,
+     "fat_g": 5,
+     "fiber_g": 3.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Leftover Thanksgiving turkey gravy, 68g",
+     "calories": 48,
+     "protein_g": 1.4,
+     "carbs_g": 4,
+     "fat_g": 2.9,
+     "fiber_g": 0.1,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 4.9
+   "fiber_g": 13.2
   }
  },
  "WEIGHT_HISTORY": [
