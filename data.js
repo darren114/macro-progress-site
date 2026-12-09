@@ -15473,10 +15473,10 @@ window.MACRO_DATA = {
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "calories": 1414,
-   "protein_g": 90.8,
-   "carbs_g": 210.5,
-   "fat_g": 25.6,
+   "calories": 1954,
+   "protein_g": 96.4,
+   "carbs_g": 322.7,
+   "fat_g": 34.5,
    "meals": [
     {
      "time": "morning",
@@ -15547,9 +15547,39 @@ window.MACRO_DATA = {
      "fat_g": 2.9,
      "fiber_g": 0.1,
      "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Trader Joe's O' Nog non-dairy oat beverage, 429g (162g + 267g)",
+     "calories": 250,
+     "protein_g": 3.6,
+     "carbs_g": 39.3,
+     "fat_g": 8.9,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Sun-Maid California raisins, 60g",
+     "calories": 180,
+     "protein_g": 1.5,
+     "carbs_g": 46.5,
+     "fat_g": 0,
+     "fiber_g": 3,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Good & Gather Organic Unsweetened Dried Mango, 34g",
+     "calories": 110,
+     "protein_g": 0.5,
+     "carbs_g": 26.4,
+     "fat_g": 0,
+     "fiber_g": 0.7,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 13.2
+   "fiber_g": 16.9
   }
  },
  "WEIGHT_HISTORY": [
