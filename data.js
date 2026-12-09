@@ -15470,6 +15470,26 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 24.2
+  },
+  "2026-12-08": {
+   "date": "2026-12-08",
+   "calories": 219,
+   "protein_g": 38.5,
+   "carbs_g": 11.2,
+   "fat_g": 3.3,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (34.9g) + Orgain Organic Vegan chocolate protein 1 scoop (~23g) + matcha 2 tsp (~4g)",
+     "calories": 219,
+     "protein_g": 38.5,
+     "carbs_g": 11.2,
+     "fat_g": 3.3,
+     "fiber_g": 4.9,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 4.9
   }
  },
  "WEIGHT_HISTORY": [
