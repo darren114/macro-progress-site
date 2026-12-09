@@ -15643,9 +15643,9 @@ window.MACRO_DATA = {
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "calories": 430,
+   "calories": 680,
    "protein_g": 45.7,
-   "carbs_g": 52.6,
+   "carbs_g": 117.6,
    "fat_g": 2.3,
    "meals": [
     {
@@ -15666,6 +15666,16 @@ window.MACRO_DATA = {
      "carbs_g": 48.9,
      "fat_g": 1.3,
      "fiber_g": 3.8,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 1 scoop (34g), mixed in water",
+     "calories": 250,
+     "protein_g": 0,
+     "carbs_g": 65,
+     "fat_g": 0,
+     "fiber_g": 0,
      "confidence": "high"
     }
    ],
