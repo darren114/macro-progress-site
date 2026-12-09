@@ -19986,7 +19986,7 @@ window.MACRO_DATA = {
   {
    "date": "2026-12-09",
    "exercise": "Chest-Supported Row",
-   "weight_lbs": 50,
+   "weight_lbs": 45,
    "reps": 10,
    "sets": 1,
    "rpe": 10
