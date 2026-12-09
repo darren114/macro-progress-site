@@ -15473,10 +15473,10 @@ window.MACRO_DATA = {
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "calories": 1954,
-   "protein_g": 96.4,
-   "carbs_g": 322.7,
-   "fat_g": 34.5,
+   "calories": 3064,
+   "protein_g": 152.9,
+   "carbs_g": 474.2,
+   "fat_g": 67.6,
    "meals": [
     {
      "time": "morning",
@@ -15577,9 +15577,69 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0.7,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles: bok choy, 60g",
+     "calories": 35,
+     "protein_g": 1,
+     "carbs_g": 2,
+     "fat_g": 2.6,
+     "fiber_g": 0.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles: tomato and egg noodles, 234g",
+     "calories": 340,
+     "protein_g": 11.6,
+     "carbs_g": 59,
+     "fat_g": 6.5,
+     "fiber_g": 2.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles: one spicy pork wonton, 46g",
+     "calories": 95,
+     "protein_g": 6,
+     "carbs_g": 9,
+     "fat_g": 5.5,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles: cucumber and wood ear mushroom salad, 61g",
+     "calories": 30,
+     "protein_g": 0.6,
+     "carbs_g": 4,
+     "fat_g": 1.5,
+     "fiber_g": 1.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles: small fish fillet noodle soup with pickled greens: noodles 121g, fish fillet 27g, half hard-boiled egg 30g, wood ear 13g, bok choy 32g, broth 181g",
+     "calories": 297,
+     "protein_g": 16.1,
+     "carbs_g": 38.9,
+     "fat_g": 8.6,
+     "fiber_g": 3,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles: small spicy beef noodle: noodles 129g, sliced beef 39g, spicy broth 119g",
+     "calories": 313,
+     "protein_g": 21.2,
+     "carbs_g": 38.6,
+     "fat_g": 8.4,
+     "fiber_g": 1.7,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 16.9
+   "fiber_g": 26.2
   }
  },
  "WEIGHT_HISTORY": [
