@@ -15643,10 +15643,10 @@ window.MACRO_DATA = {
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "calories": 1428,
-   "protein_g": 106,
-   "carbs_g": 216.6,
-   "fat_g": 13.6,
+   "calories": 2008,
+   "protein_g": 138.8,
+   "carbs_g": 299.9,
+   "fat_g": 26.4,
    "meals": [
     {
      "time": "morning",
@@ -15697,9 +15697,19 @@ window.MACRO_DATA = {
      "fat_g": 3.9,
      "fiber_g": 1.3,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles leftover spicy beef noodle soup: noodles 263g, braised beef 36g, bok choy 67g, wood ear 10g, tofu skin 13g, skimmed beef broth 400g",
+     "calories": 580,
+     "protein_g": 32.8,
+     "carbs_g": 83.3,
+     "fat_g": 12.8,
+     "fiber_g": 4.2,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 7.5
+   "fiber_g": 11.7
   }
  },
  "WEIGHT_HISTORY": [
