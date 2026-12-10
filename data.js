@@ -15643,10 +15643,10 @@ window.MACRO_DATA = {
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "calories": 2008,
-   "protein_g": 138.8,
-   "carbs_g": 299.9,
-   "fat_g": 26.4,
+   "calories": 2125,
+   "protein_g": 140.5,
+   "carbs_g": 309.9,
+   "fat_g": 33.9,
    "meals": [
     {
      "time": "morning",
@@ -15707,9 +15707,19 @@ window.MACRO_DATA = {
      "fat_g": 12.8,
      "fiber_g": 4.2,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Coconut pudding, 92g (scale, tared w/ dish)",
+     "calories": 117,
+     "protein_g": 1.7,
+     "carbs_g": 10,
+     "fat_g": 7.5,
+     "fiber_g": 0.3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 11.7
+   "fiber_g": 12
   }
  },
  "WEIGHT_HISTORY": [
