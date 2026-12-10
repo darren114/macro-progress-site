@@ -15689,7 +15689,7 @@ window.MACRO_DATA = {
      "confidence": "medium"
     },
     {
-     "time": "dinner",
+     "time": "lunch",
      "description": "Blissful Noodles leftover tomato and egg noodles (from 12-08 dinner), 141g",
      "calories": 205,
      "protein_g": 7,
