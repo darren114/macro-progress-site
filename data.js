@@ -15643,10 +15643,10 @@ window.MACRO_DATA = {
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "calories": 680,
-   "protein_g": 45.7,
-   "carbs_g": 117.6,
-   "fat_g": 2.3,
+   "calories": 1428,
+   "protein_g": 106,
+   "carbs_g": 216.6,
+   "fat_g": 13.6,
    "meals": [
     {
      "time": "morning",
@@ -15677,9 +15677,29 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Basmati rice 224g (cooked) + rotisserie white meat chicken 158g",
+     "calories": 543,
+     "protein_g": 53.3,
+     "carbs_g": 63.4,
+     "fat_g": 7.4,
+     "fiber_g": 1,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles leftover tomato and egg noodles (from 12-08 dinner), 141g",
+     "calories": 205,
+     "protein_g": 7,
+     "carbs_g": 35.6,
+     "fat_g": 3.9,
+     "fiber_g": 1.3,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 5.2
+   "fiber_g": 7.5
   }
  },
  "WEIGHT_HISTORY": [
