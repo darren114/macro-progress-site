@@ -15723,9 +15723,9 @@ window.MACRO_DATA = {
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 2971,
-   "protein_g": 208.2,
-   "carbs_g": 342.4,
+   "calories": 3176,
+   "protein_g": 209.6,
+   "carbs_g": 391.7,
    "fat_g": 80.5,
    "meals": [
     {
@@ -15797,9 +15797,19 @@ window.MACRO_DATA = {
      "fat_g": 4.5,
      "fiber_g": 0.7,
      "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Medjool dates, 63g (4 dates, scale photo)",
+     "calories": 205,
+     "protein_g": 1.4,
+     "carbs_g": 49.3,
+     "fat_g": 0,
+     "fiber_g": 4.1,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 15.5
+   "fiber_g": 19.6
   }
  },
  "WEIGHT_HISTORY": [
