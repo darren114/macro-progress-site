@@ -15720,6 +15720,36 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 12
+  },
+  "2026-12-10": {
+   "date": "2026-12-10",
+   "calories": 394,
+   "protein_g": 28,
+   "carbs_g": 68.7,
+   "fat_g": 1,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
+     "calories": 144,
+     "protein_g": 28,
+     "carbs_g": 3.7,
+     "fat_g": 1,
+     "fiber_g": 1.4,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 1 scoop (34g), mixed in water",
+     "calories": 250,
+     "protein_g": 0,
+     "carbs_g": 65,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 1.4
   }
  },
  "WEIGHT_HISTORY": [
@@ -20238,6 +20268,70 @@ window.MACRO_DATA = {
    "reps": 14,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Barbell Shrug",
+   "weight_lbs": 205,
+   "reps": 16,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Dead Bug",
+   "weight_lbs": 15,
+   "reps": 13,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Barbell Shrug",
+   "weight_lbs": 205,
+   "reps": 16,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Dead Bug",
+   "weight_lbs": 15,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Side Plank",
+   "weight_lbs": 0,
+   "reps": 70,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 9
+  },
+  {
+   "date": "2026-12-10",
+   "exercise": "Side Plank",
+   "weight_lbs": 0,
+   "reps": 60,
+   "sets": 1,
+   "rpe": 9
   }
  ],
  "EXCLUDED_DAYS": [
