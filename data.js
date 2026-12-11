@@ -15723,10 +15723,10 @@ window.MACRO_DATA = {
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 2123,
-   "protein_g": 152.3,
-   "carbs_g": 241.1,
-   "fat_g": 57.6,
+   "calories": 2908,
+   "protein_g": 207.1,
+   "carbs_g": 337.9,
+   "fat_g": 76,
    "meals": [
     {
      "time": "morning",
@@ -15777,9 +15777,19 @@ window.MACRO_DATA = {
      "fat_g": 11.6,
      "fiber_g": 3.7,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Sushi dinner: sashimi 196g (salmon/white fish/tuna mix), seasoned sushi rice 267g, roasted seaweed 2 packs, negi toro roll 21g, miso soup 73g (85g minus 12g container)",
+     "calories": 785,
+     "protein_g": 54.8,
+     "carbs_g": 96.8,
+     "fat_g": 18.4,
+     "fiber_g": 4.3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 10.5
+   "fiber_g": 14.8
   }
  },
  "WEIGHT_HISTORY": [
