@@ -15723,10 +15723,10 @@ window.MACRO_DATA = {
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 2908,
-   "protein_g": 207.1,
-   "carbs_g": 337.9,
-   "fat_g": 76,
+   "calories": 2971,
+   "protein_g": 208.2,
+   "carbs_g": 342.4,
+   "fat_g": 80.5,
    "meals": [
     {
      "time": "morning",
@@ -15787,9 +15787,19 @@ window.MACRO_DATA = {
      "fat_g": 18.4,
      "fiber_g": 4.3,
      "confidence": "low"
+    },
+    {
+     "time": "snack",
+     "description": "Ra Nissòra Brutti e Buoni hazelnut biscuits, 15g",
+     "calories": 63,
+     "protein_g": 1.1,
+     "carbs_g": 4.5,
+     "fat_g": 4.5,
+     "fiber_g": 0.7,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 14.8
+   "fiber_g": 15.5
   }
  },
  "WEIGHT_HISTORY": [
