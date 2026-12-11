@@ -15810,6 +15810,36 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 19.6
+  },
+  "2026-12-11": {
+   "date": "2026-12-11",
+   "calories": 426,
+   "protein_g": 45.1,
+   "carbs_g": 52.4,
+   "fat_g": 2.3,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
+     "calories": 144,
+     "protein_g": 28,
+     "carbs_g": 3.7,
+     "fat_g": 1,
+     "fiber_g": 1.4,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Kix cereal 50g + Fairlife fat-free milk 247g",
+     "calories": 282,
+     "protein_g": 17.1,
+     "carbs_g": 48.7,
+     "fat_g": 1.3,
+     "fiber_g": 3.8,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 5.2
   }
  },
  "WEIGHT_HISTORY": [
