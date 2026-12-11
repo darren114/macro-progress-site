@@ -15723,10 +15723,10 @@ window.MACRO_DATA = {
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 1085,
-   "protein_g": 94.4,
-   "carbs_g": 133.2,
-   "fat_g": 18,
+   "calories": 1812,
+   "protein_g": 140.5,
+   "carbs_g": 200.1,
+   "fat_g": 46,
    "meals": [
     {
      "time": "morning",
@@ -15757,9 +15757,19 @@ window.MACRO_DATA = {
      "fat_g": 17,
      "fiber_g": 4.4,
      "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Basmati rice 225g (cooked) + white meat chicken (no skin) 124g + Trader Joe's Buttermilk Ranch 99g",
+     "calories": 727,
+     "protein_g": 46.1,
+     "carbs_g": 66.9,
+     "fat_g": 28,
+     "fiber_g": 1,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 5.8
+   "fiber_g": 6.8
   }
  },
  "WEIGHT_HISTORY": [
