@@ -15723,10 +15723,10 @@ window.MACRO_DATA = {
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 394,
-   "protein_g": 28,
-   "carbs_g": 68.7,
-   "fat_g": 1,
+   "calories": 1085,
+   "protein_g": 94.4,
+   "carbs_g": 133.2,
+   "fat_g": 18,
    "meals": [
     {
      "time": "morning",
@@ -15747,9 +15747,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Homemade avgolemono leftovers: cooked orzo 190g + egg-lemon broth 375g + white meat chicken 132g",
+     "calories": 691,
+     "protein_g": 66.4,
+     "carbs_g": 64.5,
+     "fat_g": 17,
+     "fiber_g": 4.4,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 1.4
+   "fiber_g": 5.8
   }
  },
  "WEIGHT_HISTORY": [
