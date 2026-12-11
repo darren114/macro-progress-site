@@ -15723,10 +15723,10 @@ window.MACRO_DATA = {
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 1812,
-   "protein_g": 140.5,
-   "carbs_g": 200.1,
-   "fat_g": 46,
+   "calories": 2123,
+   "protein_g": 152.3,
+   "carbs_g": 241.1,
+   "fat_g": 57.6,
    "meals": [
     {
      "time": "morning",
@@ -15767,9 +15767,19 @@ window.MACRO_DATA = {
      "fat_g": 28,
      "fiber_g": 1,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Blissful Noodles leftovers: cucumber + wood ear salad 43g (32+11), fish fillet 9g, tofu skin 18g, bok choy 18g, rice noodles w/ chili+scallion 74g, fish soup broth w/ pickled greens 236g, spicy pork dumpling in chili oil 27g",
+     "calories": 311,
+     "protein_g": 11.8,
+     "carbs_g": 41,
+     "fat_g": 11.6,
+     "fiber_g": 3.7,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 6.8
+   "fiber_g": 10.5
   }
  },
  "WEIGHT_HISTORY": [
