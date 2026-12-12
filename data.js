@@ -17663,6 +17663,14 @@ window.MACRO_DATA = {
    "hip_in": 36.26,
    "left_bicep_in": 14.53,
    "left_thigh_in": 21.61
+  },
+  {
+   "date": "2026-12-11",
+   "neck_in": 15.35,
+   "waist_in": 31.22,
+   "hip_in": 36.5,
+   "left_bicep_in": 14.57,
+   "left_thigh_in": 21.93
   }
  ],
  "LIFTS": [
