@@ -15813,10 +15813,10 @@ window.MACRO_DATA = {
   },
   "2026-12-11": {
    "date": "2026-12-11",
-   "calories": 1834,
-   "protein_g": 132.8,
-   "carbs_g": 224.9,
-   "fat_g": 39.4,
+   "calories": 3354,
+   "protein_g": 202.3,
+   "carbs_g": 396.7,
+   "fat_g": 100.9,
    "meals": [
     {
      "time": "morning",
@@ -15897,9 +15897,69 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Veeva event buffet: oak-grilled flank steak 100g (citrus marinade, fig)",
+     "calories": 200,
+     "protein_g": 27,
+     "carbs_g": 2,
+     "fat_g": 9,
+     "fiber_g": 0.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Veeva event buffet: baked black cod 70g",
+     "calories": 180,
+     "protein_g": 12.5,
+     "carbs_g": 1,
+     "fat_g": 14,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Veeva event buffet: crispy herb-brined roast chicken 90g (breast+thigh, skin)",
+     "calories": 200,
+     "protein_g": 22,
+     "carbs_g": 0,
+     "fat_g": 12,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Veeva event buffet: Heirloom Parmigiano risotto 70g",
+     "calories": 105,
+     "protein_g": 3,
+     "carbs_g": 15,
+     "fat_g": 3.5,
+     "fiber_g": 0.3,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Veeva event buffet: chocolate chip cookie ~100g (soft bakery-style)",
+     "calories": 460,
+     "protein_g": 5,
+     "carbs_g": 60,
+     "fat_g": 23,
+     "fiber_g": 2,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Wine at Veeva event: 2 x 5 oz white (Sauv Blanc) + 1 x 5 oz red (Pinot) = 15 oz",
+     "calories": 375,
+     "protein_g": 0,
+     "carbs_g": 93.8,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
     }
    ],
-   "fiber_g": 17
+   "fiber_g": 19.5
   }
  },
  "WEIGHT_HISTORY": [
