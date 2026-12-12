@@ -15813,10 +15813,10 @@ window.MACRO_DATA = {
   },
   "2026-12-11": {
    "date": "2026-12-11",
-   "calories": 426,
-   "protein_g": 45.1,
-   "carbs_g": 52.4,
-   "fat_g": 2.3,
+   "calories": 1834,
+   "protein_g": 132.8,
+   "carbs_g": 224.9,
+   "fat_g": 39.4,
    "meals": [
     {
      "time": "morning",
@@ -15837,9 +15837,69 @@ window.MACRO_DATA = {
      "fat_g": 1.3,
      "fiber_g": 3.8,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Vlacha sweet trahanas (Greek fermented wheat/milk grain), 137g cooked (~55g dry)",
+     "calories": 192,
+     "protein_g": 7.5,
+     "carbs_g": 30.1,
+     "fat_g": 2.7,
+     "fiber_g": 8.5,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Homemade avgolemono leftovers: white meat chicken ~150g (estimated) + gelatinous chicken-carcass/feet broth 327g (477g total)",
+     "calories": 411,
+     "protein_g": 59.6,
+     "carbs_g": 6.5,
+     "fat_g": 14.6,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Momofuku Soy & Scallion noodles x1 packet (96g dry) + 1 poached egg",
+     "calories": 392,
+     "protein_g": 17.3,
+     "carbs_g": 63.4,
+     "fat_g": 7.8,
+     "fiber_g": 2,
+     "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Daelmans Caramel Stroopwafel, 1 wafel (39g)",
+     "calories": 170,
+     "protein_g": 1,
+     "carbs_g": 26,
+     "fat_g": 6,
+     "fiber_g": 0.5,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Loacker Quadratini Espresso wafer cookies, 6 cookies (~21.75g)",
+     "calories": 113,
+     "protein_g": 2.3,
+     "carbs_g": 13.5,
+     "fat_g": 6,
+     "fiber_g": 0.8,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) mixed in water",
+     "calories": 130,
+     "protein_g": 0,
+     "carbs_g": 33,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 5.2
+   "fiber_g": 17
   }
  },
  "WEIGHT_HISTORY": [
