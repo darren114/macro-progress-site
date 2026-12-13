@@ -15963,10 +15963,10 @@ window.MACRO_DATA = {
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "calories": 2632,
-   "protein_g": 150.7,
-   "carbs_g": 339.4,
-   "fat_g": 73.4,
+   "calories": 3525,
+   "protein_g": 174.3,
+   "carbs_g": 473.1,
+   "fat_g": 102,
    "meals": [
     {
      "time": "morning",
@@ -16127,9 +16127,59 @@ window.MACRO_DATA = {
      "fat_g": 8.5,
      "fiber_g": 1.9,
      "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Red wine: Erggelet Brothers Mataro (Contra Costa County), half of a 750ml bottle (~375ml / 12.7 oz)",
+     "calories": 317,
+     "protein_g": 0,
+     "carbs_g": 79,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "evening",
+     "description": "Basmati rice, 67g cooked (wife's Hana Hawaiian BBQ katsu plate)",
+     "calories": 81,
+     "protein_g": 1.7,
+     "carbs_g": 17.7,
+     "fat_g": 0.2,
+     "fiber_g": 0.3,
+     "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Pork katsu, 106g (Hana Hawaiian BBQ, breaded and fried)",
+     "calories": 290,
+     "protein_g": 19,
+     "carbs_g": 15,
+     "fat_g": 17,
+     "fiber_g": 0.6,
+     "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Katsu sauce, 23g (Hana Hawaiian BBQ)",
+     "calories": 30,
+     "protein_g": 0.2,
+     "carbs_g": 7,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Hawaiian macaroni salad, 76g (Hana Hawaiian BBQ)",
+     "calories": 175,
+     "protein_g": 2.7,
+     "carbs_g": 15,
+     "fat_g": 11.4,
+     "fiber_g": 0.8,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 10.7
+   "fiber_g": 12.4
   }
  },
  "WEIGHT_HISTORY": [
