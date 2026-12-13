@@ -179,6 +179,13 @@ window.MACRO_DATA = {
    "carbs_g": 400,
    "fat_g": 95,
    "calories": 3195
+  },
+  {
+   "effective_from": "2026-12-11",
+   "protein_g": 185,
+   "carbs_g": 376,
+   "fat_g": 85,
+   "calories": 3009
   }
  ],
  "DAYS": {
