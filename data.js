@@ -15963,10 +15963,10 @@ window.MACRO_DATA = {
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "calories": 144,
-   "protein_g": 28,
-   "carbs_g": 3.7,
-   "fat_g": 1,
+   "calories": 1005,
+   "protein_g": 48.4,
+   "carbs_g": 157.9,
+   "fat_g": 17.6,
    "meals": [
     {
      "time": "morning",
@@ -15977,9 +15977,49 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 1.4,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Krusteaz Buttermilk pancakes (homemade w/ Fairlife fat-free milk + 2 tbsp butter), 187g cooked",
+     "calories": 416,
+     "protein_g": 12,
+     "carbs_g": 68,
+     "fat_g": 9.8,
+     "fiber_g": 0.7,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Organic maple syrup (Lucerne), 2 tbsp (~40g)",
+     "calories": 104,
+     "protein_g": 0,
+     "carbs_g": 26,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Krusteaz Buttermilk pancakes (homemade w/ Fairlife fat-free milk + 2 tbsp butter), 130g cooked (second round)",
+     "calories": 289,
+     "protein_g": 8.4,
+     "carbs_g": 47.2,
+     "fat_g": 6.8,
+     "fiber_g": 0.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Organic maple syrup (Lucerne), 1 tbsp (~20g)",
+     "calories": 52,
+     "protein_g": 0,
+     "carbs_g": 13,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 1.4
+   "fiber_g": 2.6
   }
  },
  "WEIGHT_HISTORY": [
