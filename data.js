@@ -15963,10 +15963,10 @@ window.MACRO_DATA = {
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "calories": 1005,
-   "protein_g": 48.4,
-   "carbs_g": 157.9,
-   "fat_g": 17.6,
+   "calories": 2632,
+   "protein_g": 150.7,
+   "carbs_g": 339.4,
+   "fat_g": 73.4,
    "meals": [
     {
      "time": "morning",
@@ -16017,9 +16017,119 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Dungeness crab, 185g cooked meat (crab boil, light butter/seasoning)",
+     "calories": 185,
+     "protein_g": 32,
+     "carbs_g": 0.5,
+     "fat_g": 5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Shrimp, 150g cooked (garlic-butter boil)",
+     "calories": 165,
+     "protein_g": 36,
+     "carbs_g": 1,
+     "fat_g": 3,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Boiled red potatoes, 200g (buttered, crab boil)",
+     "calories": 190,
+     "protein_g": 4,
+     "carbs_g": 40,
+     "fat_g": 2.5,
+     "fiber_g": 3.4,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Boiled corn, 1/2 cob (buttered, crab boil)",
+     "calories": 100,
+     "protein_g": 2.5,
+     "carbs_g": 14,
+     "fat_g": 5,
+     "fiber_g": 1.8,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Sapporo Premium beer, 12 oz can",
+     "calories": 140,
+     "protein_g": 0,
+     "carbs_g": 35,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Whiskey, 1 shot (1.5 oz, 80 proof)",
+     "calories": 97,
+     "protein_g": 0,
+     "carbs_g": 24,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Costco spicy sausage, 90g",
+     "calories": 225,
+     "protein_g": 12,
+     "carbs_g": 2,
+     "fat_g": 18,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Costco chicken apple sausage, 45g",
+     "calories": 86,
+     "protein_g": 7,
+     "carbs_g": 3,
+     "fat_g": 5,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Chocolate chip cookie, 20g",
+     "calories": 95,
+     "protein_g": 1,
+     "carbs_g": 12.5,
+     "fat_g": 4.6,
+     "fiber_g": 0.4,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Cookie dough cookie, 20g",
+     "calories": 92,
+     "protein_g": 0.8,
+     "carbs_g": 12.5,
+     "fat_g": 4.2,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Garlic noodles (linguine, butter/parmesan), 125g, served on a crab-shell",
+     "calories": 252,
+     "protein_g": 7,
+     "carbs_g": 37,
+     "fat_g": 8.5,
+     "fiber_g": 1.9,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 2.6
+   "fiber_g": 10.7
   }
  },
  "WEIGHT_HISTORY": [
