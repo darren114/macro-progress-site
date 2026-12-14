@@ -20982,6 +20982,14 @@ window.MACRO_DATA = {
    "reps": 10,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-14",
+   "exercise": "Bulgarian Split Squat",
+   "weight_lbs": 45,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
