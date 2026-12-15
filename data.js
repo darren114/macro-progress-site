@@ -16190,10 +16190,10 @@ window.MACRO_DATA = {
   },
   "2026-12-13": {
    "date": "2026-12-13",
-   "calories": 639,
-   "protein_g": 62,
-   "carbs_g": 33.7,
-   "fat_g": 29,
+   "calories": 2494,
+   "protein_g": 144.3,
+   "carbs_g": 261.7,
+   "fat_g": 95.3,
    "meals": [
     {
      "time": "morning",
@@ -16214,9 +16214,79 @@ window.MACRO_DATA = {
      "fat_g": 28,
      "fiber_g": 8,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "White rice, 1.5 small bowls (~270g cooked)",
+     "calories": 351,
+     "protein_g": 7.3,
+     "carbs_g": 76,
+     "fat_g": 0.8,
+     "fiber_g": 1,
+     "confidence": "low-medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Green herb cream sauce, 1.5 bowls (~90g)",
+     "calories": 170,
+     "protein_g": 3,
+     "carbs_g": 7,
+     "fat_g": 14,
+     "fiber_g": 0.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Hot pot veggie bowl: napa ~100g, spinach, shimeji/enoki + shiitake ~80g, carrot, tofu ~60g",
+     "calories": 120,
+     "protein_g": 11,
+     "carbs_g": 15,
+     "fat_g": 3.5,
+     "fiber_g": 5.5,
+     "confidence": "low-medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Ramen noodles, own + Linh's (~180g fresh/raw total)",
+     "calories": 504,
+     "protein_g": 16,
+     "carbs_g": 100,
+     "fat_g": 2.5,
+     "fiber_g": 3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Angus thin-sliced beef, whole plate (~200g raw, ~20 slices)",
+     "calories": 410,
+     "protein_g": 36,
+     "carbs_g": 0,
+     "fat_g": 29,
+     "fiber_g": 0,
+     "confidence": "low-medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Tonkotsu hot pot broth, ~250mL sipped/clinging",
+     "calories": 90,
+     "protein_g": 5,
+     "carbs_g": 2,
+     "fat_g": 7,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Green tea ice cream, 1 scoop (~80g) in small waffle cone",
+     "calories": 210,
+     "protein_g": 4,
+     "carbs_g": 28,
+     "fat_g": 9.5,
+     "fiber_g": 0.5,
+     "confidence": "low-medium"
     }
    ],
-   "fiber_g": 9.4
+   "fiber_g": 19.9
   },
   "2026-12-14": {
    "date": "2026-12-14",
