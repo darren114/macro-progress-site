@@ -16290,10 +16290,10 @@ window.MACRO_DATA = {
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "calories": 497,
-   "protein_g": 45,
-   "carbs_g": 68.7,
-   "fat_g": 3.5,
+   "calories": 1950,
+   "protein_g": 129.5,
+   "carbs_g": 292.7,
+   "fat_g": 24.3,
    "meals": [
     {
      "time": "morning",
@@ -16314,9 +16314,39 @@ window.MACRO_DATA = {
      "fat_g": 2.5,
      "fiber_g": 4.8,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Cereal bowl: Kix 50g + Fairlife fat-free milk 234g",
+     "calories": 278,
+     "protein_g": 16.4,
+     "carbs_g": 48.4,
+     "fat_g": 1.3,
+     "fiber_g": 3.8,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 1 scoop (34g), mixed in water",
+     "calories": 250,
+     "protein_g": 0,
+     "carbs_g": 65,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Spaghetti: 277g cooked Garofalo Organic spaghetti, 198g Rao's Marinara, 164g white meat chicken (no skin)",
+     "calories": 925,
+     "protein_g": 68.1,
+     "carbs_g": 110.6,
+     "fat_g": 19.5,
+     "fiber_g": 6.3,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 6.2
+   "fiber_g": 16.3
   }
  },
  "WEIGHT_HISTORY": [
