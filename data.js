@@ -16190,10 +16190,10 @@ window.MACRO_DATA = {
   },
   "2026-12-13": {
    "date": "2026-12-13",
-   "calories": 144,
-   "protein_g": 28,
-   "carbs_g": 3.7,
-   "fat_g": 1,
+   "calories": 639,
+   "protein_g": 62,
+   "carbs_g": 33.7,
+   "fat_g": 29,
    "meals": [
     {
      "time": "morning",
@@ -16204,9 +16204,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 1.4,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Starbird Honey Crunch Salad w/ grilled chicken (108g chicken, 41g edamame) + Honey Soy dressing ~30g eaten",
+     "calories": 495,
+     "protein_g": 34,
+     "carbs_g": 30,
+     "fat_g": 28,
+     "fiber_g": 8,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 1.4
+   "fiber_g": 9.4
   },
   "2026-12-14": {
    "date": "2026-12-14",
