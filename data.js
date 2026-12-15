@@ -16220,10 +16220,10 @@ window.MACRO_DATA = {
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "calories": 144,
-   "protein_g": 28,
-   "carbs_g": 3.7,
-   "fat_g": 1,
+   "calories": 497,
+   "protein_g": 45,
+   "carbs_g": 68.7,
+   "fat_g": 3.5,
    "meals": [
     {
      "time": "morning",
@@ -16234,9 +16234,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 1.4,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Cereal bowl: Kix 58g + Fairlife fat-free milk 236g + sugar 13g",
+     "calories": 353,
+     "protein_g": 17,
+     "carbs_g": 65,
+     "fat_g": 2.5,
+     "fiber_g": 4.8,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 1.4
+   "fiber_g": 6.2
   }
  },
  "WEIGHT_HISTORY": [
