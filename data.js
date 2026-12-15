@@ -16290,10 +16290,10 @@ window.MACRO_DATA = {
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "calories": 2698,
-   "protein_g": 184,
-   "carbs_g": 362.8,
-   "fat_g": 51.5,
+   "calories": 3038,
+   "protein_g": 188,
+   "carbs_g": 416.8,
+   "fat_g": 63.5,
    "meals": [
     {
      "time": "morning",
@@ -16434,9 +16434,19 @@ window.MACRO_DATA = {
      "fat_g": 1.6,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Cere Tea Snowy Ube 16 oz, oat milk, 50% sweet, half ice",
+     "calories": 340,
+     "protein_g": 4,
+     "carbs_g": 54,
+     "fat_g": 12,
+     "fiber_g": 1.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 20.9
+   "fiber_g": 22.4
   }
  },
  "WEIGHT_HISTORY": [
