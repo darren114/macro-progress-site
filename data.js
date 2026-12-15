@@ -16290,10 +16290,10 @@ window.MACRO_DATA = {
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "calories": 1950,
-   "protein_g": 129.5,
-   "carbs_g": 292.7,
-   "fat_g": 24.3,
+   "calories": 2698,
+   "protein_g": 184,
+   "carbs_g": 362.8,
+   "fat_g": 51.5,
    "meals": [
     {
      "time": "morning",
@@ -16344,9 +16344,99 @@ window.MACRO_DATA = {
      "fat_g": 19.5,
      "fiber_g": 6.3,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Hard-boiled egg, 45g",
+     "calories": 70,
+     "protein_g": 5.7,
+     "carbs_g": 0.5,
+     "fat_g": 4.8,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Ramen noodles, cooked, 185g",
+     "calories": 259,
+     "protein_g": 8.5,
+     "carbs_g": 51,
+     "fat_g": 1.5,
+     "fiber_g": 2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "White meat chicken slices, 51g",
+     "calories": 84,
+     "protein_g": 15.8,
+     "carbs_g": 0,
+     "fat_g": 1.8,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Wood ear mushrooms, 25g",
+     "calories": 6,
+     "protein_g": 0.2,
+     "carbs_g": 1.5,
+     "fat_g": 0,
+     "fiber_g": 1.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Bean sprouts and green onion, 43g",
+     "calories": 13,
+     "protein_g": 1.3,
+     "carbs_g": 2.5,
+     "fat_g": 0,
+     "fiber_g": 0.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Pork potstickers x2, 21g each (42g)",
+     "calories": 84,
+     "protein_g": 3.4,
+     "carbs_g": 9.2,
+     "fat_g": 3.8,
+     "fiber_g": 0.5,
+     "confidence": "low-medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Chashu pork added to bowl, 16g",
+     "calories": 35,
+     "protein_g": 3.4,
+     "carbs_g": 0.8,
+     "fat_g": 2.4,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Chicken paitan soup, oil skimmed, 405g",
+     "calories": 167,
+     "protein_g": 12.2,
+     "carbs_g": 4.1,
+     "fat_g": 11.3,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Pork from wife's bowl, fat trimmed, 17g",
+     "calories": 30,
+     "protein_g": 4,
+     "carbs_g": 0.5,
+     "fat_g": 1.6,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 16.3
+   "fiber_g": 20.9
   }
  },
  "WEIGHT_HISTORY": [
