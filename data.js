@@ -16550,10 +16550,10 @@ window.MACRO_DATA = {
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "calories": 1245,
-   "protein_g": 81.2,
-   "carbs_g": 159.9,
-   "fat_g": 28.4,
+   "calories": 2012,
+   "protein_g": 143.4,
+   "carbs_g": 258.8,
+   "fat_g": 40.8,
    "meals": [
     {
      "time": "morning",
@@ -16584,9 +16584,49 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Homemade avgolemono leftovers (from last week): cooked orzo, 98g",
+     "calories": 147,
+     "protein_g": 5.4,
+     "carbs_g": 29.4,
+     "fat_g": 0.9,
+     "fiber_g": 2.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Homemade avgolemono leftovers (from last week): white meat chicken ~150g (estimated) + egg-lemon broth 218g (368g total)",
+     "calories": 357,
+     "protein_g": 55.2,
+     "carbs_g": 4.4,
+     "fat_g": 11.5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Sun-Maid California raisins, 41g",
+     "calories": 123,
+     "protein_g": 1,
+     "carbs_g": 31.8,
+     "fat_g": 0,
+     "fiber_g": 2,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Good & Gather Organic Unsweetened Dried Mango, 43g",
+     "calories": 140,
+     "protein_g": 0.6,
+     "carbs_g": 33.3,
+     "fat_g": 0,
+     "fiber_g": 0.9,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 6.6
+   "fiber_g": 11.8
   }
  },
  "WEIGHT_HISTORY": [
