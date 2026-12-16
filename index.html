@@ -132,6 +132,7 @@
   .lift-row-name{font-size:14px; font-weight:600;}
   .lift-row-meta{font-size:12px; color:var(--muted); margin-top:2px;}
   .lift-row-meta .pr-new{color:var(--accent); font-weight:600;}
+  .strength-howto{font-size:13px; line-height:1.5; color:var(--ink); margin:6px 2px 2px;}
   .strength-empty{font-size:13px; color:var(--muted); margin:0;}
 
   section{display:flex; flex-direction:column; gap:10px;}
@@ -492,6 +493,10 @@
       <div class="weight-tooltip" id="strengthTooltip" hidden></div>
     </div>
     <p class="strength-empty" id="strengthEmpty" hidden></p>
+    <details class="weight-table-toggle" id="strengthHowTo" hidden>
+      <summary>How to do it</summary>
+      <p class="strength-howto" id="strengthHowToText"></p>
+    </details>
     <details class="weight-table-toggle" id="strengthTableToggle">
       <summary>View as table</summary>
       <table class="weight-table mono" id="strengthTable"></table>
@@ -1111,6 +1116,46 @@
     // 1RM (Epley) per session date for the selected lift; weight_lbs = 0 means bodyweight, which
     // has no e1RM and only appears in the personal-bests table (best reps). Always visible, even
     // with no data -- shows an empty-state note instead.
+    // Short form/muscle notes per lift, shown under the chart for the selected lift. Keyed by exact exercise name.
+    const LIFT_INFO = {
+ "Barbell Back Squat": "Legs. Bar on your upper back in the rack, feet shoulder-width. Brace, sit down and back until thighs are at least parallel, then drive up through mid-foot. Quads, glutes, and lower back.",
+ "Barbell Front Squat": "Legs and core. Bar rests on your front shoulders, elbows high. Stay upright, squat to depth, and stand up without letting the elbows drop. Quads, glutes, upper back, and abs.",
+ "Barbell Bench Press": "Chest. Lie flat, eyes under the bar, shoulder blades pinched, feet planted. Lower the bar to mid-chest, then press straight up. Chest, front delts, and triceps.",
+ "Barbell Incline Press": "Upper chest. Same as the bench press on an incline bench (about 30-45 degrees). Lower to the upper chest and press up. Upper chest, front delts, and triceps.",
+ "Barbell Overhead Press": "Shoulders. Standing, bar at collarbone height, glutes squeezed. Press the bar straight overhead, moving your head through at the top, then lower under control. Shoulders, triceps, and upper chest.",
+ "Barbell Bent-Over Row": "Back. Hinge at the hips to a flat back, bar hanging at arm's length. Pull the bar to your lower ribs, squeeze, and lower. Lats, mid-back, rear delts, and biceps.",
+ "Barbell RDL": "Hamstrings and glutes. Romanian deadlift. Stand holding the bar, push your hips back with soft knees and a flat back, lowering the bar down your legs until you feel a hamstring stretch, then drive your hips forward.",
+ "Barbell Hip Thrust": "Glutes. Upper back on a bench, bar across your hips. Drive through your heels, lift your hips until your torso is flat, squeeze the glutes at the top, and lower.",
+ "Barbell Shrug": "Upper traps. Hold the bar at your sides (from the rack pins or floor). Lift your shoulders straight up toward your ears, pause, and lower. Don't roll the shoulders.",
+ "Barbell Curl": "Biceps. Stand with the bar at your thighs, palms forward. Curl to your shoulders keeping your elbows pinned to your sides, then lower slowly.",
+ "Barbell Lying Triceps Extension": "Triceps. Lie on your back with the bar over your chest. Bend only at the elbows to lower the bar toward your forehead or just behind your head, then extend back up.",
+ "Barbell Standing Calf Raise": "Calves. Bar on your upper back in the rack. Rise onto your toes, pause at the top, and lower slowly past the starting point for a full stretch.",
+ "Barbell Single-Leg Calf Raise": "Calves, one leg at a time. Hold the bar in front, balance on one foot, rise onto your toes with a pause, and lower slowly. Balance is the main limiter.",
+ "DB Bench Press": "Chest. Lie flat with a dumbbell in each hand, lower them to chest level with your elbows about 45 degrees from your body, then press up. A longer range than the barbell. Chest, front delts, and triceps.",
+ "Incline DB Press": "Upper chest. Same as the DB bench press on an incline bench. Lower with control and press the dumbbells up and slightly together. Upper chest, front delts, and triceps.",
+ "Seated DB Overhead Press": "Shoulders. Sit with back support, dumbbells at shoulder height. Press them overhead until your arms are straight, then lower to ear level. Shoulders and triceps.",
+ "DB Lateral Raise": "Side delts. Stand with a dumbbell in each hand at your sides. Raise your arms out to shoulder height with a slight elbow bend, pause, and lower slowly. Use light weight and no swinging.",
+ "DB Rear-Delt Fly": "Rear delts. Bent over or face down on an incline bench, arms hanging. Raise the dumbbells out to the sides with soft elbows, squeezing your shoulder blades together, and lower slowly.",
+ "DB Chest-Supported Row": "Back. Lie face down on an incline bench with a dumbbell in each hand. Row both up toward your hips, squeezing your shoulder blades, and lower under control. No lower-back cheating. Lats, mid-back, and rear delts.",
+ "One-Arm DB Row": "Back, one side at a time. One hand and knee on a bench, flat back. Pull the dumbbell to your hip with your elbow close to your body, squeeze, and lower slowly. Lats, mid-back, and biceps.",
+ "DB Pullover": "Lats and chest. Lie across or along a bench holding one dumbbell with both hands over your chest. Lower it in an arc behind your head with soft elbows until you feel a stretch, then pull it back over your chest.",
+ "DB Overhead Triceps Extension": "Triceps. Hold one dumbbell with both hands overhead. Bend your elbows to lower it behind your head, keeping your upper arms still, then extend back up.",
+ "DB Incline Curl": "Biceps. Sit back on an incline bench with your arms hanging behind your torso. Curl the dumbbells up without swinging your elbows forward. The stretch at the bottom works the long head of the biceps.",
+ "DB Hammer Curl": "Biceps and forearms. Palms facing each other (neutral grip). Curl the dumbbells up keeping your elbows at your sides, then lower slowly. Brachialis and forearms.",
+ "DB Bulgarian Split Squat": "Legs, one at a time. Rear foot on a bench, a dumbbell in each hand at your sides. Lower straight down until your front thigh is about parallel, then drive up through the front heel. Quads and glutes.",
+ "DB Front Squat": "Legs and core. Hold dumbbells at your shoulders. Squat to depth with an upright torso and stand up. Quads, glutes, and core.",
+ "DB Step-Up": "Legs, one at a time. Dumbbells at your sides, one foot on a box or bench. Drive through that heel to stand tall, then lower slowly. Quads and glutes.",
+ "DB Romanian Deadlift": "Hamstrings and glutes. Dumbbells in front of your thighs. Push your hips back with soft knees and a flat back, lowering the dumbbells down your legs, then drive your hips forward. Grip often limits the weight.",
+ "DB Single-Leg RDL": "Hamstrings, glutes, and balance. Dumbbell in one hand, standing on the opposite leg. Hinge forward at the hip while the free leg extends behind you, back flat, then return upright.",
+ "DB Hip Thrust": "Glutes. Upper back on a bench with a dumbbell across your hips. Drive your hips up until your torso is flat, squeeze the glutes at the top, and lower.",
+ "DB Single-Leg Calf Raise": "Calves, one leg at a time. Hold a dumbbell in one hand, balance on one foot, rise up with a pause at the top, and lower slowly for a full stretch.",
+ "Pull-Up": "Back and biceps. Hang from the bar with an overhand grip a bit wider than your shoulders. Pull until your chin clears the bar, then lower fully under control. Bodyweight, so reps are tracked instead of load.",
+ "Push-Up": "Chest, shoulders, and triceps. Hands under your shoulders, body in a straight line. Lower your chest to the floor and press back up without letting your hips sag.",
+ "Feet-Elevated Push-Up": "Upper chest and shoulders. A push-up with your feet on a bench or box, which shifts more load onto your shoulders and upper chest. Keep your body in a straight line.",
+ "Plank (seconds)": "Core. Forearms on the floor, body in a straight line from head to heels. Squeeze your glutes and abs and hold without sagging or piking. Tracked in seconds.",
+ "Side Plank": "Obliques and core. On one forearm with your body in a straight line from head to feet, hips lifted. Hold without letting your hips drop. Tracked in seconds per side.",
+ "Dead Bug": "Core. Lie on your back with your arms up and knees bent at 90 degrees. Slowly extend the opposite arm and leg while keeping your lower back pressed into the floor, then switch sides. Rep counts are per side."
+};
     function epley1RM(w, r){ return r === 1 ? w : w * (1 + r / 30); }
     // Muscle-group classifier by exercise name, so new lifts file themselves. Order matters: first match wins.
     const LIFT_GROUPS = ['Legs','Push','Pull','Arms','Core','Other'];
@@ -1243,6 +1288,10 @@
           return;
         }
         titleEl.textContent = 'Estimated 1-rep max · ' + renderStrength.selected;
+        const howTo = document.getElementById('strengthHowTo');
+        const info = LIFT_INFO[renderStrength.selected];
+        howTo.hidden = !info;
+        if (info) document.getElementById('strengthHowToText').textContent = info;
         const hist = sessionsFor(renderStrength.selected);
         chartCard.hidden = false;
         renderTrendChart(hist, {
