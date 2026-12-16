@@ -16566,7 +16566,7 @@ window.MACRO_DATA = {
      "confidence": "high"
     },
     {
-     "time": "lunch",
+     "time": "morning",
      "description": "Spaghetti: 229g cooked Garofalo Organic spaghetti, 159g Rao's Marinara, 150g dark meat chicken (no skin)",
      "calories": 851,
      "protein_g": 53.2,
