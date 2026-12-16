@@ -16450,10 +16450,10 @@ window.MACRO_DATA = {
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "calories": 394,
-   "protein_g": 28,
-   "carbs_g": 68.7,
-   "fat_g": 1,
+   "calories": 1559,
+   "protein_g": 110,
+   "carbs_g": 220.3,
+   "fat_g": 22,
    "meals": [
     {
      "time": "morning",
@@ -16474,9 +16474,29 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Cereal bowl: Kix 57g (46g + 11g) + Fairlife fat-free milk 191g",
+     "calories": 292,
+     "protein_g": 14.6,
+     "carbs_g": 53.2,
+     "fat_g": 1.4,
+     "fiber_g": 4.3,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Spaghetti: 243g cooked Garofalo Organic spaghetti, 203g Rao's Marinara, 167g white meat chicken (no skin)",
+     "calories": 873,
+     "protein_g": 67.4,
+     "carbs_g": 98.4,
+     "fat_g": 19.6,
+     "fiber_g": 5.7,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 1.4
+   "fiber_g": 11.4
   }
  },
  "WEIGHT_HISTORY": [
@@ -21323,6 +21343,94 @@ window.MACRO_DATA = {
    "exercise": "Bench Press",
    "weight_lbs": 145,
    "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Bench Press",
+   "weight_lbs": 145,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Overhead Press",
+   "weight_lbs": 95,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Overhead Press",
+   "weight_lbs": 95,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Overhead Press",
+   "weight_lbs": 95,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 115,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 115,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 115,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Lateral Raise",
+   "weight_lbs": 20,
+   "reps": 14,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Overhead Triceps Extension",
+   "weight_lbs": 50,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Lateral Raise",
+   "weight_lbs": 20,
+   "reps": 13,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Overhead Triceps Extension",
+   "weight_lbs": 50,
+   "reps": 12,
    "sets": 1,
    "rpe": 10
   }
