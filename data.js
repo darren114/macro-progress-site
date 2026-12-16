@@ -21491,6 +21491,118 @@ window.MACRO_DATA = {
    "reps": 12,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "Barbell Bent-Over Row",
+   "weight_lbs": 155,
+   "reps": 11,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "Barbell Bent-Over Row",
+   "weight_lbs": 155,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 7,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 6,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Chest-Supported Row",
+   "weight_lbs": 45,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Chest-Supported Row",
+   "weight_lbs": 45,
+   "reps": 11,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Chest-Supported Row",
+   "weight_lbs": 45,
+   "reps": 11,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Rear-Delt Fly",
+   "weight_lbs": 17.5,
+   "reps": 8,
+   "sets": 1,
+   "rpe": 8
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Rear-Delt Fly",
+   "weight_lbs": 15,
+   "reps": 13,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Rear-Delt Fly",
+   "weight_lbs": 15,
+   "reps": 15,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Hammer Curl",
+   "weight_lbs": 35,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Hammer Curl",
+   "weight_lbs": 30,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
+  },
+  {
+   "date": "2026-12-16",
+   "exercise": "DB Hammer Curl",
+   "weight_lbs": 30,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
