@@ -99,14 +99,36 @@
   .tab-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:4px;}
   .tab-panel{display:flex; flex-direction:column; gap:22px;}
 
-  /* Strength tab: exercise picker chips + empty-state note. */
-  .chips{display:flex; gap:8px; flex-wrap:wrap;}
-  .chip{
-    font-family:inherit; font-size:12.5px; font-weight:600; padding:6px 12px; border-radius:99px;
-    border:1px solid var(--line); background:var(--surface); color:var(--muted); cursor:pointer;
+  /* Strength tab: grouped lift list (accordion by muscle group) + empty-state note. */
+  .recent-prs{display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; font-size:12.5px; color:var(--muted);}
+  .recent-prs .pill{
+    font-family:inherit; font-size:12.5px; font-weight:600; padding:4px 10px; border-radius:99px;
+    border:1px solid var(--accent); background:var(--surface-2); color:var(--ink); cursor:pointer;
   }
-  .chip[aria-pressed="true"]{color:var(--ink); border-color:var(--accent); background:var(--surface-2);}
-  .chip:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+  .lift-groups{display:flex; flex-direction:column; gap:8px;}
+  details.lift-group{border:1px solid var(--line); border-radius:12px; background:var(--surface); overflow:hidden;}
+  details.lift-group > summary{
+    list-style:none; cursor:pointer; padding:13px 14px; display:flex; align-items:center; gap:10px;
+    font-size:15px; font-weight:600; color:var(--ink);
+  }
+  details.lift-group > summary::-webkit-details-marker{display:none;}
+  details.lift-group > summary::after{content:'+'; margin-left:auto; color:var(--muted); font-weight:400; font-size:18px; line-height:1;}
+  details.lift-group[open] > summary::after{content:'\2212';}
+  details.lift-group > summary:focus-visible{outline:2px solid var(--accent); outline-offset:-2px;}
+  .lift-group-count{font-size:12px; font-weight:500; color:var(--muted);}
+  .lift-group-badge{font-size:11px; font-weight:600; color:var(--accent); border:1px solid var(--accent); border-radius:99px; padding:1px 7px;}
+  .lift-rows{border-top:1px solid var(--line);}
+  .lift-row{
+    display:block; width:100%; text-align:left; font-family:inherit; background:none; border:0; cursor:pointer;
+    padding:11px 14px; color:var(--ink); border-bottom:1px solid var(--line);
+  }
+  .lift-row:last-child{border-bottom:0;}
+  .lift-row[aria-pressed="true"]{background:var(--surface-2); box-shadow:inset 3px 0 0 var(--accent);}
+  .lift-row:focus-visible{outline:2px solid var(--accent); outline-offset:-2px;}
+  .lift-row.static{cursor:default;}
+  .lift-row-name{font-size:14px; font-weight:600;}
+  .lift-row-meta{font-size:12px; color:var(--muted); margin-top:2px;}
+  .lift-row-meta .pr-new{color:var(--accent); font-weight:600;}
   .strength-empty{font-size:13px; color:var(--muted); margin:0;}
 
   section{display:flex; flex-direction:column; gap:10px;}
@@ -458,10 +480,9 @@
 
   <section id="strengthSection" class="tab-panel" role="tabpanel" aria-labelledby="tabBtnStrength" hidden>
     <div class="section-head stacked">
-      <h2>Estimated 1-rep max</h2>
+      <h2 id="strengthTitle">Estimated 1-rep max</h2>
       <span class="hint" id="strengthDelta"></span>
     </div>
-    <div class="chips" id="strengthChips" role="group" aria-label="Exercise"></div>
     <div class="card weight-card" id="strengthChartCard">
       <svg id="strengthChart" viewBox="0 0 560 170" preserveAspectRatio="none" role="img" aria-label="Estimated one-rep max trend for the selected lift"></svg>
       <div class="weight-tooltip" id="strengthTooltip" hidden></div>
@@ -474,10 +495,11 @@
 
     <section id="strengthPRBlock">
       <div class="section-head stacked">
-        <h2>Personal bests</h2>
-        <span class="hint">Best estimated 1RM per lift (Epley: weight &times; (1 + reps/30))</span>
+        <h2>Lifts by muscle group</h2>
+        <span class="hint">Tap a lift to chart it. Best set and est. 1RM (Epley: weight &times; (1 + reps/30))</span>
       </div>
-      <table class="weight-table mono" id="strengthPRs"></table>
+      <div class="recent-prs" id="strengthRecent" hidden></div>
+      <div class="lift-groups" id="strengthGroups"></div>
     </section>
   </section>
 </div>
@@ -1087,13 +1109,26 @@
     // has no e1RM and only appears in the personal-bests table (best reps). Always visible, even
     // with no data -- shows an empty-state note instead.
     function epley1RM(w, r){ return r === 1 ? w : w * (1 + r / 30); }
+    // Muscle-group classifier by exercise name, so new lifts file themselves. Order matters: first match wins.
+    const LIFT_GROUPS = ['Legs','Push','Pull','Arms','Core','Other'];
+    function liftGroup(name){
+      const n = name.toLowerCase();
+      if (/plank|dead bug|crunch|\bab\b|carry/.test(n)) return 'Core';
+      if (/curl|tricep/.test(n)) return 'Arms';
+      if (/squat|deadlift|rdl|hip thrust|step-up|lunge|calf|leg press|leg extension|good morning/.test(n)) return 'Legs';
+      if (/row|pull|chin|shrug|rear-delt|face pull|lat /.test(n)) return 'Pull';
+      if (/press|bench|push-up|lateral raise|front raise|fly|dip/.test(n)) return 'Push';
+      return 'Other';
+    }
     function renderStrength(){
-      const chipsEl = document.getElementById('strengthChips');
+      const groupsEl = document.getElementById('strengthGroups');
+      const recentEl = document.getElementById('strengthRecent');
       const emptyEl = document.getElementById('strengthEmpty');
       const chartCard = document.getElementById('strengthChartCard');
       const tableToggle = document.getElementById('strengthTableToggle');
       const prBlock = document.getElementById('strengthPRBlock');
       const deltaEl = document.getElementById('strengthDelta');
+      const titleEl = document.getElementById('strengthTitle');
 
       const lifts = LIFTS.filter(l => l.exercise && l.reps > 0 && l.weight_lbs >= 0 && (l.weight_lbs === 0 || l.reps <= 12));
       const byEx = {};
@@ -1101,7 +1136,7 @@
       const exercises = Object.keys(byEx);
 
       if (!exercises.length){
-        chipsEl.innerHTML = '';
+        groupsEl.innerHTML = '';
         chartCard.hidden = true; tableToggle.hidden = true; prBlock.hidden = true;
         deltaEl.textContent = '';
         emptyEl.textContent = 'No lifts logged yet. Log a few sessions and your estimated 1-rep max trend will show up here.';
@@ -1121,29 +1156,26 @@
       }
       const chartable = exercises.filter(ex => sessionsFor(ex).length > 0);
 
-      // Personal bests table, one row per exercise.
-      const prRows = exercises.map(ex => {
-        const weighted = byEx[ex].filter(l => l.weight_lbs > 0);
+      // Per-lift summary: best set (by e1RM, or most reps for bodyweight), last trained date.
+      const info = {};
+      exercises.forEach(ex => {
+        const rows = byEx[ex];
+        const lastDate = rows.reduce((m, l) => l.date > m ? l.date : m, '');
+        const weighted = rows.filter(l => l.weight_lbs > 0);
         if (weighted.length){
           let best = weighted[0], bestE = epley1RM(best.weight_lbs, best.reps);
           weighted.forEach(l => { const e = epley1RM(l.weight_lbs, l.reps); if (e > bestE){ best = l; bestE = e; } });
-          return `<tr><td>${escapeHtml(ex)}</td><td>${fmtNum(best.weight_lbs,1)} × ${best.reps}</td><td>${fmtNum(bestE,0)} lbs</td><td>${shortDate(best.date)}</td></tr>`;
+          info[ex] = {ex, lastDate, prDate:best.date, setTxt:`${fmtNum(best.weight_lbs,1)} × ${best.reps}`, e1rm:bestE};
+        } else {
+          let best = rows[0];
+          rows.forEach(l => { if (l.reps > best.reps) best = l; });
+          info[ex] = {ex, lastDate, prDate:best.date, setTxt:`BW × ${best.reps}`, e1rm:null};
         }
-        let best = byEx[ex][0];
-        byEx[ex].forEach(l => { if (l.reps > best.reps) best = l; });
-        return `<tr><td>${escapeHtml(ex)}</td><td>BW × ${best.reps}</td><td>—</td><td>${shortDate(best.date)}</td></tr>`;
       });
-      document.getElementById('strengthPRs').innerHTML =
-        '<thead><tr><th>Lift</th><th>Best set</th><th>Est. 1RM</th><th>Date</th></tr></thead><tbody>' + prRows.join('') + '</tbody>';
-
-      if (!chartable.length){
-        chipsEl.innerHTML = '';
-        chartCard.hidden = true; tableToggle.hidden = true;
-        deltaEl.textContent = '';
-        emptyEl.textContent = 'Only bodyweight sets logged so far — add a weighted lift to see an estimated 1RM trend.';
-        emptyEl.hidden = false;
-        return;
-      }
+      const now = new Date();
+      const cutoff = new Date(now.getTime() - 14 * 86400000);
+      const cutoffStr = cutoff.getFullYear() + '-' + String(cutoff.getMonth()+1).padStart(2,'0') + '-' + String(cutoff.getDate()).padStart(2,'0');
+      const isRecentPR = ex => info[ex].prDate >= cutoffStr && sessionsFor(ex).length > 1;
 
       // Default selection: the lift with the most sessions (ties -> most recently trained).
       if (!renderStrength.selected || !chartable.includes(renderStrength.selected)){
@@ -1152,29 +1184,80 @@
           return sb.length - sa.length || (sb[sb.length-1].date < sa[sa.length-1].date ? -1 : 1);
         })[0];
       }
-      chipsEl.innerHTML = chartable.map(ex =>
-        `<button type="button" class="chip" data-ex="${escapeHtml(ex)}" aria-pressed="${ex === renderStrength.selected}">${escapeHtml(ex)}</button>`).join('');
-      chipsEl.querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', () => {
-        renderStrength.selected = btn.dataset.ex; renderStrength();
-      }));
+      if (renderStrength.openGroup === undefined && renderStrength.selected) renderStrength.openGroup = liftGroup(renderStrength.selected);
 
-      const hist = sessionsFor(renderStrength.selected);
-      chartCard.hidden = false;
-      renderTrendChart(hist, {
-        chartId:'strengthChart', tooltipId:'strengthTooltip', deltaId:'strengthDelta', tableId:'strengthTable',
-        crosshairId:'strengthCrosshair', hoverDotId:'strengthHoverDot',
-        valueKey:'e1rm', unit:'lbs', decimals:0, tableValueLabel:'Est. 1RM', showWeek:false, periodLabel:'sessions',
-        onData: has => {
-          emptyEl.hidden = has;
-          chartCard.hidden = !has; tableToggle.hidden = !has;
-          if (!has){
-            document.getElementById('strengthChart').innerHTML = '';
-            document.getElementById('strengthTable').innerHTML = '';
-            deltaEl.textContent = '';
-            emptyEl.textContent = 'Log at least two sessions of this lift to see a trend.';
-          }
-        },
-      });
+      // Recent PRs shortcut row.
+      const recent = chartable.filter(isRecentPR).sort((a,b) => info[b].prDate < info[a].prDate ? -1 : 1).slice(0, 4);
+      recentEl.hidden = !recent.length;
+      recentEl.innerHTML = recent.length
+        ? '<span>Latest PRs:</span>' + recent.map(ex => `<button type="button" class="pill" data-ex="${escapeHtml(ex)}">${escapeHtml(ex)}</button>`).join('')
+        : '';
+
+      // Accordion by muscle group; lifts sorted most recently trained first.
+      const grouped = {};
+      exercises.forEach(ex => { (grouped[liftGroup(ex)] = grouped[liftGroup(ex)] || []).push(ex); });
+      groupsEl.innerHTML = LIFT_GROUPS.filter(g => grouped[g]).map(g => {
+        const exs = grouped[g].sort((a,b) => info[b].lastDate < info[a].lastDate ? -1 : (info[b].lastDate > info[a].lastDate ? 1 : a.localeCompare(b)));
+        const prs = exs.filter(isRecentPR).length;
+        const rows = exs.map(ex => {
+          const i = info[ex], can = chartable.includes(ex);
+          const meta = `${i.setTxt}${i.e1rm != null ? ` · est. 1RM ${fmtNum(i.e1rm,0)} lbs` : ''} · ${isRecentPR(ex) ? '<span class="pr-new">PR ' : '<span>'}${shortDate(i.prDate)}</span>`;
+          return `<button type="button" class="lift-row${can ? '' : ' static'}" data-ex="${escapeHtml(ex)}" ${can ? `aria-pressed="${ex === renderStrength.selected}"` : 'disabled'}>` +
+            `<div class="lift-row-name">${escapeHtml(ex)}</div><div class="lift-row-meta">${meta}</div></button>`;
+        }).join('');
+        return `<details class="lift-group" data-group="${g}"${g === renderStrength.openGroup ? ' open' : ''}><summary>${g}` +
+          `<span class="lift-group-count">${exs.length} lift${exs.length === 1 ? '' : 's'}</span>` +
+          `${prs ? `<span class="lift-group-badge">${prs} new PR${prs === 1 ? '' : 's'}</span>` : ''}</summary><div class="lift-rows">${rows}</div></details>`;
+      }).join('');
+
+      // One group open at a time.
+      groupsEl.querySelectorAll('details.lift-group').forEach(d => d.addEventListener('toggle', () => {
+        if (d.open){
+          renderStrength.openGroup = d.dataset.group;
+          groupsEl.querySelectorAll('details.lift-group').forEach(o => { if (o !== d) o.open = false; });
+        } else if (renderStrength.openGroup === d.dataset.group){
+          renderStrength.openGroup = null;
+        }
+      }));
+      function select(ex){
+        renderStrength.selected = ex;
+        renderStrength.openGroup = liftGroup(ex);
+        groupsEl.querySelectorAll('.lift-row[data-ex]').forEach(r => r.setAttribute('aria-pressed', String(r.dataset.ex === ex)));
+        groupsEl.querySelectorAll('details.lift-group').forEach(d => { d.open = d.dataset.group === renderStrength.openGroup; });
+        drawChart();
+        document.getElementById('strengthTitle').scrollIntoView({behavior:'smooth', block:'start'});
+      }
+      groupsEl.querySelectorAll('.lift-row:not(.static)').forEach(btn => btn.addEventListener('click', () => select(btn.dataset.ex)));
+      recentEl.querySelectorAll('.pill').forEach(btn => btn.addEventListener('click', () => select(btn.dataset.ex)));
+
+      function drawChart(){
+        if (!chartable.length){
+          chartCard.hidden = true; tableToggle.hidden = true;
+          deltaEl.textContent = '';
+          emptyEl.textContent = 'Only bodyweight sets logged so far — add a weighted lift to see an estimated 1RM trend.';
+          emptyEl.hidden = false;
+          return;
+        }
+        titleEl.textContent = 'Estimated 1-rep max · ' + renderStrength.selected;
+        const hist = sessionsFor(renderStrength.selected);
+        chartCard.hidden = false;
+        renderTrendChart(hist, {
+          chartId:'strengthChart', tooltipId:'strengthTooltip', deltaId:'strengthDelta', tableId:'strengthTable',
+          crosshairId:'strengthCrosshair', hoverDotId:'strengthHoverDot',
+          valueKey:'e1rm', unit:'lbs', decimals:0, tableValueLabel:'Est. 1RM', showWeek:false, periodLabel:'sessions',
+          onData: has => {
+            emptyEl.hidden = has;
+            chartCard.hidden = !has; tableToggle.hidden = !has;
+            if (!has){
+              document.getElementById('strengthChart').innerHTML = '';
+              document.getElementById('strengthTable').innerHTML = '';
+              deltaEl.textContent = '';
+              emptyEl.textContent = 'Log at least two sessions of this lift to see a trend.';
+            }
+          },
+        });
+      }
+      drawChart();
     }
     renderStrength();
 
