@@ -828,7 +828,7 @@
       // subtitle itself to read as a plain range, since the dashed segment/hollow dot already make
       // the last point's estimate status clear without repeating it in text there too.
       document.getElementById(cfg.deltaId).textContent =
-        `${fmtNum(first[cfg.valueKey], cfg.decimals)} → ${fmtNum(last[cfg.valueKey], cfg.decimals)} ${cfg.unit} (${delta<=0?'':'+'}${fmtNum(delta, cfg.decimals)} over ${sorted.length-1} ${periodLabel})`;
+        `${fmtNum(first[cfg.valueKey], cfg.decimals)} → ${fmtNum(last[cfg.valueKey], cfg.decimals)} ${cfg.unit} (${delta<=0?'':'+'}${fmtNum(delta, cfg.decimals)} over ${sorted.length-1} ${sorted.length-1 === 1 ? periodLabel.replace(/s$/, '') : periodLabel})`;
 
       document.getElementById(cfg.tableId).innerHTML =
         `<thead><tr><th>Date</th>${showWeek ? '<th>Wk</th>' : ''}<th>${cfg.tableValueLabel}</th></tr></thead><tbody>` +
