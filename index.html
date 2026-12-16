@@ -105,6 +105,8 @@
     font-family:inherit; font-size:12.5px; font-weight:600; padding:4px 10px; border-radius:99px;
     border:1px solid var(--accent); background:var(--surface-2); color:var(--ink); cursor:pointer;
   }
+  .recent-prs .pill[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--paper);}
+  .recent-prs .pill:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
   .lift-groups{display:flex; flex-direction:column; gap:8px;}
   details.lift-group{border:1px solid var(--line); border-radius:12px; background:var(--surface); overflow:hidden;}
   details.lift-group > summary{
@@ -479,6 +481,7 @@
   </section>
 
   <section id="strengthSection" class="tab-panel" role="tabpanel" aria-labelledby="tabBtnStrength" hidden>
+    <div class="recent-prs" id="strengthRecent" hidden></div>
     <div class="section-head stacked">
       <h2 id="strengthTitle">Estimated 1-rep max</h2>
       <span class="hint" id="strengthDelta"></span>
@@ -498,7 +501,6 @@
         <h2>Lifts by muscle group</h2>
         <span class="hint">Tap a lift to chart it. Best set and est. 1RM (Epley: weight &times; (1 + reps/30))</span>
       </div>
-      <div class="recent-prs" id="strengthRecent" hidden></div>
       <div class="lift-groups" id="strengthGroups"></div>
     </section>
   </section>
@@ -1190,7 +1192,7 @@
       const recent = chartable.filter(isRecentPR).sort((a,b) => info[b].prDate < info[a].prDate ? -1 : 1).slice(0, 4);
       recentEl.hidden = !recent.length;
       recentEl.innerHTML = recent.length
-        ? '<span>Latest PRs:</span>' + recent.map(ex => `<button type="button" class="pill" data-ex="${escapeHtml(ex)}">${escapeHtml(ex)}</button>`).join('')
+        ? '<span>Latest PRs:</span>' + recent.map(ex => `<button type="button" class="pill" data-ex="${escapeHtml(ex)}" aria-pressed="${ex === renderStrength.selected}">${escapeHtml(ex)}</button>`).join('')
         : '';
 
       // Accordion by muscle group; lifts sorted most recently trained first.
@@ -1222,6 +1224,7 @@
       function select(ex){
         renderStrength.selected = ex;
         renderStrength.openGroup = liftGroup(ex);
+        recentEl.querySelectorAll('.pill').forEach(r => r.setAttribute('aria-pressed', String(r.dataset.ex === ex)));
         groupsEl.querySelectorAll('.lift-row[data-ex]').forEach(r => r.setAttribute('aria-pressed', String(r.dataset.ex === ex)));
         groupsEl.querySelectorAll('details.lift-group').forEach(d => { d.open = d.dataset.group === renderStrength.openGroup; });
         drawChart();
