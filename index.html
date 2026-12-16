@@ -832,8 +832,8 @@
         `${fmtNum(first[cfg.valueKey], cfg.decimals)} → ${fmtNum(last[cfg.valueKey], cfg.decimals)} ${cfg.unit} (${delta<=0?'':'+'}${fmtNum(delta, cfg.decimals)} over ${sorted.length-1} ${sorted.length-1 === 1 ? periodLabel.replace(/s$/, '') : periodLabel})`;
 
       document.getElementById(cfg.tableId).innerHTML =
-        `<thead><tr><th>Date</th>${showWeek ? '<th>Wk</th>' : ''}<th>${cfg.tableValueLabel}</th></tr></thead><tbody>` +
-        sorted.slice().reverse().map(d => `<tr${d.estimate ? ' class="is-estimate-row"' : ''}><td>${shortDate(d.date)}</td>${showWeek ? `<td>${d.week != null ? d.week : ''}</td>` : ''}<td>${d.estimate ? '~' : ''}${fmtNum(d[cfg.valueKey], cfg.decimals)} ${cfg.unit}${d.estimate ? ' (est.)' : ''}</td></tr>`).join('') +
+        `<thead><tr><th>Date</th>${showWeek ? '<th>Wk</th>' : ''}<th>${cfg.tableValueLabel}</th>${cfg.extraKey ? `<th>${cfg.extraLabel}</th>` : ''}</tr></thead><tbody>` +
+        sorted.slice().reverse().map(d => `<tr${d.estimate ? ' class="is-estimate-row"' : ''}><td>${shortDate(d.date)}</td>${showWeek ? `<td>${d.week != null ? d.week : ''}</td>` : ''}<td>${d.estimate ? '~' : ''}${fmtNum(d[cfg.valueKey], cfg.decimals)} ${cfg.unit}${d.estimate ? ' (est.)' : ''}</td>${cfg.extraKey ? `<td>${d[cfg.extraKey] != null ? d[cfg.extraKey] : ''}</td>` : ''}</tr>`).join('') +
         '</tbody>';
 
       const hitRect = svg.querySelector('.weight-hit');
@@ -855,7 +855,7 @@
         const d = sorted[idx];
         const valPrefix = d.estimate ? '~' : '';
         const estimateNote = d.estimate ? ' (est.)' : '';
-        tooltip.innerHTML = `<div class="wt-val">${valPrefix}${fmtNum(d[cfg.valueKey], cfg.decimals)} ${cfg.unit}${estimateNote}</div><div class="wt-date">${shortDate(d.date)}${showWeek && d.week != null ? ` · wk ${d.week}` : ''}</div>`;
+        tooltip.innerHTML = `<div class="wt-val">${valPrefix}${fmtNum(d[cfg.valueKey], cfg.decimals)} ${cfg.unit}${estimateNote}</div><div class="wt-date">${shortDate(d.date)}${showWeek && d.week != null ? ` · wk ${d.week}` : ''}${cfg.extraKey && d[cfg.extraKey] != null ? ` · ${d[cfg.extraKey]}` : ''}</div>`;
         const cardRect = card.getBoundingClientRect();
         tooltip.style.left = (rect.left - cardRect.left + (px/W)*rect.width) + 'px';
         tooltip.style.top = (rect.top - cardRect.top + (py/H)*rect.height) + 'px';
@@ -1153,7 +1153,7 @@
         const perDate = {};
         byEx[ex].filter(l => l.weight_lbs > 0).forEach(l => {
           const e = epley1RM(l.weight_lbs, l.reps);
-          if (!perDate[l.date] || e > perDate[l.date].e1rm) perDate[l.date] = {date:l.date, e1rm:e};
+          if (!perDate[l.date] || e > perDate[l.date].e1rm) perDate[l.date] = {date:l.date, e1rm:e, bestSet:`${fmtNum(l.weight_lbs,1)} × ${l.reps}`};
         });
         return Object.values(perDate).sort((a,b) => a.date < b.date ? -1 : 1);
       }
@@ -1248,7 +1248,7 @@
         renderTrendChart(hist, {
           chartId:'strengthChart', tooltipId:'strengthTooltip', deltaId:'strengthDelta', tableId:'strengthTable',
           crosshairId:'strengthCrosshair', hoverDotId:'strengthHoverDot',
-          valueKey:'e1rm', unit:'lbs', decimals:0, tableValueLabel:'Est. 1RM', showWeek:false, periodLabel:'sessions',
+          valueKey:'e1rm', unit:'lbs', decimals:0, tableValueLabel:'Est. 1RM', extraKey:'bestSet', extraLabel:'Best set', showWeek:false, periodLabel:'sessions',
           onData: has => {
             emptyEl.hidden = has;
             chartCard.hidden = !has; tableToggle.hidden = !has;
