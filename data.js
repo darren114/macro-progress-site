@@ -16450,10 +16450,10 @@ window.MACRO_DATA = {
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "calories": 2648,
-   "protein_g": 162.9,
-   "carbs_g": 335.4,
-   "fat_g": 65.6,
+   "calories": 2732,
+   "protein_g": 166.3,
+   "carbs_g": 344.6,
+   "fat_g": 69.4,
    "meals": [
     {
      "time": "morning",
@@ -16514,9 +16514,19 @@ window.MACRO_DATA = {
      "fat_g": 30.1,
      "fiber_g": 5.9,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Pork potstickers x2, 21g each (42g), leftover from 12/14",
+     "calories": 84,
+     "protein_g": 3.4,
+     "carbs_g": 9.2,
+     "fat_g": 3.8,
+     "fiber_g": 0.5,
+     "confidence": "low-medium"
     }
    ],
-   "fiber_g": 17.9
+   "fiber_g": 18.4
   }
  },
  "WEIGHT_HISTORY": [
