@@ -16450,10 +16450,10 @@ window.MACRO_DATA = {
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "calories": 1610,
-   "protein_g": 104.1,
-   "carbs_g": 220.3,
-   "fat_g": 30.5,
+   "calories": 1704,
+   "protein_g": 106,
+   "carbs_g": 231.6,
+   "fat_g": 35.5,
    "meals": [
     {
      "time": "morning",
@@ -16494,9 +16494,19 @@ window.MACRO_DATA = {
      "fat_g": 28.1,
      "fiber_g": 5.7,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Loacker Quadratini Espresso wafer cookies x5",
+     "calories": 94,
+     "protein_g": 1.9,
+     "carbs_g": 11.3,
+     "fat_g": 5,
+     "fiber_g": 0.6,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 11.4
+   "fiber_g": 12
   }
  },
  "WEIGHT_HISTORY": [
