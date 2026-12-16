@@ -16450,10 +16450,10 @@ window.MACRO_DATA = {
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "calories": 2732,
-   "protein_g": 166.3,
-   "carbs_g": 344.6,
-   "fat_g": 69.4,
+   "calories": 2886,
+   "protein_g": 167.4,
+   "carbs_g": 357.8,
+   "fat_g": 79.8,
    "meals": [
     {
      "time": "morning",
@@ -16524,9 +16524,29 @@ window.MACRO_DATA = {
      "fat_g": 3.8,
      "fiber_g": 0.5,
      "confidence": "low-medium"
+    },
+    {
+     "time": "snack",
+     "description": "Dandelion Chocolate Nibby Toffee, 18g",
+     "calories": 95,
+     "protein_g": 0.6,
+     "carbs_g": 9,
+     "fat_g": 6.3,
+     "fiber_g": 0.5,
+     "confidence": "low"
+    },
+    {
+     "time": "snack",
+     "description": "Dandelion Chocolate Chocolate Dragee Macadamia x1, 10g",
+     "calories": 59,
+     "protein_g": 0.5,
+     "carbs_g": 4.2,
+     "fat_g": 4.1,
+     "fiber_g": 0.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 18.4
+   "fiber_g": 19.4
   }
  },
  "WEIGHT_HISTORY": [
