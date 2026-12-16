@@ -21582,7 +21582,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-16",
-   "exercise": "DB Hammer Curl",
+   "exercise": "DB Curl",
    "weight_lbs": 35,
    "reps": 9,
    "sets": 1,
@@ -21590,7 +21590,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-16",
-   "exercise": "DB Hammer Curl",
+   "exercise": "DB Curl",
    "weight_lbs": 30,
    "reps": 10,
    "sets": 1,
@@ -21598,7 +21598,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-16",
-   "exercise": "DB Hammer Curl",
+   "exercise": "DB Curl",
    "weight_lbs": 30,
    "reps": 9,
    "sets": 1,
