@@ -16450,10 +16450,10 @@ window.MACRO_DATA = {
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "calories": 1704,
-   "protein_g": 106,
-   "carbs_g": 231.6,
-   "fat_g": 35.5,
+   "calories": 2648,
+   "protein_g": 162.9,
+   "carbs_g": 335.4,
+   "fat_g": 65.6,
    "meals": [
     {
      "time": "morning",
@@ -16504,9 +16504,19 @@ window.MACRO_DATA = {
      "fat_g": 5,
      "fiber_g": 0.6,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Spaghetti: 259g cooked Garofalo Organic spaghetti, 193g Rao's Marinara, 156g dark meat chicken (no skin)",
+     "calories": 944,
+     "protein_g": 56.9,
+     "carbs_g": 103.8,
+     "fat_g": 30.1,
+     "fiber_g": 5.9,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 12
+   "fiber_g": 17.9
   }
  },
  "WEIGHT_HISTORY": [
