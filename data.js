@@ -18306,14 +18306,14 @@ window.MACRO_DATA = {
  "LIFTS": [
   {
    "date": "2026-11-09",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 25,
    "reps": 8,
    "sets": 1
   },
   {
    "date": "2026-11-09",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 35,
    "reps": 10,
    "sets": 3,
@@ -18372,28 +18372,28 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-09",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 15,
    "reps": 10,
    "sets": 1
   },
   {
    "date": "2026-11-09",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 12.5,
    "reps": 14,
    "sets": 1
   },
   {
    "date": "2026-11-09",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 12.5,
    "reps": 15,
    "sets": 1
   },
   {
    "date": "2026-11-09",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 35,
    "reps": 12,
    "sets": 3
@@ -18454,14 +18454,14 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-11",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 40,
    "reps": 10,
    "sets": 2
   },
   {
    "date": "2026-11-11",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 40,
    "reps": 9,
    "sets": 1
@@ -18490,7 +18490,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-11",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 25,
    "reps": 2,
    "sets": 1,
@@ -18498,7 +18498,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-11",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 20,
    "reps": 8,
    "sets": 3,
@@ -18506,7 +18506,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-11",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 10,
    "reps": 15,
    "sets": 1,
@@ -18514,14 +18514,14 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-11",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 12.5,
    "reps": 17,
    "sets": 1
   },
   {
    "date": "2026-11-11",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 15,
    "reps": 17,
    "sets": 1
@@ -18560,7 +18560,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Single-Leg RDL",
+   "exercise": "DB Single-Leg RDL",
    "weight_lbs": 52.5,
    "reps": 11,
    "sets": 1,
@@ -18568,7 +18568,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Single-Leg RDL",
+   "exercise": "DB Single-Leg RDL",
    "weight_lbs": 52.5,
    "reps": 8,
    "sets": 1,
@@ -18576,7 +18576,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Single-Leg RDL",
+   "exercise": "DB Single-Leg RDL",
    "weight_lbs": 52.5,
    "reps": 7,
    "sets": 1,
@@ -18632,7 +18632,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Hammer Curl",
+   "exercise": "DB Hammer Curl",
    "weight_lbs": 25,
    "reps": 14,
    "sets": 1,
@@ -18640,7 +18640,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Hammer Curl",
+   "exercise": "DB Hammer Curl",
    "weight_lbs": 30,
    "reps": 8,
    "sets": 1,
@@ -18648,7 +18648,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Hammer Curl",
+   "exercise": "DB Hammer Curl",
    "weight_lbs": 25,
    "reps": 11,
    "sets": 1,
@@ -18656,7 +18656,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 15,
    "sets": 1,
@@ -18664,7 +18664,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 10,
    "sets": 1,
@@ -18672,7 +18672,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-13",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 9,
    "sets": 1,
@@ -18680,7 +18680,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-16",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 40,
    "reps": 12,
    "sets": 1,
@@ -18688,7 +18688,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-16",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 15,
    "sets": 1,
@@ -18696,7 +18696,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-16",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -18704,7 +18704,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-16",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 15,
    "sets": 1,
@@ -18712,7 +18712,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-16",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -18720,7 +18720,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-16",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 15,
    "sets": 1,
@@ -18893,7 +18893,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-17",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 12.5,
    "reps": 15,
    "sets": 1,
@@ -18901,7 +18901,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-17",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 12,
    "sets": 1,
@@ -18909,7 +18909,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-17",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 12.5,
    "reps": 17,
    "sets": 1,
@@ -18917,7 +18917,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-17",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -18925,7 +18925,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-17",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 12.5,
    "reps": 17,
    "sets": 1,
@@ -18933,7 +18933,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-17",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -18965,7 +18965,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 40,
    "reps": 10,
    "sets": 1,
@@ -18973,7 +18973,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 16,
    "sets": 1,
@@ -18981,7 +18981,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 40,
    "reps": 13,
    "sets": 1,
@@ -18989,7 +18989,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 18,
    "sets": 1,
@@ -18997,7 +18997,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 40,
    "reps": 13,
    "sets": 1,
@@ -19005,7 +19005,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 20,
    "reps": 15,
    "sets": 1,
@@ -19013,7 +19013,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 40,
    "reps": 15,
    "sets": 1,
@@ -19021,7 +19021,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 22.5,
    "reps": 15,
    "sets": 1,
@@ -19037,7 +19037,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 20,
    "reps": 12,
    "sets": 1,
@@ -19053,7 +19053,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 20,
    "reps": 13,
    "sets": 1,
@@ -19069,7 +19069,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-18",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 20,
    "reps": 12,
    "sets": 1,
@@ -19077,7 +19077,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-19",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 15,
    "reps": 18,
    "sets": 1,
@@ -19093,7 +19093,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-19",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 16,
    "sets": 1,
@@ -19109,7 +19109,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-19",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 15,
    "sets": 1,
@@ -19125,7 +19125,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-19",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 16,
    "sets": 1,
@@ -19325,7 +19325,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-20",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 52.5,
    "reps": 20,
    "sets": 1,
@@ -19333,7 +19333,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-20",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 105,
    "reps": 20,
    "sets": 1,
@@ -19341,7 +19341,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-20",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "Barbell Single-Leg Calf Raise",
    "weight_lbs": 165,
    "reps": 10,
    "sets": 1,
@@ -19389,7 +19389,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-23",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 45,
    "reps": 10,
    "sets": 3,
@@ -19397,7 +19397,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-23",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 90,
    "reps": 17,
    "sets": 1,
@@ -19405,7 +19405,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-23",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 90,
    "reps": 18,
    "sets": 1,
@@ -19413,7 +19413,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-23",
-   "exercise": "Single-Leg Calf Raise",
+   "exercise": "DB Single-Leg Calf Raise",
    "weight_lbs": 90,
    "reps": 17,
    "sets": 1,
@@ -19572,7 +19572,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-24",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 13,
    "sets": 1,
@@ -19580,7 +19580,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-24",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -19588,7 +19588,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-24",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 13,
    "sets": 1,
@@ -19596,7 +19596,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-24",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -19604,7 +19604,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-24",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 11,
    "sets": 1,
@@ -19612,7 +19612,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-24",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 11,
    "sets": 1,
@@ -19652,7 +19652,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 45,
    "reps": 11,
    "sets": 1,
@@ -19660,7 +19660,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 22.5,
    "reps": 12,
    "sets": 1,
@@ -19668,7 +19668,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 45,
    "reps": 11,
    "sets": 1,
@@ -19676,7 +19676,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 22.5,
    "reps": 9,
    "sets": 1,
@@ -19684,7 +19684,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 45,
    "reps": 12,
    "sets": 1,
@@ -19692,7 +19692,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 12,
    "sets": 1,
@@ -19700,7 +19700,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 45,
    "reps": 12,
    "sets": 1,
@@ -19708,7 +19708,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 13,
    "sets": 1,
@@ -19724,7 +19724,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 22.5,
    "reps": 11,
    "sets": 1,
@@ -19740,7 +19740,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 22.5,
    "reps": 12,
    "sets": 1,
@@ -19756,7 +19756,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-25",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 22.5,
    "reps": 12,
    "sets": 1,
@@ -19764,7 +19764,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-26",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 12,
    "sets": 1,
@@ -19780,7 +19780,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-26",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 14,
    "sets": 1,
@@ -19796,7 +19796,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-26",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 14,
    "sets": 1,
@@ -19812,7 +19812,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-26",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 13,
    "sets": 1,
@@ -20084,7 +20084,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-30",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 165,
    "reps": 11,
    "sets": 1,
@@ -20092,7 +20092,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-30",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 165,
    "reps": 12,
    "sets": 1,
@@ -20100,7 +20100,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-30",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 165,
    "reps": 12,
    "sets": 1,
@@ -20265,7 +20265,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-01",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 17.5,
    "reps": 15,
    "sets": 1,
@@ -20273,7 +20273,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-01",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 40,
    "reps": 14,
    "sets": 1,
@@ -20281,7 +20281,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-01",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 13,
    "sets": 1,
@@ -20289,7 +20289,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-01",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 45,
    "reps": 12,
    "sets": 1,
@@ -20345,7 +20345,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 50,
    "reps": 10,
    "sets": 1,
@@ -20353,7 +20353,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 50,
    "reps": 11,
    "sets": 1,
@@ -20361,7 +20361,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 50,
    "reps": 9,
    "sets": 1,
@@ -20369,7 +20369,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 12,
    "sets": 1,
@@ -20377,7 +20377,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 13,
    "sets": 1,
@@ -20385,7 +20385,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 14,
    "sets": 1,
@@ -20393,7 +20393,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 22.5,
    "reps": 12,
    "sets": 1,
@@ -20401,7 +20401,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 22.5,
    "reps": 9,
    "sets": 1,
@@ -20409,7 +20409,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-02",
-   "exercise": "Incline Curl",
+   "exercise": "DB Incline Curl",
    "weight_lbs": 22.5,
    "reps": 8,
    "sets": 1,
@@ -20417,7 +20417,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-03",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 12,
    "sets": 1,
@@ -20433,7 +20433,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-03",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 13,
    "sets": 1,
@@ -20449,7 +20449,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-03",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 13,
    "sets": 1,
@@ -20665,7 +20665,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-07",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 185,
    "reps": 9,
    "sets": 1,
@@ -20673,7 +20673,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-07",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 185,
    "reps": 11,
    "sets": 1,
@@ -20681,7 +20681,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-07",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 185,
    "reps": 11,
    "sets": 1,
@@ -20727,7 +20727,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-07",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 25,
    "reps": 10,
    "sets": 1,
@@ -20735,7 +20735,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-07",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 25,
    "reps": 12,
    "sets": 1,
@@ -20743,7 +20743,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-07",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 45,
    "reps": 8,
    "sets": 1,
@@ -20823,7 +20823,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 14,
    "sets": 1,
@@ -20831,7 +20831,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 45,
    "reps": 12,
    "sets": 1,
@@ -20839,7 +20839,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 12,
    "sets": 1,
@@ -20847,7 +20847,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 45,
    "reps": 15,
    "sets": 1,
@@ -20903,7 +20903,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 50,
    "reps": 8,
    "sets": 1,
@@ -20911,7 +20911,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 45,
    "reps": 10,
    "sets": 1,
@@ -20919,7 +20919,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Chest-Supported Row",
+   "exercise": "DB Chest-Supported Row",
    "weight_lbs": 45,
    "reps": 11,
    "sets": 1,
@@ -20927,7 +20927,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 11,
    "sets": 1,
@@ -20935,7 +20935,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 10,
    "sets": 1,
@@ -20943,7 +20943,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Rear-Delt Fly",
+   "exercise": "DB Rear-Delt Fly",
    "weight_lbs": 17.5,
    "reps": 12,
    "sets": 1,
@@ -20951,7 +20951,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Hammer Curl",
+   "exercise": "DB Hammer Curl",
    "weight_lbs": 30,
    "reps": 12,
    "sets": 1,
@@ -20959,7 +20959,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Hammer Curl",
+   "exercise": "DB Hammer Curl",
    "weight_lbs": 30,
    "reps": 13,
    "sets": 1,
@@ -20967,7 +20967,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-09",
-   "exercise": "Hammer Curl",
+   "exercise": "DB Hammer Curl",
    "weight_lbs": 30,
    "reps": 13,
    "sets": 1,
@@ -20975,7 +20975,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-10",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 16,
    "sets": 1,
@@ -20991,7 +20991,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-10",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 15,
    "sets": 1,
@@ -21007,7 +21007,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-10",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 15,
    "sets": 1,
@@ -21239,7 +21239,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-14",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 185,
    "reps": 10,
    "sets": 1,
@@ -21247,7 +21247,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-14",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 185,
    "reps": 12,
    "sets": 1,
@@ -21255,7 +21255,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-14",
-   "exercise": "Back Squat",
+   "exercise": "Barbell Back Squat",
    "weight_lbs": 185,
    "reps": 12,
    "sets": 1,
@@ -21287,7 +21287,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-14",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 45,
    "reps": 10,
    "sets": 1,
@@ -21295,7 +21295,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-14",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 45,
    "reps": 10,
    "sets": 1,
@@ -21303,7 +21303,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-14",
-   "exercise": "Bulgarian Split Squat",
+   "exercise": "DB Bulgarian Split Squat",
    "weight_lbs": 45,
    "reps": 8,
    "sets": 1,
@@ -21404,7 +21404,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 14,
    "sets": 1,
@@ -21412,7 +21412,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 50,
    "reps": 12,
    "sets": 1,
@@ -21420,7 +21420,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Lateral Raise",
+   "exercise": "DB Lateral Raise",
    "weight_lbs": 20,
    "reps": 13,
    "sets": 1,
@@ -21428,7 +21428,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Overhead Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 50,
    "reps": 12,
    "sets": 1,
