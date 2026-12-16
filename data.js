@@ -20044,7 +20044,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-27",
-   "exercise": "Barbell Calf Raise",
+   "exercise": "Barbell Standing Calf Raise",
    "weight_lbs": 135,
    "reps": 17,
    "sets": 1,
@@ -20052,7 +20052,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-11-27",
-   "exercise": "Barbell Calf Raise",
+   "exercise": "Barbell Standing Calf Raise",
    "weight_lbs": 155,
    "reps": 17,
    "sets": 1,
@@ -20751,7 +20751,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Bench Press",
+   "exercise": "Barbell Bench Press",
    "weight_lbs": 145,
    "reps": 10,
    "sets": 1,
@@ -20759,7 +20759,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Bench Press",
+   "exercise": "Barbell Bench Press",
    "weight_lbs": 145,
    "reps": 10,
    "sets": 1,
@@ -20767,7 +20767,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Bench Press",
+   "exercise": "Barbell Bench Press",
    "weight_lbs": 145,
    "reps": 9,
    "sets": 1,
@@ -20775,7 +20775,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Overhead Press",
+   "exercise": "Barbell Overhead Press",
    "weight_lbs": 95,
    "reps": 7,
    "sets": 1,
@@ -20783,7 +20783,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Overhead Press",
+   "exercise": "Barbell Overhead Press",
    "weight_lbs": 95,
    "reps": 8,
    "sets": 1,
@@ -20791,7 +20791,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-08",
-   "exercise": "Overhead Press",
+   "exercise": "Barbell Overhead Press",
    "weight_lbs": 95,
    "reps": 7,
    "sets": 1,
@@ -21023,7 +21023,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-10",
-   "exercise": "Lying Triceps Extension",
+   "exercise": "Barbell Lying Triceps Extension",
    "weight_lbs": 75,
    "reps": 12,
    "sets": 1,
@@ -21039,7 +21039,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-10",
-   "exercise": "Lying Triceps Extension",
+   "exercise": "Barbell Lying Triceps Extension",
    "weight_lbs": 75,
    "reps": 12,
    "sets": 1,
@@ -21055,7 +21055,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-10",
-   "exercise": "Lying Triceps Extension",
+   "exercise": "Barbell Lying Triceps Extension",
    "weight_lbs": 75,
    "reps": 11,
    "sets": 1,
@@ -21151,7 +21151,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-11",
-   "exercise": "Front Squat",
+   "exercise": "Barbell Front Squat",
    "weight_lbs": 155,
    "reps": 10,
    "sets": 1,
@@ -21159,7 +21159,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-11",
-   "exercise": "Front Squat",
+   "exercise": "Barbell Front Squat",
    "weight_lbs": 155,
    "reps": 10,
    "sets": 1,
@@ -21167,7 +21167,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-11",
-   "exercise": "Front Squat",
+   "exercise": "Barbell Front Squat",
    "weight_lbs": 155,
    "reps": 10,
    "sets": 1,
@@ -21175,7 +21175,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-11",
-   "exercise": "Front Squat",
+   "exercise": "Barbell Front Squat",
    "weight_lbs": 155,
    "reps": 10,
    "sets": 1,
@@ -21332,7 +21332,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Bench Press",
+   "exercise": "Barbell Bench Press",
    "weight_lbs": 145,
    "reps": 9,
    "sets": 1,
@@ -21340,7 +21340,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Bench Press",
+   "exercise": "Barbell Bench Press",
    "weight_lbs": 145,
    "reps": 8,
    "sets": 1,
@@ -21348,7 +21348,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Bench Press",
+   "exercise": "Barbell Bench Press",
    "weight_lbs": 145,
    "reps": 8,
    "sets": 1,
@@ -21356,7 +21356,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Overhead Press",
+   "exercise": "Barbell Overhead Press",
    "weight_lbs": 95,
    "reps": 8,
    "sets": 1,
@@ -21364,7 +21364,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Overhead Press",
+   "exercise": "Barbell Overhead Press",
    "weight_lbs": 95,
    "reps": 10,
    "sets": 1,
@@ -21372,7 +21372,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-15",
-   "exercise": "Overhead Press",
+   "exercise": "Barbell Overhead Press",
    "weight_lbs": 95,
    "reps": 9,
    "sets": 1,
