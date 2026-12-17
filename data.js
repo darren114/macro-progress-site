@@ -16550,10 +16550,10 @@ window.MACRO_DATA = {
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "calories": 2012,
-   "protein_g": 143.4,
-   "carbs_g": 258.8,
-   "fat_g": 40.8,
+   "calories": 3414,
+   "protein_g": 202.2,
+   "carbs_g": 425.4,
+   "fat_g": 96.3,
    "meals": [
     {
      "time": "morning",
@@ -16624,9 +16624,69 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0.9,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Wonderful (Millbrae) chicken chow mein, 330g (200g + 130g)",
+     "calories": 569,
+     "protein_g": 21.5,
+     "carbs_g": 72.6,
+     "fat_g": 21.5,
+     "fiber_g": 4.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Wonderful (Millbrae) cilantro beef, 175g (106g + 69g)",
+     "calories": 297,
+     "protein_g": 26,
+     "carbs_g": 9,
+     "fat_g": 17.5,
+     "fiber_g": 1.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Wonderful (Millbrae) eggplant in sweet sauce, 42g",
+     "calories": 62,
+     "protein_g": 0.5,
+     "carbs_g": 6,
+     "fat_g": 4,
+     "fiber_g": 1.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Bites of chicken + cilantro beef from wife's plate 15g",
+     "calories": 26,
+     "protein_g": 1.5,
+     "carbs_g": 2,
+     "fat_g": 1.3,
+     "fiber_g": 0.2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Winter melon soup (Wonderful): broth 182g, melon 97g, beef spare rib meat 20g (29g minus 9g bone)",
+     "calories": 88,
+     "protein_g": 5.8,
+     "carbs_g": 4,
+     "fat_g": 5.2,
+     "fiber_g": 0.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "TP Tea Strawberry Milk Smoothie, oat milk sub, 100% sugar, ~20 oz",
+     "calories": 360,
+     "protein_g": 3.5,
+     "carbs_g": 73,
+     "fat_g": 6,
+     "fiber_g": 1.7,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 11.8
+   "fiber_g": 21.2
   }
  },
  "WEIGHT_HISTORY": [
