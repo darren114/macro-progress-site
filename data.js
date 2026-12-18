@@ -16690,10 +16690,10 @@ window.MACRO_DATA = {
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "calories": 1734,
-   "protein_g": 113,
-   "carbs_g": 228,
-   "fat_g": 36.7,
+   "calories": 2583,
+   "protein_g": 198.4,
+   "carbs_g": 288.5,
+   "fat_g": 64,
    "meals": [
     {
      "time": "morning",
@@ -16774,9 +16774,29 @@ window.MACRO_DATA = {
      "fat_g": 1.5,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Beef jerky (People's Choice, Original), 105g",
+     "calories": 375,
+     "protein_g": 67.5,
+     "carbs_g": 0,
+     "fat_g": 9.4,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Wonderful (Millbrae) chicken chow mein, leftover, 275g",
+     "calories": 474,
+     "protein_g": 17.9,
+     "carbs_g": 60.5,
+     "fat_g": 17.9,
+     "fiber_g": 3.6,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 12.5
+   "fiber_g": 16.1
   }
  },
  "WEIGHT_HISTORY": [
@@ -22018,4 +22038,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'd70e58a482b7';
+window.MACRO_DATA_VERSION = 'b6a4fd523bd9';
