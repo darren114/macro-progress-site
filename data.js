@@ -16690,10 +16690,10 @@ window.MACRO_DATA = {
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "calories": 144,
-   "protein_g": 28,
-   "carbs_g": 3.7,
-   "fat_g": 1,
+   "calories": 1257,
+   "protein_g": 93.3,
+   "carbs_g": 136.7,
+   "fat_g": 33.9,
    "meals": [
     {
      "time": "morning",
@@ -16704,9 +16704,59 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 1.4,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Garofalo Organic spaghetti, cooked, 244g",
+     "calories": 437,
+     "protein_g": 12.4,
+     "carbs_g": 89.1,
+     "fat_g": 2.2,
+     "fiber_g": 4.1,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Dark meat chicken (no skin), 170g",
+     "calories": 355,
+     "protein_g": 44.2,
+     "carbs_g": 0,
+     "fat_g": 18.5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Rao's marinara, ~150g effective (175g on scale incl. added rinse water)",
+     "calories": 120,
+     "protein_g": 2.4,
+     "carbs_g": 7.2,
+     "fat_g": 8.4,
+     "fiber_g": 1.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Caprese tomatoes, diced, 147g",
+     "calories": 26,
+     "protein_g": 1.3,
+     "carbs_g": 5.7,
+     "fat_g": 0.3,
+     "fiber_g": 1.8,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "TP Tea Tie Guan Yin Milk Tea, 20 oz, 50% sugar, no ice, grass jelly",
+     "calories": 175,
+     "protein_g": 5,
+     "carbs_g": 31,
+     "fat_g": 3.5,
+     "fiber_g": 0.2,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 1.4
+   "fiber_g": 8.7
   }
  },
  "WEIGHT_HISTORY": [
