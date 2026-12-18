@@ -16800,10 +16800,10 @@ window.MACRO_DATA = {
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "calories": 601,
-   "protein_g": 41,
-   "carbs_g": 104.6,
-   "fat_g": 1,
+   "calories": 1466,
+   "protein_g": 83,
+   "carbs_g": 204.6,
+   "fat_g": 34,
    "meals": [
     {
      "time": "morning",
@@ -16834,9 +16834,19 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 1,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Ike's Sandwiches tuna sandwich on wheat Dutch crunch roll, whole (245g + 230g halves = 475g)",
+     "calories": 865,
+     "protein_g": 42,
+     "carbs_g": 100,
+     "fat_g": 33,
+     "fiber_g": 8,
+     "confidence": "medium-low"
     }
    ],
-   "fiber_g": 4.7
+   "fiber_g": 12.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -22148,4 +22158,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'c1a6cf3e03ee';
+window.MACRO_DATA_VERSION = '0e5fd386141a';
