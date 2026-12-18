@@ -517,6 +517,20 @@
   document.write('<script src="data.js?v=' + Math.floor(Date.now() / 60000) + '"><\/script>');
 </script>
 <script>
+  // Reload when the user returns after >30s away (or the page is restored from bfcache),
+  // so phones never keep showing stale data. Uses the per-minute data.js cache-bust above.
+  (function () {
+    var hiddenAt = 0, AWAY_MS = 30000;
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'hidden') { hiddenAt = Date.now(); }
+      else if (hiddenAt && Date.now() - hiddenAt > AWAY_MS) { location.reload(); }
+    });
+    window.addEventListener('pageshow', function (e) {
+      if (e.persisted) { location.reload(); }
+    });
+  })();
+</script>
+<script>
   const { TARGETS_HISTORY, DAYS, WEIGHT_DAILY, STEPS_HISTORY } = window.MACRO_DATA;
   const LIFTS = window.MACRO_DATA.LIFTS || [];
   // Days excluded from weekly math (logs/excluded_days.csv), e.g. Thanksgiving off-tracking.
