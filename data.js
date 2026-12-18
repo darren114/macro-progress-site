@@ -22029,6 +22029,13 @@ window.MACRO_DATA = {
    "reps": 65,
    "sets": 1,
    "rpe": 9
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Front Squat",
+   "weight_lbs": 165,
+   "reps": 9,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22038,4 +22045,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'b6a4fd523bd9';
+window.MACRO_DATA_VERSION = '7966619eb79c';
