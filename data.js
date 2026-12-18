@@ -16690,10 +16690,10 @@ window.MACRO_DATA = {
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "calories": 1257,
-   "protein_g": 93.3,
-   "carbs_g": 136.7,
-   "fat_g": 33.9,
+   "calories": 1734,
+   "protein_g": 113,
+   "carbs_g": 228,
+   "fat_g": 36.7,
    "meals": [
     {
      "time": "morning",
@@ -16754,9 +16754,29 @@ window.MACRO_DATA = {
      "fat_g": 3.5,
      "fiber_g": 0.2,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Cereal bowl: Kix 51g + Fairlife fat-free milk 238g + sugar 16g",
+     "calories": 347,
+     "protein_g": 16.7,
+     "carbs_g": 65.3,
+     "fat_g": 1.3,
+     "fiber_g": 3.8,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Trader Joe's Chocolate Pudding, 1 container (100g)",
+     "calories": 130,
+     "protein_g": 3,
+     "carbs_g": 26,
+     "fat_g": 1.5,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 8.7
+   "fiber_g": 12.5
   }
  },
  "WEIGHT_HISTORY": [
