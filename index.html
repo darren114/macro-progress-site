@@ -512,7 +512,10 @@
   </section>
 </div>
 
-<script src="data.js"></script>
+<script>
+  // Cache-bust data.js (per-minute) so phones/browsers never show a stale copy after a sync.
+  document.write('<script src="data.js?v=' + Math.floor(Date.now() / 60000) + '"><\/script>');
+</script>
 <script>
   const { TARGETS_HISTORY, DAYS, WEIGHT_DAILY, STEPS_HISTORY } = window.MACRO_DATA;
   const LIFTS = window.MACRO_DATA.LIFTS || [];
