@@ -15480,19 +15480,19 @@ window.MACRO_DATA = {
   },
   "2026-12-08": {
    "date": "2026-12-08",
-   "calories": 3064,
+   "calories": 3077,
    "protein_g": 152.9,
-   "carbs_g": 474.2,
+   "carbs_g": 476.8,
    "fat_g": 67.6,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (34.9g) + Orgain Organic Vegan chocolate protein 1 scoop (~23g) + matcha 2 tsp (~4g)",
-     "calories": 219,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (34.9g) + Orgain Organic Vegan chocolate protein 1 scoop (~23g) + matcha 8g",
+     "calories": 232,
      "protein_g": 38.5,
-     "carbs_g": 11.2,
+     "carbs_g": 13.8,
      "fat_g": 3.3,
-     "fiber_g": 4.9,
+     "fiber_g": 6.2,
      "confidence": "high"
     },
     {
@@ -15646,23 +15646,23 @@ window.MACRO_DATA = {
      "confidence": "medium"
     }
    ],
-   "fiber_g": 26.2
+   "fiber_g": 27.5
   },
   "2026-12-09": {
    "date": "2026-12-09",
-   "calories": 2125,
+   "calories": 2138,
    "protein_g": 140.5,
-   "carbs_g": 309.9,
+   "carbs_g": 312.5,
    "fat_g": 33.9,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -15726,23 +15726,23 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 12
+   "fiber_g": 13.3
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "calories": 3176,
+   "calories": 3189,
    "protein_g": 209.6,
-   "carbs_g": 391.7,
+   "carbs_g": 394.3,
    "fat_g": 80.5,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -15816,23 +15816,23 @@ window.MACRO_DATA = {
      "confidence": "medium"
     }
    ],
-   "fiber_g": 19.6
+   "fiber_g": 20.9
   },
   "2026-12-11": {
    "date": "2026-12-11",
-   "calories": 3354,
+   "calories": 3367,
    "protein_g": 202.3,
-   "carbs_g": 396.7,
+   "carbs_g": 399.3,
    "fat_g": 100.9,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -15966,23 +15966,23 @@ window.MACRO_DATA = {
      "confidence": "medium-low"
     }
    ],
-   "fiber_g": 19.5
+   "fiber_g": 20.8
   },
   "2026-12-12": {
    "date": "2026-12-12",
-   "calories": 3525,
+   "calories": 3538,
    "protein_g": 174.3,
-   "carbs_g": 473.1,
+   "carbs_g": 475.7,
    "fat_g": 102,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -16186,23 +16186,23 @@ window.MACRO_DATA = {
      "confidence": "medium"
     }
    ],
-   "fiber_g": 12.4
+   "fiber_g": 13.7
   },
   "2026-12-13": {
    "date": "2026-12-13",
-   "calories": 2494,
+   "calories": 2507,
    "protein_g": 144.3,
-   "carbs_g": 261.7,
+   "carbs_g": 264.3,
    "fat_g": 95.3,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -16286,23 +16286,23 @@ window.MACRO_DATA = {
      "confidence": "low-medium"
     }
    ],
-   "fiber_g": 19.9
+   "fiber_g": 21.2
   },
   "2026-12-14": {
    "date": "2026-12-14",
-   "calories": 3038,
+   "calories": 3051,
    "protein_g": 188,
-   "carbs_g": 416.8,
+   "carbs_g": 419.4,
    "fat_g": 63.5,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -16446,23 +16446,23 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 22.4
+   "fiber_g": 23.7
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "calories": 2886,
+   "calories": 2899,
    "protein_g": 167.4,
-   "carbs_g": 357.8,
+   "carbs_g": 360.4,
    "fat_g": 79.8,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -16546,23 +16546,23 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 19.4
+   "fiber_g": 20.7
   },
   "2026-12-16": {
    "date": "2026-12-16",
-   "calories": 3414,
+   "calories": 3427,
    "protein_g": 202.2,
-   "carbs_g": 425.4,
+   "carbs_g": 428,
    "fat_g": 96.3,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -16686,23 +16686,23 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 21.2
+   "fiber_g": 22.5
   },
   "2026-12-17": {
    "date": "2026-12-17",
-   "calories": 2583,
+   "calories": 2596,
    "protein_g": 198.4,
-   "carbs_g": 288.5,
+   "carbs_g": 291.1,
    "fat_g": 64,
    "meals": [
     {
      "time": "morning",
-     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 2 tsp (~4g)",
-     "calories": 144,
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
      "protein_g": 28,
-     "carbs_g": 3.7,
+     "carbs_g": 6.3,
      "fat_g": 1,
-     "fiber_g": 1.4,
+     "fiber_g": 2.7,
      "confidence": "high"
     },
     {
@@ -16796,7 +16796,7 @@ window.MACRO_DATA = {
      "confidence": "medium"
     }
    ],
-   "fiber_g": 16.1
+   "fiber_g": 17.4
   },
   "2026-12-18": {
    "date": "2026-12-18",
@@ -22128,4 +22128,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '37844f6e580e';
+window.MACRO_DATA_VERSION = '35be752857b5';
