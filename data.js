@@ -22036,6 +22036,69 @@ window.MACRO_DATA = {
    "weight_lbs": 165,
    "reps": 9,
    "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Front Squat",
+   "weight_lbs": 165,
+   "reps": 9,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Front Squat",
+   "weight_lbs": 165,
+   "reps": 8,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Front Squat",
+   "weight_lbs": 165,
+   "reps": 9,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Standing Calf Raise",
+   "weight_lbs": 185,
+   "reps": 18,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Standing Calf Raise",
+   "weight_lbs": 185,
+   "reps": 16,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Standing Calf Raise",
+   "weight_lbs": 185,
+   "reps": 16,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Hip Thrust",
+   "weight_lbs": 185,
+   "reps": 10,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Hip Thrust",
+   "weight_lbs": 185,
+   "reps": 11,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Barbell Hip Thrust",
+   "weight_lbs": 185,
+   "reps": 12,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22045,4 +22108,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '7966619eb79c';
+window.MACRO_DATA_VERSION = '1c4b0847ea21';
