@@ -256,12 +256,31 @@
   .day-macros.is-estimate b{color:var(--accent-strong);}
   .day-macros-label{font-style:normal; font-weight:700; color:var(--muted); margin-left:2px;}
 
-  .week-avg{display:flex; flex-direction:column; gap:6px;}
-  .week-avg-heading{font-size:12px; font-weight:700; letter-spacing:.03em; text-transform:uppercase; color:var(--muted);}
-  .week-avg-line{display:flex; gap:14px; font-size:14px; flex-wrap:wrap;}
-  .week-avg-line .avg-over{color:var(--over);}
-  .week-avg-line .avg-ok{color:var(--good);}
-  .week-avg-line .avg-untracked{color:var(--muted);}
+  /* Weekly-average card -- the graded number (coach's within-10g rule), so it's the most
+     prominent block on the Macros tab. Big values, per-macro status chip. */
+  .week-avg{
+    display:flex; flex-direction:column; gap:10px; background:var(--surface);
+    border:1px solid var(--line); border-radius:16px; padding:16px; box-shadow:var(--shadow);
+  }
+  .week-avg-title{font-size:18px; font-weight:800; letter-spacing:-.01em; color:var(--ink);}
+  .week-avg-heading{font-size:13px; font-weight:600; color:var(--muted); margin-top:-6px;}
+  .week-avg-line{display:grid; grid-template-columns:repeat(3,1fr); gap:8px;}
+  .avg-cell{
+    display:flex; flex-direction:column; gap:3px; padding:10px 10px 9px; border-radius:12px;
+    border:1px solid var(--line); border-top-width:4px; background:var(--surface-2);
+  }
+  .avg-cell .avg-label{font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
+  .avg-cell .avg-big{font-size:30px; font-weight:800; line-height:1.05; letter-spacing:-.02em;}
+  .avg-cell .avg-target{font-size:13px; color:var(--muted);}
+  .avg-cell .avg-target, .avg-cell .avg-chip, .avg-cell .avg-label{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;}
+  .avg-cell .avg-chip{font-size:12.5px; font-weight:700; margin-top:2px;}
+  .avg-cell.avg-ok{border-top-color:var(--good);}
+  .avg-cell.avg-ok .avg-big, .avg-cell.avg-ok .avg-chip{color:var(--good);}
+  .avg-cell.avg-over{border-top-color:var(--over);}
+  .avg-cell.avg-over .avg-big, .avg-cell.avg-over .avg-chip{color:var(--over);}
+  .avg-cell.avg-untracked{border-top-color:var(--line); border-style:dashed;}
+  .avg-cell.avg-untracked .avg-big{color:var(--muted);}
+  .week-avg-why{font-size:12.5px; line-height:1.4; color:var(--muted);}
 
   .weight-card{padding:14px 16px 10px; position:relative;}
   .weight-card svg{width:100%; height:150px; display:block; overflow:visible;}
@@ -356,8 +375,10 @@
       </div>
       <button class="week-jump-btn" id="todayBtn" type="button" hidden>Back to today</button>
       <div class="week-avg">
+        <div class="week-avg-title">Weekly average</div>
         <div class="week-avg-heading" id="weekAvgHeading">Daily average so far</div>
         <div class="week-avg-line mono" id="weekAvgLine"></div>
+        <div class="week-avg-why">This is what your coach grades: your daily average for the week must land within 10g of target (protein just needs to stay above it).</div>
       </div>
       <div class="week-left">
         <div class="week-left-heading">Left this week</div>
@@ -1457,17 +1478,20 @@
       const untrackedHeadingNote = weekUntrackedKeys.length
         ? ` · ${weekUntrackedKeys.map(k => MACRO_META[k].label).join('/')} not tracked this week`
         : '';
-      document.getElementById('weekAvgHeading').textContent = `Daily average so far · ${elapsedDates.length} of ${countedDates.length} days${untrackedHeadingNote}`;
+      document.getElementById('weekAvgHeading').textContent = `Per-day average · ${elapsedDates.length} of ${countedDates.length} days so far${untrackedHeadingNote}`;
       document.getElementById('weekAvgLine').innerHTML = Object.keys(MACRO_META).map(k => {
         const meta = MACRO_META[k];
         const avgVal = weekEatenTotal[k] / elapsedCount;
         const targetVal = weekTargetTotal[k] / (countedDates.length || 1);
-        const label = meta.label[0];
         if (!isMacroTracked(weekTrackTargets, k)){
-          return `<span>${label} <b class="avg-untracked">${fmtNum(avgVal)}</b></span>`;
+          return `<div class="avg-cell avg-untracked"><span class="avg-label">${meta.label}</span><span class="avg-big">${fmtNum(avgVal)}</span><span class="avg-target">not tracked</span></div>`;
         }
         const outOfRange = isMacroOutOfRange(k, avgVal, targetVal);
-        return `<span>${label} <b class="${outOfRange ? 'avg-over' : 'avg-ok'}">${fmtNum(avgVal)}</b>/${fmtNum(targetVal)}</span>`;
+        const diff = Math.round(avgVal - targetVal);
+        const chip = Math.abs(diff) < 1 ? 'On target'
+          : diff < 0 ? `${Math.abs(diff)}g under`
+          : `${diff}g over`;
+        return `<div class="avg-cell ${outOfRange ? 'avg-over' : 'avg-ok'}"><span class="avg-label">${meta.label}</span><span class="avg-big">${fmtNum(avgVal)}</span><span class="avg-target">/ ${fmtNum(targetVal)}g goal</span><span class="avg-chip">${outOfRange ? '\u2715' : '\u2713'} ${chip}</span></div>`;
       }).join('');
 
       const remainingDaysCount = countedDates.filter(d => d > TODAY_DATE).length;
