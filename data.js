@@ -16800,9 +16800,9 @@ window.MACRO_DATA = {
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
+   "calories": 601,
+   "protein_g": 41,
+   "carbs_g": 104.6,
    "fat_g": 1,
    "meals": [
     {
@@ -16814,9 +16814,29 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g) + True Nutrition HBCD dextrin 3/4 scoop (25.5g), mixed in water",
+     "calories": 220,
+     "protein_g": 0,
+     "carbs_g": 57,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Cream of Wheat Instant Original, 1 packet (28g dry) prepared w/ 184g Fairlife fat-free milk + 14g brown sugar",
+     "calories": 214,
+     "protein_g": 13,
+     "carbs_g": 39.3,
+     "fat_g": 0,
+     "fiber_g": 1,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 4.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -22128,4 +22148,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '35be752857b5';
+window.MACRO_DATA_VERSION = 'c1a6cf3e03ee';
