@@ -517,17 +517,81 @@
   document.write('<script src="data.js?v=' + Math.floor(Date.now() / 60000) + '"><\/script>');
 </script>
 <script>
-  // Reload when the user returns after >30s away (or the page is restored from bfcache),
-  // so phones never keep showing stale data. Uses the per-minute data.js cache-bust above.
+  // Update check: poll the tiny version.json while the page is visible. When newer data exists,
+  // show a non-blocking bottom pill ("New data available - refreshing in 10s"). It auto-reloads
+  // after 10s; tapping the pill reloads immediately; "Later" cancels. The current tab/week are
+  // saved first and restored after the reload (see __saveViewState in the main script).
   (function () {
-    var hiddenAt = 0, AWAY_MS = 30000;
-    document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'hidden') { hiddenAt = Date.now(); }
-      else if (hiddenAt && Date.now() - hiddenAt > AWAY_MS) { location.reload(); }
-    });
-    window.addEventListener('pageshow', function (e) {
-      if (e.persisted) { location.reload(); }
-    });
+    var loaded = window.MACRO_DATA_VERSION;
+    if (!loaded) return;
+    var WAIT_MS = 10000, POLL_MS = 60000;
+    var banner = null, tick = null, dismissed = null, checking = false;
+
+    var css = document.createElement('style');
+    css.textContent =
+      '.upd-pill{position:fixed;left:0;right:0;margin:0 auto;width:fit-content;bottom:calc(14px + env(safe-area-inset-bottom,0px));' +
+      'z-index:1000;display:flex;align-items:stretch;max-width:calc(100% - 32px);background:var(--surface);color:var(--ink);' +
+      'border:1px solid var(--accent);border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.18);font-size:13.5px;' +
+      'opacity:0;transition:opacity .25s ease}' +
+      '.upd-pill.show{opacity:1}' +
+      '.upd-main,.upd-later{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:11px 14px;}' +
+      '.upd-main{font-weight:600;border-radius:99px 0 0 99px;text-align:left}' +
+      '.upd-main b{color:var(--accent-strong)}' +
+      '.upd-later{color:var(--accent-strong);border-left:1px solid var(--line);border-radius:0 99px 99px 0}' +
+      '.upd-main:focus-visible,.upd-later:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}' +
+      '@media (prefers-reduced-motion:reduce){.upd-pill{transition:none}}';
+    document.head.appendChild(css);
+
+    function reloadNow(v) {
+      try { if (window.__saveViewState) window.__saveViewState(); } catch (e) {}
+      try { sessionStorage.setItem('macroReloadedFor', v); } catch (e) {}
+      location.reload();
+    }
+    function hide() {
+      if (tick) { clearInterval(tick); tick = null; }
+      if (banner) { banner.remove(); banner = null; }
+    }
+    function show(v) {
+      var end = Date.now() + WAIT_MS;
+      banner = document.createElement('div');
+      banner.className = 'upd-pill';
+      banner.setAttribute('role', 'status');
+      banner.setAttribute('aria-live', 'polite');
+      var main = document.createElement('button');
+      main.type = 'button'; main.className = 'upd-main'; main.title = 'Tap to refresh now'; main.setAttribute('aria-label', 'New data available. Refresh now');
+      var later = document.createElement('button');
+      later.type = 'button'; later.className = 'upd-later'; later.textContent = 'Later';
+      banner.appendChild(main); banner.appendChild(later);
+      function label() {
+        var s = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+        main.innerHTML = '\u21bb New data available \u00b7 refreshing in <b>' + s + 's</b>';
+        return s;
+      }
+      label();
+      main.addEventListener('click', function () { reloadNow(v); });
+      later.addEventListener('click', function () { dismissed = v; hide(); });
+      document.body.appendChild(banner);
+      requestAnimationFrame(function () { if (banner) banner.classList.add('show'); });
+      tick = setInterval(function () { if (label() <= 0) { clearInterval(tick); tick = null; reloadNow(v); } }, 250);
+    }
+    function check() {
+      if (checking || banner || document.visibilityState !== 'visible') return;
+      checking = true;
+      fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) {
+          if (!j || !j.version || j.version === loaded || j.version === dismissed || banner) return;
+          var done = null;
+          try { done = sessionStorage.getItem('macroReloadedFor'); } catch (e) {}
+          if (done === j.version) return; // already reloaded for this version; don't loop on a stale CDN copy
+          show(j.version);
+        })
+        .catch(function () {})
+        .then(function () { checking = false; });
+    }
+    setInterval(check, POLL_MS);
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
   })();
 </script>
 <script>
@@ -1042,6 +1106,20 @@
     // loaded, whichever is later; waist is a second, independent block within the Weight tab
     // that hides/shows itself without touching the tab's own hidden state.
     let activeTab = 'macro';
+    // Restore tab/week/scroll saved just before an update-triggered reload (see the update
+    // checker script above). Only honored if saved within the last minute, then cleared.
+    let __restored = null;
+    try {
+      const r = JSON.parse(sessionStorage.getItem('macroRestoreState') || 'null');
+      if (r && Date.now() - r.t < 60000) __restored = r;
+      sessionStorage.removeItem('macroRestoreState');
+    } catch (e) {}
+    if (__restored && ['macro','weight','steps','strength'].includes(__restored.tab)) activeTab = __restored.tab;
+    window.__saveViewState = function(){
+      try {
+        sessionStorage.setItem('macroRestoreState', JSON.stringify({ t: Date.now(), tab: activeTab, week: viewedWeekStart, y: window.scrollY }));
+      } catch (e) {}
+    };
     function applyTab(){
       const macroBtn = document.getElementById('tabBtnMacro');
       const weightBtn = document.getElementById('tabBtnWeight');
@@ -1469,7 +1547,12 @@
       renderWeek();
     });
 
+    if (__restored && /^\d{4}-\d\d-\d\d$/.test(__restored.week || '') &&
+        __restored.week >= earliestWeekStart && __restored.week <= currentWeekStart) {
+      viewedWeekStart = __restored.week;
+    }
     renderWeek();
+    if (__restored && __restored.y > 0) requestAnimationFrame(() => window.scrollTo(0, __restored.y));
   })();
 </script>
 
