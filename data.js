@@ -18689,6 +18689,14 @@ window.MACRO_DATA = {
    "hip_in": 36.5,
    "left_bicep_in": 14.57,
    "left_thigh_in": 21.93
+  },
+  {
+   "date": "2026-12-18",
+   "neck_in": 14.88,
+   "waist_in": 31.1,
+   "hip_in": 36.3,
+   "left_bicep_in": 14.29,
+   "left_thigh_in": 22.28
   }
  ],
  "LIFTS": [
@@ -22196,4 +22204,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'e185e89c53e7';
+window.MACRO_DATA_VERSION = '0726b739521e';
