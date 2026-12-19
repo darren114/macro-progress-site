@@ -16900,10 +16900,10 @@ window.MACRO_DATA = {
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 752,
+   "protein_g": 71.5,
+   "carbs_g": 65.4,
+   "fat_g": 21,
    "meals": [
     {
      "time": "morning",
@@ -16914,9 +16914,29 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "ox9 leftovers: beef shank slices 49g, hand-pulled noodles 67g (half of 134g), beef broth 291g (416g minus wife 125g)",
+     "calories": 242,
+     "protein_g": 22.1,
+     "carbs_g": 22.4,
+     "fat_g": 7.1,
+     "fiber_g": 0.8,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Leftover Wonderful cilantro beef ~124g + basmati rice ~100g (cooked)",
+     "calories": 343,
+     "protein_g": 21.4,
+     "carbs_g": 34.7,
+     "fat_g": 12.9,
+     "fiber_g": 1.5,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 6
   }
  },
  "WEIGHT_HISTORY": [
@@ -22269,4 +22289,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '35f0ab596f2b';
+window.MACRO_DATA_VERSION = 'b3f2cd4b7cac';
