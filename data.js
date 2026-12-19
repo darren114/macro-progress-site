@@ -17009,6 +17009,11 @@ window.MACRO_DATA = {
    "date": "2026-12-11",
    "week": 30,
    "weight_lbs": 164
+  },
+  {
+   "date": "2026-12-18",
+   "week": 31,
+   "weight_lbs": 163.9
   }
  ],
  "WEIGHT_DAILY": [
@@ -22204,4 +22209,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '0726b739521e';
+window.MACRO_DATA_VERSION = '920bc8c9b572';
