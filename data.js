@@ -16800,10 +16800,10 @@ window.MACRO_DATA = {
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "calories": 2481,
-   "protein_g": 137,
-   "carbs_g": 354.6,
-   "fat_g": 57,
+   "calories": 3445,
+   "protein_g": 146.4,
+   "carbs_g": 554,
+   "fat_g": 71.8,
    "meals": [
     {
      "time": "morning",
@@ -16854,9 +16854,49 @@ window.MACRO_DATA = {
      "fat_g": 23,
      "fiber_g": 7,
      "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Corona Familiar beer, 2 bottles (12 oz each)",
+     "calories": 296,
+     "protein_g": 2.4,
+     "carbs_g": 71.6,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Red wine (Maleza Salvaje crianza), 3 glasses x 5 oz (15 oz total)",
+     "calories": 375,
+     "protein_g": 0,
+     "carbs_g": 93.8,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "evening",
+     "description": "Mini fried rolled tacos, 2 pieces + mild sauce packet",
+     "calories": 185,
+     "protein_g": 7,
+     "carbs_g": 19,
+     "fat_g": 9,
+     "fiber_g": 1.5,
+     "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Siete Grain Free Mini Buñuelos Cinnamon Crisps, 10 chips",
+     "calories": 108,
+     "protein_g": 0,
+     "carbs_g": 15,
+     "fat_g": 5.8,
+     "fiber_g": 0.8,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 19.7
+   "fiber_g": 22
   },
   "2026-12-19": {
    "date": "2026-12-19",
@@ -22229,4 +22269,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '547c4264f292';
+window.MACRO_DATA_VERSION = '35f0ab596f2b';
