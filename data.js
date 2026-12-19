@@ -16800,10 +16800,10 @@ window.MACRO_DATA = {
   },
   "2026-12-18": {
    "date": "2026-12-18",
-   "calories": 1466,
-   "protein_g": 83,
-   "carbs_g": 204.6,
-   "fat_g": 34,
+   "calories": 2481,
+   "protein_g": 137,
+   "carbs_g": 354.6,
+   "fat_g": 57,
    "meals": [
     {
      "time": "morning",
@@ -16844,9 +16844,19 @@ window.MACRO_DATA = {
      "fat_g": 33,
      "fiber_g": 8,
      "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "ox9 noodles: beef shank slices 60g, cilantro/green onion 10g, hand-pulled noodles 466g, beef broth ~595g, boiled daikon 47g, 2 chili oil wontons 52g",
+     "calories": 1015,
+     "protein_g": 54,
+     "carbs_g": 150,
+     "fat_g": 23,
+     "fiber_g": 7,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 12.7
+   "fiber_g": 19.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -22158,4 +22168,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '0e5fd386141a';
+window.MACRO_DATA_VERSION = '0967222670e0';
