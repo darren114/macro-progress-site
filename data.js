@@ -16900,10 +16900,10 @@ window.MACRO_DATA = {
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "calories": 962,
-   "protein_g": 75.5,
-   "carbs_g": 101.4,
-   "fat_g": 26,
+   "calories": 1035,
+   "protein_g": 76.5,
+   "carbs_g": 106.7,
+   "fat_g": 31.3,
    "meals": [
     {
      "time": "morning",
@@ -16944,9 +16944,19 @@ window.MACRO_DATA = {
      "fat_g": 5,
      "fiber_g": 2,
      "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Ferrero Rocher chocolate, 1 piece (12.5g)",
+     "calories": 73,
+     "protein_g": 1,
+     "carbs_g": 5.3,
+     "fat_g": 5.3,
+     "fiber_g": 0.4,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 8
+   "fiber_g": 8.4
   }
  },
  "WEIGHT_HISTORY": [
@@ -22299,4 +22309,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '2ad8d759be02';
+window.MACRO_DATA_VERSION = '932ecf629d17';
