@@ -16900,10 +16900,10 @@ window.MACRO_DATA = {
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "calories": 752,
-   "protein_g": 71.5,
-   "carbs_g": 65.4,
-   "fat_g": 21,
+   "calories": 962,
+   "protein_g": 75.5,
+   "carbs_g": 101.4,
+   "fat_g": 26,
    "meals": [
     {
      "time": "morning",
@@ -16934,9 +16934,19 @@ window.MACRO_DATA = {
      "fat_g": 12.9,
      "fiber_g": 1.5,
      "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Strawberry matcha latte with oat milk, Kizen Coffee San Mateo (~16 oz)",
+     "calories": 210,
+     "protein_g": 4,
+     "carbs_g": 36,
+     "fat_g": 5,
+     "fiber_g": 2,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 6
+   "fiber_g": 8
   }
  },
  "WEIGHT_HISTORY": [
@@ -22289,4 +22299,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'b3f2cd4b7cac';
+window.MACRO_DATA_VERSION = '2ad8d759be02';
