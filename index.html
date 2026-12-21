@@ -156,11 +156,11 @@
   }
   .cal-tile .cal-top{display:flex; align-items:baseline; justify-content:space-between; gap:8px;}
   .cal-tile .cal-label{font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--muted);}
-  .cal-tile .cal-left{font-size:13px; font-weight:700; color:var(--muted);}
+  .cal-tile .cal-left{font-size:12.5px; font-weight:700; color:var(--muted); font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;}
   .cal-tile .cal-left.over{color:var(--over);}
   .cal-tile .cal-nums{display:flex; align-items:baseline; gap:6px;}
   .cal-tile .cal-now{font-size:24px; font-weight:800; line-height:1; letter-spacing:-.02em;}
-  .cal-tile .cal-of{font-size:13px; color:var(--muted);}
+  .cal-tile .cal-of{font-size:13px; font-weight:400; color:var(--muted); font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;}
   .cal-tile .bar-track{height:6px;}
   .cal-tile.tile-untracked{border-style:dashed; opacity:.75;}
   .macro-cell{
@@ -772,9 +772,10 @@
         const rem = target - consumed;
         return `
         <div class="cal-tile">
-          <div class="cal-top"><span class="cal-label">Calories</span><span class="cal-left ${over ? 'over' : ''}">${fmtNum(Math.abs(rem))} ${over ? 'over' : 'left'}</span></div>
+          <div class="cal-top"><span class="cal-label">Calories</span></div>
           <div class="cal-nums mono"><span class="cal-now">${fmtNum(consumed)}</span><span class="cal-of">/ ${fmtNum(target)} kcal</span></div>
           <div class="bar-track"><div class="bar-fill" style="width:${pct}%; background:${over ? 'var(--over)' : meta.color};"></div></div>
+          <span class="cal-left ${over ? 'over' : ''}">${fmtNum(Math.abs(rem))} kcal ${over ? 'over' : 'left'}</span>
         </div>`;
       }
       if (untracked){
