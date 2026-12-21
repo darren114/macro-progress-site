@@ -17057,10 +17057,10 @@ window.MACRO_DATA = {
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "calories": 1467,
-   "protein_g": 118,
-   "carbs_g": 188.3,
-   "fat_g": 26,
+   "calories": 2487,
+   "protein_g": 184.9,
+   "carbs_g": 305.4,
+   "fat_g": 56.2,
    "meals": [
     {
      "time": "morning",
@@ -17091,9 +17091,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 1.5,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Spaghetti: 296g cooked Garofalo Organic spaghetti, 178g cooked Norbest 93/7 ground turkey, 189g Rao's Marinara",
+     "calories": 1020,
+     "protein_g": 66.9,
+     "carbs_g": 117.1,
+     "fat_g": 30.2,
+     "fiber_g": 6.5,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 22.2
+   "fiber_g": 28.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -22446,4 +22456,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '1de44342f21e';
+window.MACRO_DATA_VERSION = 'e937ee6610e5';
