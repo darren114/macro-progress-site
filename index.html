@@ -966,7 +966,14 @@
       }
       hitRect.addEventListener('pointermove', e => handleMove(e.clientX));
       hitRect.addEventListener('pointerdown', e => handleMove(e.clientX));
-      hitRect.addEventListener('pointerleave', handleLeave);
+      // Mouse: hide when the cursor leaves. Touch: the point stays after the finger lifts and is
+      // dismissed only by tapping somewhere off the chart (Darren, 2026-12-21).
+      hitRect.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') handleLeave(); });
+      const dismissOutside = e => {
+        if (!svg.isConnected) { document.removeEventListener('pointerdown', dismissOutside); return; }
+        if (!svg.contains(e.target)) handleLeave();
+      };
+      document.addEventListener('pointerdown', dismissOutside);
     }
 
     // Aggregates raw daily step readings into weekly averages, using the same Friday-through-
@@ -1067,8 +1074,14 @@
         const d = weeklyData[Number(hit.getAttribute('data-idx'))];
         hit.addEventListener('pointerenter', () => showTooltip(d, hit));
         hit.addEventListener('pointerdown', () => showTooltip(d, hit));
-        hit.addEventListener('pointerleave', () => { tooltip.hidden = true; });
+        hit.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') tooltip.hidden = true; });
       });
+      // Touch: keep the tooltip after the finger lifts; hide it on a tap outside the bars.
+      const dismissOutside = e => {
+        if (!svg.isConnected) { document.removeEventListener('pointerdown', dismissOutside); return; }
+        if (!e.target.closest || !e.target.closest('.step-bar-hit')) tooltip.hidden = true;
+      };
+      document.addEventListener('pointerdown', dismissOutside);
 
       if (!scrollEl.dataset.fadeWired){
         scrollEl.addEventListener('scroll', () => updateChartFade(scrollEl, fadeEl));
