@@ -22495,6 +22495,13 @@ window.MACRO_DATA = {
    "weight_lbs": 205,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-21",
+   "exercise": "Barbell Romanian Deadlift",
+   "weight_lbs": 205,
+   "reps": 10,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22504,4 +22511,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '0d1f58fd4524';
+window.MACRO_DATA_VERSION = '95f9ed478eb8';
