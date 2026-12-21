@@ -22516,6 +22516,13 @@ window.MACRO_DATA = {
    "weight_lbs": 45,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-21",
+   "exercise": "DB Bulgarian Split Squat",
+   "weight_lbs": 45,
+   "reps": 10,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22525,4 +22532,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '141de865ee10';
+window.MACRO_DATA_VERSION = 'b38bbfe9518a';
