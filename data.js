@@ -16900,10 +16900,10 @@ window.MACRO_DATA = {
   },
   "2026-12-19": {
    "date": "2026-12-19",
-   "calories": 1035,
-   "protein_g": 76.5,
-   "carbs_g": 106.7,
-   "fat_g": 31.3,
+   "calories": 3795,
+   "protein_g": 213.5,
+   "carbs_g": 341.7,
+   "fat_g": 172.8,
    "meals": [
     {
      "time": "morning",
@@ -16954,9 +16954,99 @@ window.MACRO_DATA = {
      "fat_g": 5.3,
      "fiber_g": 0.4,
      "confidence": "high"
+    },
+    {
+     "time": "dinner",
+     "description": "Peking duck wraps x4 (duck w/ skin ~20g, thin wrapper, hoisin, cucumber, scallion each)",
+     "calories": 540,
+     "protein_g": 22,
+     "carbs_g": 56,
+     "fat_g": 25,
+     "fiber_g": 1.2,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Wood ear w/ red onion, cilantro in garlic sauce",
+     "calories": 70,
+     "protein_g": 1,
+     "carbs_g": 6,
+     "fat_g": 4.5,
+     "fiber_g": 3,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Steamed scallop on glass noodles w/ garlic",
+     "calories": 120,
+     "protein_g": 7,
+     "carbs_g": 12,
+     "fat_g": 5,
+     "fiber_g": 0.5,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Beef rib meat, crispy-coated w/ sauce, ~170g across 2 photos",
+     "calories": 495,
+     "protein_g": 34,
+     "carbs_g": 9,
+     "fat_g": 36,
+     "fiber_g": 0.3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Fish fillet w/ cucumber and sauce (~120g fish)",
+     "calories": 175,
+     "protein_g": 23,
+     "carbs_g": 5,
+     "fat_g": 7,
+     "fiber_g": 0.4,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Green beans w/ eggplant (~70g)",
+     "calories": 70,
+     "protein_g": 2,
+     "carbs_g": 6,
+     "fat_g": 4.5,
+     "fiber_g": 2.5,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Spicy pan-fried chicken w/ peppers (~130g, plate + bowl)",
+     "calories": 240,
+     "protein_g": 28,
+     "carbs_g": 7,
+     "fat_g": 11,
+     "fiber_g": 1,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Fried rice (~170g) + fried soft tofu w/ scallop (~50g)",
+     "calories": 370,
+     "protein_g": 11,
+     "carbs_g": 49,
+     "fat_g": 14.5,
+     "fiber_g": 2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Dessert plate: pecan tart bite, carrot cake, mango layer cake, sponge cake, strawberry tart, fruit (partly eaten)",
+     "calories": 680,
+     "protein_g": 9,
+     "carbs_g": 85,
+     "fat_g": 34,
+     "fiber_g": 4,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 8.4
+   "fiber_g": 23.3
   }
  },
  "WEIGHT_HISTORY": [
@@ -22309,4 +22399,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '932ecf629d17';
+window.MACRO_DATA_VERSION = '76deade83901';
