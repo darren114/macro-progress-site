@@ -17050,10 +17050,10 @@ window.MACRO_DATA = {
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 1467,
+   "protein_g": 118,
+   "carbs_g": 188.3,
+   "fat_g": 26,
    "meals": [
     {
      "time": "morning",
@@ -17064,9 +17064,29 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Chipotle chicken bowl: double chicken, extra white rice (~1.5x), extra black beans (~1.5x), fresh tomato salsa, roasted chili-corn salsa, fajita veggies, romaine. No chips/guac eaten.",
+     "calories": 1040,
+     "protein_g": 87,
+     "carbs_g": 120,
+     "fat_g": 24,
+     "fiber_g": 17,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Heytea Mango Grapefruit Boom: slushie, light ice, less sugar, no coconut milk jelly",
+     "calories": 260,
+     "protein_g": 3,
+     "carbs_g": 60,
+     "fat_g": 1,
+     "fiber_g": 1.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 22.2
   }
  },
  "WEIGHT_HISTORY": [
@@ -22419,4 +22439,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '06d065c704ee';
+window.MACRO_DATA_VERSION = '61ec56895e05';
