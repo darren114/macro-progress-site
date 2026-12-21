@@ -186,6 +186,13 @@ window.MACRO_DATA = {
    "carbs_g": 375,
    "fat_g": 85,
    "calories": 3005
+  },
+  {
+   "effective_from": "2026-12-18",
+   "protein_g": 185,
+   "carbs_g": 400,
+   "fat_g": 95,
+   "calories": 3195
   }
  ],
  "DAYS": {
@@ -22439,4 +22446,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '61ec56895e05';
+window.MACRO_DATA_VERSION = 'ec2daa06270d';
