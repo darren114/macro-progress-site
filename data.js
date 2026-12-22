@@ -22609,6 +22609,14 @@ window.MACRO_DATA = {
    "weight_lbs": 20,
    "reps": 14,
    "sets": 1
+  },
+  {
+   "date": "2026-12-22",
+   "exercise": "Barbell Lying Triceps Extension",
+   "weight_lbs": 50,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22618,4 +22626,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'c06c3a7a4dde';
+window.MACRO_DATA_VERSION = '8069eb49711d';
