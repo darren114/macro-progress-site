@@ -22617,6 +22617,14 @@ window.MACRO_DATA = {
    "reps": 12,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-22",
+   "exercise": "DB Overhead Triceps Extension",
+   "weight_lbs": 50,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22626,4 +22634,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'f5bee73cb975';
+window.MACRO_DATA_VERSION = '09a455bc68c1';
