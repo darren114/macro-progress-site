@@ -22612,6 +22612,13 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-22",
+   "exercise": "DB Lateral Raise",
+   "weight_lbs": 20,
+   "reps": 14,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-22",
    "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 50,
    "reps": 12,
@@ -22634,4 +22641,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '09a455bc68c1';
+window.MACRO_DATA_VERSION = '90031731fe07';
