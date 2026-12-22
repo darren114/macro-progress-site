@@ -22612,7 +22612,7 @@ window.MACRO_DATA = {
   },
   {
    "date": "2026-12-22",
-   "exercise": "Barbell Lying Triceps Extension",
+   "exercise": "DB Overhead Triceps Extension",
    "weight_lbs": 50,
    "reps": 12,
    "sets": 1,
@@ -22626,4 +22626,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '8069eb49711d';
+window.MACRO_DATA_VERSION = 'f5bee73cb975';
