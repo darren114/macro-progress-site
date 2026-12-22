@@ -22530,6 +22530,14 @@ window.MACRO_DATA = {
    "weight_lbs": 45,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-22",
+   "exercise": "Barbell Bench Press",
+   "weight_lbs": 145,
+   "reps": 10,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22539,4 +22547,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '3df89d9b1dd3';
+window.MACRO_DATA_VERSION = '68e5d90f932c';
