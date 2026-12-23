@@ -22800,6 +22800,14 @@ window.MACRO_DATA = {
    "reps": 9,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-23",
+   "exercise": "Barbell Bent-Over Row",
+   "weight_lbs": 165,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22809,4 +22817,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'a767aee9cf62';
+window.MACRO_DATA_VERSION = '8c557163d97d';
