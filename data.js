@@ -17264,6 +17264,26 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 20.5
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "calories": 157,
+   "protein_g": 28,
+   "carbs_g": 6.3,
+   "fat_g": 1,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
+     "protein_g": 28,
+     "carbs_g": 6.3,
+     "fat_g": 1,
+     "fiber_g": 2.7,
+     "confidence": "high"
+    }
+   ],
+   "fiber_g": 2.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -22781,4 +22801,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '63bbb1861a85';
+window.MACRO_DATA_VERSION = '5dce7f6296cb';
