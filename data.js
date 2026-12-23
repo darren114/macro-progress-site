@@ -22872,6 +22872,14 @@ window.MACRO_DATA = {
    "reps": 14,
    "sets": 1,
    "rpe": 9
+  },
+  {
+   "date": "2026-12-23",
+   "exercise": "DB Rear-Delt Fly",
+   "weight_lbs": 15,
+   "reps": 15,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22881,4 +22889,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'ba3db9a7eab3';
+window.MACRO_DATA_VERSION = '3b256ade7400';
