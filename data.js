@@ -17057,10 +17057,10 @@ window.MACRO_DATA = {
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "calories": 2487,
-   "protein_g": 184.9,
-   "carbs_g": 305.4,
-   "fat_g": 56.2,
+   "calories": 2600,
+   "protein_g": 186.4,
+   "carbs_g": 318.9,
+   "fat_g": 62.2,
    "meals": [
     {
      "time": "morning",
@@ -17101,16 +17101,26 @@ window.MACRO_DATA = {
      "fat_g": 30.2,
      "fiber_g": 6.5,
      "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Loacker Quadratini Vanilla wafer cookies, 6 of 8 in serving (29g)",
+     "calories": 113,
+     "protein_g": 1.5,
+     "carbs_g": 13.5,
+     "fat_g": 6,
+     "fiber_g": 0.8,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 28.7
+   "fiber_g": 29.5
   },
   "2026-12-21": {
    "date": "2026-12-21",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 1934,
+   "protein_g": 142.4,
+   "carbs_g": 184.2,
+   "fat_g": 65.9,
    "meals": [
     {
      "time": "morning",
@@ -17121,15 +17131,45 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Spaghetti: 297g cooked Garofalo spaghetti, 263g wife's roasted tomato-feta sauce, 153g cooked Norbest 93/7 ground turkey, 115g Rao's Marinara",
+     "calories": 1228,
+     "protein_g": 69.6,
+     "carbs_g": 128.4,
+     "fat_g": 47.5,
+     "fiber_g": 8.7,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Egg whites + smoked salmon: 221g Costco liquid egg whites, 75g Kirkland smoked salmon",
+     "calories": 209,
+     "protein_g": 38.8,
+     "carbs_g": 1.5,
+     "fat_g": 4.4,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Molly Tea Velvety Matcha Supreme (medium, less ice, 100% sugar)",
+     "calories": 330,
+     "protein_g": 6,
+     "carbs_g": 46,
+     "fat_g": 13,
+     "fiber_g": 0.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 12.9
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "calories": 157,
+   "calories": 287,
    "protein_g": 28,
-   "carbs_g": 6.3,
+   "carbs_g": 39.3,
    "fat_g": 1,
    "meals": [
     {
@@ -17140,6 +17180,16 @@ window.MACRO_DATA = {
      "carbs_g": 6.3,
      "fat_g": 1,
      "fiber_g": 2.7,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g), mixed in water",
+     "calories": 130,
+     "protein_g": 0,
+     "carbs_g": 33,
+     "fat_g": 0,
+     "fiber_g": 0,
      "confidence": "high"
     }
    ],
@@ -22661,4 +22711,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'f48fbf04f28b';
+window.MACRO_DATA_VERSION = '3608d1eaf2af';
