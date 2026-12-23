@@ -22904,6 +22904,14 @@ window.MACRO_DATA = {
    "reps": 11,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-23",
+   "exercise": "DB Hammer Curl",
+   "weight_lbs": 35,
+   "reps": 9,
+   "sets": 1,
+   "rpe": 9
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22913,4 +22921,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '239eb2569afe';
+window.MACRO_DATA_VERSION = 'feb92a9811f3';
