@@ -17187,10 +17187,10 @@ window.MACRO_DATA = {
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "calories": 2245,
-   "protein_g": 139.3,
-   "carbs_g": 291.3,
-   "fat_g": 53,
+   "calories": 3085,
+   "protein_g": 214.3,
+   "carbs_g": 355.3,
+   "fat_g": 82,
    "meals": [
     {
      "time": "morning",
@@ -17251,9 +17251,19 @@ window.MACRO_DATA = {
      "fat_g": 7,
      "fiber_g": 0.6,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Homemade soup, 3 bowls: fish balls, chicken breast, Chinese sausage, napa cabbage/winter melon, mushrooms, rice balls, cilantro, green onion, broth",
+     "calories": 840,
+     "protein_g": 75,
+     "carbs_g": 64,
+     "fat_g": 29,
+     "fiber_g": 6,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 14.5
+   "fiber_g": 20.5
   }
  },
  "WEIGHT_HISTORY": [
@@ -22771,4 +22781,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '0c94c8ce2c29';
+window.MACRO_DATA_VERSION = '63bbb1861a85';
