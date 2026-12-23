@@ -22840,6 +22840,14 @@ window.MACRO_DATA = {
    "reps": 5,
    "sets": 1,
    "rpe": 10
+  },
+  {
+   "date": "2026-12-23",
+   "exercise": "DB Chest-Supported Row",
+   "weight_lbs": 45,
+   "reps": 12,
+   "sets": 1,
+   "rpe": 10
   }
  ],
  "EXCLUDED_DAYS": [
@@ -22849,4 +22857,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '2d1f4a2bf13e';
+window.MACRO_DATA_VERSION = '5ecfe21a3ee6';
