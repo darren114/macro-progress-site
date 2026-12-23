@@ -17057,10 +17057,10 @@ window.MACRO_DATA = {
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "calories": 2713,
-   "protein_g": 187.9,
-   "carbs_g": 332.4,
-   "fat_g": 68.2,
+   "calories": 2600,
+   "protein_g": 186.4,
+   "carbs_g": 318.9,
+   "fat_g": 62.2,
    "meals": [
     {
      "time": "morning",
@@ -17111,19 +17111,9 @@ window.MACRO_DATA = {
      "fat_g": 6,
      "fiber_g": 0.8,
      "confidence": "high"
-    },
-    {
-     "time": "evening",
-     "description": "Loacker Quadratini Vanilla wafer cookies, 6 of 8 in serving (29g)",
-     "calories": 113,
-     "protein_g": 1.5,
-     "carbs_g": 13.5,
-     "fat_g": 6,
-     "fiber_g": 0.8,
-     "confidence": "high"
     }
    ],
-   "fiber_g": 30.3
+   "fiber_g": 29.5
   },
   "2026-12-21": {
    "date": "2026-12-21",
@@ -22781,4 +22771,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '542718a0c9ec';
+window.MACRO_DATA_VERSION = '0c94c8ce2c29';
