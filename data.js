@@ -17057,10 +17057,10 @@ window.MACRO_DATA = {
   },
   "2026-12-20": {
    "date": "2026-12-20",
-   "calories": 2600,
-   "protein_g": 186.4,
-   "carbs_g": 318.9,
-   "fat_g": 62.2,
+   "calories": 2713,
+   "protein_g": 187.9,
+   "carbs_g": 332.4,
+   "fat_g": 68.2,
    "meals": [
     {
      "time": "morning",
@@ -17111,16 +17111,26 @@ window.MACRO_DATA = {
      "fat_g": 6,
      "fiber_g": 0.8,
      "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Loacker Quadratini Vanilla wafer cookies, 6 of 8 in serving (29g)",
+     "calories": 113,
+     "protein_g": 1.5,
+     "carbs_g": 13.5,
+     "fat_g": 6,
+     "fiber_g": 0.8,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 29.5
+   "fiber_g": 30.3
   },
   "2026-12-21": {
    "date": "2026-12-21",
-   "calories": 1934,
-   "protein_g": 142.4,
-   "carbs_g": 184.2,
-   "fat_g": 65.9,
+   "calories": 3322,
+   "protein_g": 236.2,
+   "carbs_g": 339.7,
+   "fat_g": 108,
    "meals": [
     {
      "time": "morning",
@@ -17161,16 +17171,36 @@ window.MACRO_DATA = {
      "fat_g": 13,
      "fiber_g": 0.5,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Amami Sushi dinner: 250g rice, 199g teriyaki chicken, 49g nigiri (shrimp+tuna), 23g California roll, 55g scallop roll, 93g cooked udon, 80g boiled chicken, 145g udon broth",
+     "calories": 1238,
+     "protein_g": 91.8,
+     "carbs_g": 137.5,
+     "fat_g": 34.1,
+     "fiber_g": 3.2,
+     "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Loacker Quadratini Vanilla wafer cookies, 8 cookies (29g), 1 serving",
+     "calories": 150,
+     "protein_g": 2,
+     "carbs_g": 18,
+     "fat_g": 8,
+     "fiber_g": 1,
+     "confidence": "high"
     }
    ],
-   "fiber_g": 12.9
+   "fiber_g": 17.1
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "calories": 287,
-   "protein_g": 28,
-   "carbs_g": 39.3,
-   "fat_g": 1,
+   "calories": 2245,
+   "protein_g": 139.3,
+   "carbs_g": 291.3,
+   "fat_g": 53,
    "meals": [
     {
      "time": "morning",
@@ -17191,9 +17221,49 @@ window.MACRO_DATA = {
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Spaghetti: 261g cooked Garofalo spaghetti, 164g cooked Norbest 93/7 ground turkey, 200g Rao's Marinara",
+     "calories": 939,
+     "protein_g": 61.4,
+     "carbs_g": 104.9,
+     "fat_g": 29.1,
+     "fiber_g": 6,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Sam Woo's BBQ rice rolls (cheung fun), 226g",
+     "calories": 373,
+     "protein_g": 17,
+     "carbs_g": 49.7,
+     "fat_g": 10.2,
+     "fiber_g": 0.9,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Amami chicken udon leftovers: 208g cooked udon, 41g boiled chicken, 266g udon broth, 145g boiled cabbage + seaweed",
+     "calories": 389,
+     "protein_g": 21.2,
+     "carbs_g": 63.1,
+     "fat_g": 5.7,
+     "fiber_g": 4.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Sam Woo's BBQ rice rolls (cheung fun), 156g (second helping)",
+     "calories": 257,
+     "protein_g": 11.7,
+     "carbs_g": 34.3,
+     "fat_g": 7,
+     "fiber_g": 0.6,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 2.7
+   "fiber_g": 14.5
   }
  },
  "WEIGHT_HISTORY": [
@@ -22711,4 +22781,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '3608d1eaf2af';
+window.MACRO_DATA_VERSION = '542718a0c9ec';
