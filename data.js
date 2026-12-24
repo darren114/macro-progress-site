@@ -17317,10 +17317,10 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 3834,
+   "calories": 3776,
    "protein_g": 182.2,
    "carbs_g": 403.7,
-   "fat_g": 162.4,
+   "fat_g": 155.9,
    "meals": [
     {
      "time": "morning",
@@ -17415,10 +17415,10 @@ window.MACRO_DATA = {
     {
      "time": "dinner",
      "description": "Za'atar pull-apart bread with labne, 2 helpings (~130g bread, ~30g labne)",
-     "calories": 463,
+     "calories": 405,
      "protein_g": 12.5,
      "carbs_g": 55,
-     "fat_g": 21.5,
+     "fat_g": 15,
      "fiber_g": 2.5,
      "confidence": "low"
     },
@@ -23101,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'f09e0b7e495f';
+window.MACRO_DATA_VERSION = 'b8578873d579';
