@@ -17187,10 +17187,10 @@ window.MACRO_DATA = {
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "calories": 3085,
-   "protein_g": 214.3,
-   "carbs_g": 355.3,
-   "fat_g": 82,
+   "calories": 3695,
+   "protein_g": 226.6,
+   "carbs_g": 441.3,
+   "fat_g": 108,
    "meals": [
     {
      "time": "morning",
@@ -17261,9 +17261,49 @@ window.MACRO_DATA = {
      "fat_g": 29,
      "fiber_g": 6,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Dried sweet plum (huamei), 1 plum ~8g",
+     "calories": 10,
+     "protein_g": 0.3,
+     "carbs_g": 2,
+     "fat_g": 0.2,
+     "fiber_g": 0.2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Black sesame soup (dessert), 1 bowl ~280g, lightly sweet (~5g sugar)",
+     "calories": 230,
+     "protein_g": 6,
+     "carbs_g": 20,
+     "fat_g": 15.5,
+     "fiber_g": 3.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Plain glutinous rice balls in sesame soup, 8 balls ~100g",
+     "calories": 170,
+     "protein_g": 3,
+     "carbs_g": 38,
+     "fat_g": 0.3,
+     "fiber_g": 0.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Peach ice cream, 1 scoop ~95g (1 serving)",
+     "calories": 200,
+     "protein_g": 3,
+     "carbs_g": 26,
+     "fat_g": 10,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 20.5
+   "fiber_g": 24.7
   },
   "2026-12-23": {
    "date": "2026-12-23",
@@ -22921,4 +22961,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'feb92a9811f3';
+window.MACRO_DATA_VERSION = '9e2d0d069ae0';
