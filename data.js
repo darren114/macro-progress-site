@@ -17317,10 +17317,10 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 1308,
-   "protein_g": 94.7,
-   "carbs_g": 155.2,
-   "fat_g": 31.4,
+   "calories": 3835,
+   "protein_g": 182.6,
+   "carbs_g": 306.7,
+   "fat_g": 162.4,
    "meals": [
     {
      "time": "morning",
@@ -17371,9 +17371,99 @@ window.MACRO_DATA = {
      "fat_g": 3.9,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Red wine (Saint-Joseph 2018), half bottle + 1 glass ~525 mL (~56g alcohol)",
+     "calories": 445,
+     "protein_g": 0.4,
+     "carbs_g": 14,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Arugula/frisee split pea salad with cheese, 3 helpings (~155g greens)",
+     "calories": 305,
+     "protein_g": 9,
+     "carbs_g": 15,
+     "fat_g": 23,
+     "fiber_g": 5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Crudo with avocado puree, jalapeno, cilantro, 2 bites",
+     "calories": 215,
+     "protein_g": 10,
+     "carbs_g": 5,
+     "fat_g": 17.5,
+     "fiber_g": 3.4,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Caviar on potato chip with creme fraiche, 4 chips",
+     "calories": 375,
+     "protein_g": 10,
+     "carbs_g": 16,
+     "fat_g": 30,
+     "fiber_g": 1,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Za'atar pull-apart bread with labne, 2 helpings (~130g bread, ~30g labne)",
+     "calories": 463,
+     "protein_g": 12.5,
+     "carbs_g": 55,
+     "fat_g": 21.5,
+     "fiber_g": 2.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Hanger steak, ~150g cooked, no sauce eaten",
+     "calories": 300,
+     "protein_g": 37.5,
+     "carbs_g": 0,
+     "fat_g": 16.5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Shoestring fries, ~100g eaten (130g minus ~30g left)",
+     "calories": 313,
+     "protein_g": 3.5,
+     "carbs_g": 41,
+     "fat_g": 15,
+     "fiber_g": 3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Ketchup, a few dabs ~20g",
+     "calories": 21,
+     "protein_g": 0,
+     "carbs_g": 5,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Bite of wife's salmon (no asparagus), ~20-25g with butter sauce",
+     "calories": 90,
+     "protein_g": 5,
+     "carbs_g": 0.5,
+     "fat_g": 7.5,
+     "fiber_g": 0,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 8.8
+   "fiber_g": 23.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -23011,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '262f920a43e0';
+window.MACRO_DATA_VERSION = 'd252986f75b3';
