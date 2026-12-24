@@ -17467,10 +17467,10 @@ window.MACRO_DATA = {
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "calories": 888,
-   "protein_g": 47.2,
-   "carbs_g": 157.2,
-   "fat_g": 3.1,
+   "calories": 1071,
+   "protein_g": 82.3,
+   "carbs_g": 158.8,
+   "fat_g": 6.3,
    "meals": [
     {
      "time": "morning",
@@ -17519,6 +17519,26 @@ window.MACRO_DATA = {
      "protein_g": 0,
      "carbs_g": 26,
      "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Liquid egg whites, 232g",
+     "calories": 121,
+     "protein_g": 25.3,
+     "carbs_g": 1.6,
+     "fat_g": 0.5,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Kirkland smoked salmon, 50g",
+     "calories": 62,
+     "protein_g": 9.8,
+     "carbs_g": 0,
+     "fat_g": 2.7,
      "fiber_g": 0,
      "confidence": "medium"
     }
@@ -23315,4 +23335,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '4e838899933f';
+window.MACRO_DATA_VERSION = '04ea0443834c';
