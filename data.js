@@ -17464,6 +17464,66 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 21.5
+  },
+  "2026-12-24": {
+   "date": "2026-12-24",
+   "calories": 888,
+   "protein_g": 47.2,
+   "carbs_g": 157.2,
+   "fat_g": 3.1,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Protein shake: Transparent Labs Milk Chocolate whey isolate 1 scoop (35g) + matcha 8g",
+     "calories": 157,
+     "protein_g": 28,
+     "carbs_g": 6.3,
+     "fat_g": 1,
+     "fiber_g": 2.7,
+     "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Krusteaz pancakes (Fairlife FF milk + egg whites + vanilla), 126g cooked",
+     "calories": 235,
+     "protein_g": 8.8,
+     "carbs_g": 45.5,
+     "fat_g": 1,
+     "fiber_g": 0.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Maple syrup (Lucerne), 2 tbsp on pancakes (126g serving)",
+     "calories": 110,
+     "protein_g": 0,
+     "carbs_g": 26,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Krusteaz pancakes (Fairlife FF milk + egg whites + vanilla), 148g cooked",
+     "calories": 276,
+     "protein_g": 10.4,
+     "carbs_g": 53.4,
+     "fat_g": 1.1,
+     "fiber_g": 0.6,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Maple syrup (Lucerne), 2 tbsp on pancakes (148g serving)",
+     "calories": 110,
+     "protein_g": 0,
+     "carbs_g": 26,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    }
+   ],
+   "fiber_g": 3.8
   }
  },
  "WEIGHT_HISTORY": [
@@ -23099,6 +23159,153 @@ window.MACRO_DATA = {
    "weight_lbs": 22.5,
    "reps": 15,
    "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Curl",
+   "weight_lbs": 65,
+   "reps": 12,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "DB Lateral Raise",
+   "weight_lbs": 22.5,
+   "reps": 15,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Curl",
+   "weight_lbs": 65,
+   "reps": 11,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "DB Lateral Raise",
+   "weight_lbs": 22.5,
+   "reps": 14,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Curl",
+   "weight_lbs": 65,
+   "reps": 10,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Lying Triceps Extension",
+   "weight_lbs": 80,
+   "reps": 12,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Feet-Elevated Push-Up",
+   "weight_lbs": 0,
+   "reps": 26,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Lying Triceps Extension",
+   "weight_lbs": 80,
+   "reps": 12,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Feet-Elevated Push-Up",
+   "weight_lbs": 0,
+   "reps": 19,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Lying Triceps Extension",
+   "weight_lbs": 80,
+   "reps": 11,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Feet-Elevated Push-Up",
+   "weight_lbs": 0,
+   "reps": 15,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Shrug",
+   "weight_lbs": 235,
+   "reps": 14,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Dead Bug",
+   "weight_lbs": 22.5,
+   "reps": 15,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Shrug",
+   "weight_lbs": 235,
+   "reps": 15,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Dead Bug",
+   "weight_lbs": 22.5,
+   "reps": 17,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Barbell Shrug",
+   "weight_lbs": 235,
+   "reps": 13,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Dead Bug",
+   "weight_lbs": 22.5,
+   "reps": 16,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 8,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Side Plank",
+   "weight_lbs": 0,
+   "reps": 70,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Pull-Up",
+   "weight_lbs": 0,
+   "reps": 8,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "Side Plank",
+   "weight_lbs": 0,
+   "reps": 62,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23108,4 +23315,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'bfae31c37d91';
+window.MACRO_DATA_VERSION = '4e838899933f';
