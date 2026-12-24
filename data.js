@@ -17317,10 +17317,10 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 3414,
-   "protein_g": 173.6,
-   "carbs_g": 393.7,
-   "fat_g": 123.9,
+   "calories": 3369,
+   "protein_g": 171.1,
+   "carbs_g": 393.5,
+   "fat_g": 120.2,
    "meals": [
     {
      "time": "morning",
@@ -17454,11 +17454,11 @@ window.MACRO_DATA = {
     },
     {
      "time": "dinner",
-     "description": "Bite of wife's salmon (no asparagus), ~20-25g with butter sauce",
-     "calories": 90,
-     "protein_g": 5,
-     "carbs_g": 0.5,
-     "fat_g": 7.5,
+     "description": "Bite of wife's salmon (no asparagus), ~10-12g with butter sauce",
+     "calories": 45,
+     "protein_g": 2.5,
+     "carbs_g": 0.3,
+     "fat_g": 3.8,
      "fiber_g": 0,
      "confidence": "low"
     }
@@ -23101,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '2625c02c9ef6';
+window.MACRO_DATA_VERSION = '581e43850ab1';
