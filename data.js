@@ -17317,9 +17317,9 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 3835,
-   "protein_g": 182.6,
-   "carbs_g": 306.7,
+   "calories": 3834,
+   "protein_g": 182.2,
+   "carbs_g": 403.7,
    "fat_g": 162.4,
    "meals": [
     {
@@ -17374,10 +17374,10 @@ window.MACRO_DATA = {
     },
     {
      "time": "dinner",
-     "description": "Red wine (Saint-Joseph 2018), half bottle + 1 glass ~525 mL (~56g alcohol)",
-     "calories": 445,
-     "protein_g": 0.4,
-     "carbs_g": 14,
+     "description": "Red wine (Saint-Joseph 2018), half bottle + 1 glass ~525 mL (17.75 oz)",
+     "calories": 444,
+     "protein_g": 0,
+     "carbs_g": 111,
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "medium"
@@ -23101,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'd252986f75b3';
+window.MACRO_DATA_VERSION = 'f09e0b7e495f';
