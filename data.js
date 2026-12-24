@@ -17317,10 +17317,10 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 3776,
-   "protein_g": 182.2,
-   "carbs_g": 403.7,
-   "fat_g": 155.9,
+   "calories": 3681,
+   "protein_g": 180.2,
+   "carbs_g": 399.7,
+   "fat_g": 147.9,
    "meals": [
     {
      "time": "morning",
@@ -17405,12 +17405,12 @@ window.MACRO_DATA = {
     {
      "time": "dinner",
      "description": "Caviar on potato chip with creme fraiche, 4 chips",
-     "calories": 375,
-     "protein_g": 10,
-     "carbs_g": 16,
-     "fat_g": 30,
-     "fiber_g": 1,
-     "confidence": "medium"
+     "calories": 280,
+     "protein_g": 8,
+     "carbs_g": 12,
+     "fat_g": 22,
+     "fiber_g": 0.5,
+     "confidence": "low"
     },
     {
      "time": "dinner",
@@ -17463,7 +17463,7 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 23.7
+   "fiber_g": 23.2
   }
  },
  "WEIGHT_HISTORY": [
@@ -23101,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'b8578873d579';
+window.MACRO_DATA_VERSION = 'a4cf3cf7b445';
