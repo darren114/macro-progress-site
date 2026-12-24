@@ -17187,10 +17187,10 @@ window.MACRO_DATA = {
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "calories": 3695,
-   "protein_g": 226.6,
+   "calories": 3774,
+   "protein_g": 240.7,
    "carbs_g": 441.3,
-   "fat_g": 108,
+   "fat_g": 110,
    "meals": [
     {
      "time": "morning",
@@ -17301,16 +17301,26 @@ window.MACRO_DATA = {
      "fat_g": 10,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Beef jerky (People's Choice, Original), 22g",
+     "calories": 79,
+     "protein_g": 14.1,
+     "carbs_g": 0,
+     "fat_g": 2,
+     "fiber_g": 0,
+     "confidence": "high"
     }
    ],
    "fiber_g": 24.7
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 157,
-   "protein_g": 28,
-   "carbs_g": 6.3,
-   "fat_g": 1,
+   "calories": 1308,
+   "protein_g": 94.7,
+   "carbs_g": 155.2,
+   "fat_g": 31.4,
    "meals": [
     {
      "time": "morning",
@@ -17321,9 +17331,49 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 2.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Spaghetti: 254g cooked spaghetti, 115g cooked Norbest 93/7 ground turkey, 186g Rao's Marinara",
+     "calories": 823,
+     "protein_g": 47.5,
+     "carbs_g": 101.6,
+     "fat_g": 23.6,
+     "fiber_g": 5.8,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Gatorade Thirst Quencher Powder Fruit Punch, 1 pack (35g), mixed in water",
+     "calories": 130,
+     "protein_g": 0,
+     "carbs_g": 33,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Sam Woo's BBQ rice roll (cheung fun), 65g leftover",
+     "calories": 107,
+     "protein_g": 4.9,
+     "carbs_g": 14.3,
+     "fat_g": 2.9,
+     "fiber_g": 0.3,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Kirkland smoked salmon, 73g",
+     "calories": 91,
+     "protein_g": 14.3,
+     "carbs_g": 0,
+     "fat_g": 3.9,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 2.7
+   "fiber_g": 8.8
   }
  },
  "WEIGHT_HISTORY": [
@@ -22961,4 +23011,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '9e2d0d069ae0';
+window.MACRO_DATA_VERSION = '262f920a43e0';
