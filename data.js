@@ -17317,10 +17317,10 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 3681,
-   "protein_g": 180.2,
-   "carbs_g": 399.7,
-   "fat_g": 147.9,
+   "calories": 3641,
+   "protein_g": 179.7,
+   "carbs_g": 397.7,
+   "fat_g": 144.4,
    "meals": [
     {
      "time": "morning",
@@ -17395,11 +17395,11 @@ window.MACRO_DATA = {
     {
      "time": "dinner",
      "description": "Crudo with avocado puree, jalapeno, cilantro, 2 bites",
-     "calories": 215,
-     "protein_g": 10,
-     "carbs_g": 5,
-     "fat_g": 17.5,
-     "fiber_g": 3.4,
+     "calories": 175,
+     "protein_g": 9.5,
+     "carbs_g": 3,
+     "fat_g": 14,
+     "fiber_g": 2,
      "confidence": "low"
     },
     {
@@ -17463,7 +17463,7 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 23.2
+   "fiber_g": 21.8
   }
  },
  "WEIGHT_HISTORY": [
@@ -23101,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'a4cf3cf7b445';
+window.MACRO_DATA_VERSION = '82306723b8ee';
