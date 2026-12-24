@@ -17317,10 +17317,10 @@ window.MACRO_DATA = {
   },
   "2026-12-23": {
    "date": "2026-12-23",
-   "calories": 3496,
-   "protein_g": 176.2,
-   "carbs_g": 393.2,
-   "fat_g": 131.9,
+   "calories": 3414,
+   "protein_g": 173.6,
+   "carbs_g": 393.7,
+   "fat_g": 123.9,
    "meals": [
     {
      "time": "morning",
@@ -17384,12 +17384,12 @@ window.MACRO_DATA = {
     },
     {
      "time": "dinner",
-     "description": "Arugula/frisee split pea salad with cheese, 3 helpings (~155g greens)",
-     "calories": 305,
-     "protein_g": 9,
-     "carbs_g": 15,
-     "fat_g": 23,
-     "fiber_g": 5,
+     "description": "Arugula/frisee split pea salad with cheese, 3 helpings (~100g greens)",
+     "calories": 200,
+     "protein_g": 6,
+     "carbs_g": 10,
+     "fat_g": 15,
+     "fiber_g": 3.2,
      "confidence": "low"
     },
     {
@@ -17444,12 +17444,12 @@ window.MACRO_DATA = {
     },
     {
      "time": "dinner",
-     "description": "Ketchup, a few dabs ~20g",
-     "calories": 21,
-     "protein_g": 0,
-     "carbs_g": 5,
+     "description": "Ketchup, a few dabs ~40g",
+     "calories": 44,
+     "protein_g": 0.4,
+     "carbs_g": 10.5,
      "fat_g": 0,
-     "fiber_g": 0,
+     "fiber_g": 0.2,
      "confidence": "low"
     },
     {
@@ -17463,7 +17463,7 @@ window.MACRO_DATA = {
      "confidence": "low"
     }
    ],
-   "fiber_g": 23.1
+   "fiber_g": 21.5
   }
  },
  "WEIGHT_HISTORY": [
@@ -23101,4 +23101,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '2707ce3e095a';
+window.MACRO_DATA_VERSION = '2625c02c9ef6';
