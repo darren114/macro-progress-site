@@ -23092,6 +23092,13 @@ window.MACRO_DATA = {
    "reps": 9,
    "sets": 1,
    "rpe": 9
+  },
+  {
+   "date": "2026-12-24",
+   "exercise": "DB Lateral Raise",
+   "weight_lbs": 22.5,
+   "reps": 15,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23101,4 +23108,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '581e43850ab1';
+window.MACRO_DATA_VERSION = 'bfae31c37d91';
