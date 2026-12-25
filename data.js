@@ -17467,10 +17467,10 @@ window.MACRO_DATA = {
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "calories": 2018,
-   "protein_g": 151.3,
-   "carbs_g": 279.1,
-   "fat_g": 24.9,
+   "calories": 2528,
+   "protein_g": 182.4,
+   "carbs_g": 354,
+   "fat_g": 32.7,
    "meals": [
     {
      "time": "morning",
@@ -17561,9 +17561,19 @@ window.MACRO_DATA = {
      "fat_g": 0.8,
      "fiber_g": 1.2,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Shrimp spaghetti: 104g cooked Bahia Gold shrimp, 191g cooked Garofalo spaghetti, 109g Rao's Marinara (144g minus 35g added water)",
+     "calories": 510,
+     "protein_g": 31.1,
+     "carbs_g": 74.9,
+     "fat_g": 7.8,
+     "fiber_g": 4.1,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 9.6
+   "fiber_g": 13.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -23355,4 +23365,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '75a1941246fb';
+window.MACRO_DATA_VERSION = '06b7057265cf';
