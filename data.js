@@ -23373,6 +23373,20 @@ window.MACRO_DATA = {
    "weight_lbs": 165,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-25",
+   "exercise": "Barbell Front Squat",
+   "weight_lbs": 165,
+   "reps": 10,
+   "sets": 1
+  },
+  {
+   "date": "2026-12-25",
+   "exercise": "Barbell Front Squat",
+   "weight_lbs": 165,
+   "reps": 10,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23382,4 +23396,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '1e87236ff79f';
+window.MACRO_DATA_VERSION = '7c2f3e5c557b';
