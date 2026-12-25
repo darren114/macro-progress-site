@@ -17467,10 +17467,10 @@ window.MACRO_DATA = {
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "calories": 2528,
-   "protein_g": 182.4,
-   "carbs_g": 354,
-   "fat_g": 32.7,
+   "calories": 2763,
+   "protein_g": 197.1,
+   "carbs_g": 377.4,
+   "fat_g": 41.1,
    "meals": [
     {
      "time": "morning",
@@ -17571,9 +17571,19 @@ window.MACRO_DATA = {
      "fat_g": 7.8,
      "fiber_g": 4.1,
      "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Hot chocolate: ~30g (3 tbsp) Dandelion Zorzal 70% hot chocolate mix + 1 cup (240mL) Fairlife fat-free milk",
+     "calories": 235,
+     "protein_g": 14.7,
+     "carbs_g": 23.4,
+     "fat_g": 8.4,
+     "fiber_g": 2.3,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 13.7
+   "fiber_g": 16
   }
  },
  "WEIGHT_HISTORY": [
@@ -23365,4 +23375,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '06b7057265cf';
+window.MACRO_DATA_VERSION = '65c5f95e5e37';
