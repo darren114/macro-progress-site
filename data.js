@@ -17467,10 +17467,10 @@ window.MACRO_DATA = {
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "calories": 2089,
-   "protein_g": 153.6,
-   "carbs_g": 281.7,
-   "fat_g": 30.6,
+   "calories": 1999,
+   "protein_g": 154.2,
+   "carbs_g": 272.7,
+   "fat_g": 25,
    "meals": [
     {
      "time": "morning",
@@ -17555,10 +17555,10 @@ window.MACRO_DATA = {
     {
      "time": "lunch",
      "description": "Yuanbao Jiaozi mushroom + sole fillet dumplings, 135g (4 dumplings)",
-     "calories": 216,
-     "protein_g": 10.5,
-     "carbs_g": 28,
-     "fat_g": 6.5,
+     "calories": 126,
+     "protein_g": 11.1,
+     "carbs_g": 19,
+     "fat_g": 0.9,
      "fiber_g": 1.2,
      "confidence": "low"
     }
@@ -23355,4 +23355,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '0f956b2253bf';
+window.MACRO_DATA_VERSION = '924bd0a5686e';
