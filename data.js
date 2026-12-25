@@ -17467,10 +17467,10 @@ window.MACRO_DATA = {
   },
   "2026-12-24": {
    "date": "2026-12-24",
-   "calories": 1071,
-   "protein_g": 82.3,
-   "carbs_g": 158.8,
-   "fat_g": 6.3,
+   "calories": 2089,
+   "protein_g": 153.6,
+   "carbs_g": 281.7,
+   "fat_g": 30.6,
    "meals": [
     {
      "time": "morning",
@@ -17541,9 +17541,29 @@ window.MACRO_DATA = {
      "fat_g": 2.7,
      "fiber_g": 0,
      "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Yuanbao Jiaozi house beef noodle soup: 307g hand-pulled noodles, 487g beef broth, 114g braised beef (52g slices + 62g cubes), 40g bok choy w/ herbs",
+     "calories": 802,
+     "protein_g": 60.8,
+     "carbs_g": 94.9,
+     "fat_g": 17.8,
+     "fiber_g": 4.6,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Yuanbao Jiaozi mushroom + sole fillet dumplings, 135g (4 dumplings)",
+     "calories": 216,
+     "protein_g": 10.5,
+     "carbs_g": 28,
+     "fat_g": 6.5,
+     "fiber_g": 1.2,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 3.8
+   "fiber_g": 9.6
   }
  },
  "WEIGHT_HISTORY": [
@@ -23335,4 +23355,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '04ea0443834c';
+window.MACRO_DATA_VERSION = '0f956b2253bf';
