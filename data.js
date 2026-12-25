@@ -23401,6 +23401,13 @@ window.MACRO_DATA = {
    "weight_lbs": 195,
    "reps": 17,
    "sets": 1
+  },
+  {
+   "date": "2026-12-25",
+   "exercise": "Barbell Standing Calf Raise",
+   "weight_lbs": 195,
+   "reps": 15,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23410,4 +23417,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'd4299fbc91a4';
+window.MACRO_DATA_VERSION = '4de10b9db954';
