@@ -23533,6 +23533,13 @@ window.MACRO_DATA = {
    "weight_lbs": 0,
    "reps": 25,
    "sets": 1
+  },
+  {
+   "date": "2026-12-26",
+   "exercise": "Feet-Elevated Push-Up",
+   "weight_lbs": 0,
+   "reps": 21,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23542,4 +23549,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '3a77e6dba54e';
+window.MACRO_DATA_VERSION = '70655f39de5b';
