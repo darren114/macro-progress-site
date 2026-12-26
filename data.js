@@ -23484,6 +23484,13 @@ window.MACRO_DATA = {
    "weight_lbs": 150,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-26",
+   "exercise": "Barbell Incline Press",
+   "weight_lbs": 120,
+   "reps": 10,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23493,4 +23500,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '5c1567597d42';
+window.MACRO_DATA_VERSION = '96e4e3c21779';
