@@ -23505,6 +23505,13 @@ window.MACRO_DATA = {
    "weight_lbs": 120,
    "reps": 11,
    "sets": 1
+  },
+  {
+   "date": "2026-12-26",
+   "exercise": "DB Fly",
+   "weight_lbs": 25,
+   "reps": 12,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -23514,4 +23521,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '6dc84cf5de3b';
+window.MACRO_DATA_VERSION = 'df48f350790d';
