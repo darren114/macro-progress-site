@@ -17587,10 +17587,10 @@ window.MACRO_DATA = {
   },
   "2026-12-25": {
    "date": "2026-12-25",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 439,
+   "protein_g": 33.3,
+   "carbs_g": 67.7,
+   "fat_g": 2.2,
    "meals": [
     {
      "time": "morning",
@@ -17601,9 +17601,29 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Matcha pancakes (Krusteaz mix made with water), 116g cooked",
+     "calories": 202,
+     "protein_g": 3.9,
+     "carbs_g": 44.2,
+     "fat_g": 0.9,
+     "fiber_g": 0.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Matcha pancake (Krusteaz mix made with water), 40g cooked, separate meal",
+     "calories": 70,
+     "protein_g": 1.4,
+     "carbs_g": 15.2,
+     "fat_g": 0.3,
+     "fiber_g": 0.2,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 4.4
   }
  },
  "WEIGHT_HISTORY": [
@@ -23617,4 +23637,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '48b64637c5ff';
+window.MACRO_DATA_VERSION = '1e4b2f0172a2';
