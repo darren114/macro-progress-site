@@ -19305,6 +19305,34 @@ window.MACRO_DATA = {
   {
    "date": "2026-12-10",
    "steps": 9647
+  },
+  {
+   "date": "2026-12-18",
+   "steps": 10239
+  },
+  {
+   "date": "2026-12-19",
+   "steps": 10239
+  },
+  {
+   "date": "2026-12-20",
+   "steps": 10239
+  },
+  {
+   "date": "2026-12-21",
+   "steps": 10239
+  },
+  {
+   "date": "2026-12-22",
+   "steps": 10239
+  },
+  {
+   "date": "2026-12-23",
+   "steps": 10239
+  },
+  {
+   "date": "2026-12-24",
+   "steps": 10239
   }
  ],
  "MEASUREMENTS": [
@@ -23584,4 +23612,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '3dd704669f67';
+window.MACRO_DATA_VERSION = 'd2dd0e570b90';
