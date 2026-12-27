@@ -18507,6 +18507,34 @@ window.MACRO_DATA = {
   {
    "date": "2026-12-18",
    "weight_lbs": 163.4
+  },
+  {
+   "date": "2026-12-19",
+   "weight_lbs": 164.2
+  },
+  {
+   "date": "2026-12-21",
+   "weight_lbs": 164.7
+  },
+  {
+   "date": "2026-12-22",
+   "weight_lbs": 163.1
+  },
+  {
+   "date": "2026-12-23",
+   "weight_lbs": 166
+  },
+  {
+   "date": "2026-12-24",
+   "weight_lbs": 164.7
+  },
+  {
+   "date": "2026-12-25",
+   "weight_lbs": 165.1
+  },
+  {
+   "date": "2026-12-26",
+   "weight_lbs": 164.9
   }
  ],
  "STEPS_HISTORY": [
@@ -23549,4 +23577,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '70655f39de5b';
+window.MACRO_DATA_VERSION = '006fd1e432c8';
