@@ -17857,10 +17857,10 @@ window.MACRO_DATA = {
   },
   "2026-12-27": {
    "date": "2026-12-27",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 3630,
+   "protein_g": 172,
+   "carbs_g": 419.3,
+   "fat_g": 137.5,
    "meals": [
     {
      "time": "morning",
@@ -17871,9 +17871,119 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Plane breakfast: scrambled eggs with kale, mushroom and potato (~300), bread roll (~160), fruit cup (~80), strawberry jam packet (~35)",
+     "calories": 575,
+     "protein_g": 23,
+     "carbs_g": 74,
+     "fat_g": 21,
+     "fiber_g": 5.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Plane beef stew with mashed potatoes (~150g stew + ~120g mash; no bread or fruit)",
+     "calories": 380,
+     "protein_g": 22,
+     "carbs_g": 28,
+     "fat_g": 20,
+     "fiber_g": 3,
+     "confidence": "low"
+    },
+    {
+     "time": "morning",
+     "description": "Nature Valley Crunchy Oats 'n Honey granola bar, 1 bar (21g)",
+     "calories": 100,
+     "protein_g": 2,
+     "carbs_g": 15,
+     "fat_g": 3.5,
+     "fiber_g": 1,
+     "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Munich airport (Airbraeu): roast beef with onions ~200g, gravy, fried onions, pan potatoes, side salad",
+     "calories": 780,
+     "protein_g": 51,
+     "carbs_g": 52,
+     "fat_g": 41,
+     "fiber_g": 5,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Munich airport: beef broth soup with pancake strips and semolina dumpling, a few bites (~25% of bowl)",
+     "calories": 60,
+     "protein_g": 2,
+     "carbs_g": 5,
+     "fat_g": 3,
+     "fiber_g": 0.5,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Munich airport: seeded roll (~70g) and white roll (~60g)",
+     "calories": 380,
+     "protein_g": 13,
+     "carbs_g": 63,
+     "fat_g": 7,
+     "fiber_g": 5.5,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Helles beer, 3/4 of 0.5L (~375ml)",
+     "calories": 160,
+     "protein_g": 0,
+     "carbs_g": 40,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Plane dinner to Egypt: beet hummus (~50g), chickpea salad (~80g), meat patty (~60g), grain cake (~60g); white dessert bowl not eaten",
+     "calories": 480,
+     "protein_g": 21,
+     "carbs_g": 42,
+     "fat_g": 25,
+     "fiber_g": 8,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Small cup of Sprite (~150ml, on the plane)",
+     "calories": 60,
+     "protein_g": 0,
+     "carbs_g": 16,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "evening",
+     "description": "Lindt milk chocolate, 1 mini bar (10g)",
+     "calories": 55,
+     "protein_g": 1,
+     "carbs_g": 6,
+     "fat_g": 3,
+     "fiber_g": 0.2,
+     "confidence": "high"
+    },
+    {
+     "time": "evening",
+     "description": "Chex mix, ~100g",
+     "calories": 433,
+     "protein_g": 9,
+     "carbs_g": 70,
+     "fat_g": 13,
+     "fiber_g": 4,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 36.4
   }
  },
  "WEIGHT_HISTORY": [
@@ -23887,4 +23997,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '8deca3d7054a';
+window.MACRO_DATA_VERSION = '3e16f1c396a9';
