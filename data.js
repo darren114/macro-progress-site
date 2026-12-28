@@ -17984,6 +17984,36 @@ window.MACRO_DATA = {
     }
    ],
    "fiber_g": 36.4
+  },
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "calories": 1210,
+   "protein_g": 48,
+   "carbs_g": 127,
+   "fat_g": 56,
+   "meals": [
+    {
+     "time": "morning",
+     "description": "Hotel breakfast plate: hard-boiled egg, fried egg, grilled tomato half, ~3.5 white sausages (~120g), hash brown, white beans in tomato sauce (~150g), pickled pepper/artichoke",
+     "calories": 690,
+     "protein_g": 37,
+     "carbs_g": 47,
+     "fat_g": 39,
+     "fiber_g": 9,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Hotel pancakes: 5 small pancakes (~180g) with syrup (~3 tbsp)",
+     "calories": 520,
+     "protein_g": 11,
+     "carbs_g": 80,
+     "fat_g": 17,
+     "fiber_g": 2,
+     "confidence": "low"
+    }
+   ],
+   "fiber_g": 11
   }
  },
  "WEIGHT_HISTORY": [
@@ -23997,4 +24027,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '3e16f1c396a9';
+window.MACRO_DATA_VERSION = '16bd84bcd780';
