@@ -17587,10 +17587,10 @@ window.MACRO_DATA = {
   },
   "2026-12-25": {
    "date": "2026-12-25",
-   "calories": 439,
-   "protein_g": 33.3,
-   "carbs_g": 67.7,
-   "fat_g": 2.2,
+   "calories": 3313,
+   "protein_g": 197.3,
+   "carbs_g": 334.7,
+   "fat_g": 127.2,
    "meals": [
     {
      "time": "morning",
@@ -17621,9 +17621,39 @@ window.MACRO_DATA = {
      "fat_g": 0.3,
      "fiber_g": 0.2,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Christmas dinner: 4 mini banh mi (pate both sides, cured pork/ham, pickled veg)",
+     "calories": 470,
+     "protein_g": 27,
+     "carbs_g": 50,
+     "fat_g": 18,
+     "fiber_g": 3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Christmas dinner hot pot plate 1: ~200g white rice, choy sum, boiled hot pot beef",
+     "calories": 420,
+     "protein_g": 17,
+     "carbs_g": 58,
+     "fat_g": 12,
+     "fiber_g": 2.5,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Christmas dinner hot pot: 5 plates (fish balls/tofu, fried tofu roll, sliced beef/pork, napa cabbage, greens, some rice/ramen)",
+     "calories": 1984,
+     "protein_g": 120,
+     "carbs_g": 159,
+     "fat_g": 95,
+     "fiber_g": 10,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 4.4
+   "fiber_g": 19.9
   }
  },
  "WEIGHT_HISTORY": [
@@ -23637,4 +23667,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '1e4b2f0172a2';
+window.MACRO_DATA_VERSION = '6fe25db42850';
