@@ -17697,9 +17697,9 @@ window.MACRO_DATA = {
   },
   "2026-12-26": {
    "date": "2026-12-26",
-   "calories": 3361,
+   "calories": 3386,
    "protein_g": 237.1,
-   "carbs_g": 319.5,
+   "carbs_g": 325.7,
    "fat_g": 125.4,
    "meals": [
     {
@@ -17794,10 +17794,10 @@ window.MACRO_DATA = {
     },
     {
      "time": "dinner",
-     "description": "Red wine, 1 glass x 5 oz (airport lounge)",
-     "calories": 125,
+     "description": "Red wine, 1 glass x 6 oz (airport lounge)",
+     "calories": 150,
      "protein_g": 0,
-     "carbs_g": 31.3,
+     "carbs_g": 37.5,
      "fat_g": 0,
      "fiber_g": 0,
      "confidence": "medium-low"
@@ -23887,4 +23887,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'ec2dd39dd4a0';
+window.MACRO_DATA_VERSION = '8deca3d7054a';
