@@ -17697,10 +17697,10 @@ window.MACRO_DATA = {
   },
   "2026-12-26": {
    "date": "2026-12-26",
-   "calories": 2012,
-   "protein_g": 171.4,
-   "carbs_g": 155.1,
-   "fat_g": 78.5,
+   "calories": 3361,
+   "protein_g": 237.1,
+   "carbs_g": 319.5,
+   "fat_g": 125.4,
    "meals": [
     {
      "time": "morning",
@@ -17791,9 +17791,69 @@ window.MACRO_DATA = {
      "fat_g": 5.5,
      "fiber_g": 1.5,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Red wine, 1 glass x 5 oz (airport lounge)",
+     "calories": 125,
+     "protein_g": 0,
+     "carbs_g": 31.3,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Airport lounge plate 1: ~220g basmati rice, ~110g chicken in creamy mushroom sauce, 2 bites cream penne (~20g)",
+     "calories": 491,
+     "protein_g": 22.2,
+     "carbs_g": 69.5,
+     "fat_g": 12.4,
+     "fiber_g": 1.6,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Airport lounge vegetables (green beans, peas, roasted red pepper, carrot, tapenade), ~80g",
+     "calories": 60,
+     "protein_g": 2.5,
+     "carbs_g": 7.5,
+     "fat_g": 2.5,
+     "fiber_g": 3,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Airport lounge plate 2: ~120g basmati rice, ~100g chicken in sauce, ~100g herb-baked salmon",
+     "calories": 514,
+     "protein_g": 39.7,
+     "carbs_g": 37.6,
+     "fat_g": 22.9,
+     "fiber_g": 1,
+     "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Half a thumbprint-style cookie (~12g, on the plane)",
+     "calories": 50,
+     "protein_g": 0.6,
+     "carbs_g": 6,
+     "fat_g": 2.7,
+     "fiber_g": 0.2,
+     "confidence": "low"
+    },
+    {
+     "time": "evening",
+     "description": "Chocolate caramel cookie, 1 (22.8g, on the plane)",
+     "calories": 109,
+     "protein_g": 0.7,
+     "carbs_g": 12.5,
+     "fat_g": 6.4,
+     "fiber_g": 0.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 19.2
+   "fiber_g": 25.5
   },
   "2026-12-27": {
    "date": "2026-12-27",
@@ -23827,4 +23887,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '9bda80bf5d2a';
+window.MACRO_DATA_VERSION = 'ec2dd39dd4a0';
