@@ -17587,10 +17587,10 @@ window.MACRO_DATA = {
   },
   "2026-12-25": {
    "date": "2026-12-25",
-   "calories": 3313,
-   "protein_g": 197.3,
-   "carbs_g": 334.7,
-   "fat_g": 127.2,
+   "calories": 4211,
+   "protein_g": 202.6,
+   "carbs_g": 501.8,
+   "fat_g": 150.2,
    "meals": [
     {
      "time": "morning",
@@ -17651,9 +17651,49 @@ window.MACRO_DATA = {
      "fat_g": 95,
      "fiber_g": 10,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Chocolate mousse cake: 1 slice (~110g)",
+     "calories": 380,
+     "protein_g": 5,
+     "carbs_g": 38,
+     "fat_g": 23,
+     "fiber_g": 2,
+     "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Red wine, 3 glasses x 5 oz (15 oz total)",
+     "calories": 375,
+     "protein_g": 0,
+     "carbs_g": 93.8,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "dinner",
+     "description": "Riesling white wine: 1 glass (5 oz)",
+     "calories": 125,
+     "protein_g": 0,
+     "carbs_g": 31.3,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium-low"
+    },
+    {
+     "time": "evening",
+     "description": "Decaf coffee 1 cup (8 oz) with 1 tsp sugar",
+     "calories": 18,
+     "protein_g": 0.3,
+     "carbs_g": 4,
+     "fat_g": 0,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 19.9
+   "fiber_g": 21.9
   }
  },
  "WEIGHT_HISTORY": [
@@ -23667,4 +23707,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '6fe25db42850';
+window.MACRO_DATA_VERSION = 'faf8335b53af';
