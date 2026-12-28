@@ -17697,10 +17697,10 @@ window.MACRO_DATA = {
   },
   "2026-12-26": {
    "date": "2026-12-26",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 2012,
+   "protein_g": 171.4,
+   "carbs_g": 155.1,
+   "fat_g": 78.5,
    "meals": [
     {
      "time": "morning",
@@ -17711,9 +17711,89 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Chocolate caramel cookies, 2 x 22.8g (45.6g)",
+     "calories": 219,
+     "protein_g": 1.4,
+     "carbs_g": 25.1,
+     "fat_g": 12.8,
+     "fiber_g": 0.9,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Thumbprint cookie with jam, 21g",
+     "calories": 95,
+     "protein_g": 1,
+     "carbs_g": 11.6,
+     "fat_g": 5.2,
+     "fiber_g": 0.3,
+     "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Leftover mushroom + sole fillet dumplings, 6 (~203g est.)",
+     "calories": 218,
+     "protein_g": 12.3,
+     "carbs_g": 38.1,
+     "fat_g": 1.2,
+     "fiber_g": 1.8,
+     "confidence": "low"
+    },
+    {
+     "time": "morning",
+     "description": "Egg whites 231g + Kirkland smoked salmon 116g (74.6g + 41.4g)",
+     "calories": 265,
+     "protein_g": 48,
+     "carbs_g": 1.6,
+     "fat_g": 6.7,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Starbird Mediterranean salad ingredients, ~399g (429.3g minus ~30g paper bowl, no chicken/dressing)",
+     "calories": 450,
+     "protein_g": 17,
+     "carbs_g": 52,
+     "fat_g": 22,
+     "fiber_g": 11,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Starbird grilled chicken (double chicken), 201.9g",
+     "calories": 345,
+     "protein_g": 60.6,
+     "carbs_g": 1.5,
+     "fat_g": 10.1,
+     "fiber_g": 0,
+     "confidence": "medium"
+    },
+    {
+     "time": "lunch",
+     "description": "Starbird vinaigrette dressing 35.8g (poured on salad)",
+     "calories": 143,
+     "protein_g": 0.5,
+     "carbs_g": 4,
+     "fat_g": 14,
+     "fiber_g": 0,
+     "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Starbird elote corn, half of 129g (64.5g eaten)",
+     "calories": 110,
+     "protein_g": 2.6,
+     "carbs_g": 12.9,
+     "fat_g": 5.5,
+     "fiber_g": 1.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 19.2
   }
  },
  "WEIGHT_HISTORY": [
@@ -23727,4 +23807,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '9a8ad209edcc';
+window.MACRO_DATA_VERSION = '075ba91453c2';
