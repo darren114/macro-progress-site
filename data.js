@@ -24148,6 +24148,13 @@ window.MACRO_DATA = {
    "weight_lbs": 75,
    "reps": 15,
    "sets": 1
+  },
+  {
+   "date": "2026-12-29",
+   "exercise": "Leg Press",
+   "weight_lbs": 154,
+   "reps": 10,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -24157,4 +24164,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'c0aa14d2ab4c';
+window.MACRO_DATA_VERSION = 'f9230cf2874a';
