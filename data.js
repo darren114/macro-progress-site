@@ -24211,6 +24211,13 @@ window.MACRO_DATA = {
    "weight_lbs": 73,
    "reps": 14,
    "sets": 1
+  },
+  {
+   "date": "2026-12-29",
+   "exercise": "Leg Press Calf Raise",
+   "weight_lbs": 154,
+   "reps": 15,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -24220,4 +24227,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '9648a65fe0b6';
+window.MACRO_DATA_VERSION = 'c82260ea7a2f';
