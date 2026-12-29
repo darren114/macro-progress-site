@@ -18010,10 +18010,10 @@ window.MACRO_DATA = {
   },
   "2026-12-28": {
    "date": "2026-12-28",
-   "calories": 3037,
-   "protein_g": 185,
-   "carbs_g": 298.3,
-   "fat_g": 121,
+   "calories": 4012,
+   "protein_g": 245,
+   "carbs_g": 401.3,
+   "fat_g": 157,
    "meals": [
     {
      "time": "morning",
@@ -18054,9 +18054,19 @@ window.MACRO_DATA = {
      "fat_g": 64,
      "fiber_g": 14.5,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Dinner (Egypt, Pharaohs restaurant): white basmati rice (~130g); darker orzo/bulgur-style pilaf (~100g); green bean salad with potato + half boiled egg (~120g); bone-in chicken (85g incl ~40g bone, ~45g meat); fried fish (~80g); braised beef (~75g) over vermicelli (~60g); tomato/pepper topping",
+     "calories": 975,
+     "protein_g": 60,
+     "carbs_g": 103,
+     "fat_g": 36,
+     "fiber_g": 7.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 29.2
+   "fiber_g": 36.7
   },
   "2026-12-29": {
    "date": "2026-12-29",
@@ -24090,4 +24100,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '5ae24e822459';
+window.MACRO_DATA_VERSION = '91d567a35041';
