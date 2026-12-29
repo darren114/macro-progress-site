@@ -18068,10 +18068,10 @@ window.MACRO_DATA = {
   },
   "2026-12-29": {
    "date": "2026-12-29",
-   "calories": 1298,
+   "calories": 1226,
    "protein_g": 84,
    "carbs_g": 103.3,
-   "fat_g": 57,
+   "fat_g": 49,
    "meals": [
     {
      "time": "morning",
@@ -18086,10 +18086,10 @@ window.MACRO_DATA = {
     {
      "time": "morning",
      "description": "Hotel breakfast (Egypt): 2 sunny-side-up + 1 over-easy egg; scrambled eggs (~120g); half a falafel (~25g); fried potato hash brown triangle; 2 pale sausages; potato/egg wedge; Almarai Treats strawberry yoghurt (~110g); 2 small pancakes (~72g) with 1 tbsp maple syrup",
-     "calories": 1131,
+     "calories": 1059,
      "protein_g": 56,
      "carbs_g": 95,
-     "fat_g": 56,
+     "fat_g": 48,
      "fiber_g": 4.2,
      "confidence": "low"
     }
@@ -24108,4 +24108,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'fa8af6d8fd6a';
+window.MACRO_DATA_VERSION = 'b3df9a398f99';
