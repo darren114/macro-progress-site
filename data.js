@@ -24134,6 +24134,13 @@ window.MACRO_DATA = {
    "weight_lbs": 75,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-29",
+   "exercise": "Machine Leg Curl",
+   "weight_lbs": 75,
+   "reps": 17,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -24143,4 +24150,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '2767323fe746';
+window.MACRO_DATA_VERSION = '0cdfcc47db57';
