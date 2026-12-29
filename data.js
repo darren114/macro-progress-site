@@ -24194,14 +24194,14 @@ window.MACRO_DATA = {
   {
    "date": "2026-12-29",
    "exercise": "Machine Pec Deck",
-   "weight_lbs": 33,
+   "weight_lbs": 73,
    "reps": 12,
    "sets": 1
   },
   {
    "date": "2026-12-29",
    "exercise": "Machine Pec Deck",
-   "weight_lbs": 33,
+   "weight_lbs": 73,
    "reps": 12,
    "sets": 1
   }
@@ -24213,4 +24213,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '5dfd38c5865b';
+window.MACRO_DATA_VERSION = 'e6be2bcdf302';
