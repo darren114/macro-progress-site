@@ -24113,6 +24113,13 @@ window.MACRO_DATA = {
    "weight_lbs": 141,
    "reps": 10,
    "sets": 1
+  },
+  {
+   "date": "2026-12-29",
+   "exercise": "Smith Bench Press",
+   "weight_lbs": 141,
+   "reps": 10,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -24122,4 +24129,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '37cfd7677f8c';
+window.MACRO_DATA_VERSION = '93fbe9304044';
