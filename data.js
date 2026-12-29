@@ -193,6 +193,29 @@ window.MACRO_DATA = {
    "carbs_g": 400,
    "fat_g": 90,
    "calories": 3210
+  },
+  {
+   "effective_from": "2026-12-25",
+   "protein_g": 185,
+   "carbs_g": 375,
+   "fat_g": 85,
+   "calories": 3000,
+   "untracked_macros": "carbs_g;fat_g"
+  },
+  {
+   "effective_from": "2027-01-01",
+   "protein_g": 185,
+   "carbs_g": 375,
+   "fat_g": 85,
+   "calories": 3000,
+   "untracked_macros": "carbs_g;fat_g"
+  },
+  {
+   "effective_from": "2027-01-08",
+   "protein_g": 200,
+   "carbs_g": 400,
+   "fat_g": 90,
+   "calories": 3210
   }
  ],
  "DAYS": {
@@ -24037,4 +24060,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '7bb60b2e837c';
+window.MACRO_DATA_VERSION = '77d2f28c0ce6';
