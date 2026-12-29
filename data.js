@@ -18010,10 +18010,10 @@ window.MACRO_DATA = {
   },
   "2026-12-28": {
    "date": "2026-12-28",
-   "calories": 1377,
-   "protein_g": 76,
-   "carbs_g": 135.3,
-   "fat_g": 57,
+   "calories": 3037,
+   "protein_g": 185,
+   "carbs_g": 298.3,
+   "fat_g": 121,
    "meals": [
     {
      "time": "morning",
@@ -18044,9 +18044,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Hotel lunch (Egypt): creamy lentil soup (~300ml); white rice (~80g); basmati pilaf with vermicelli+macaroni (~120g + 150g 2nd serving); bone-in chicken thigh/leg (~100g + 75g); herbed white fish (~125g); beef kofta (35g x 2); steamed broccoli/zucchini/carrot (~150g); beet salad+greens; 1 bite pita with hummus; small bowl chicken broth with vermicelli",
+     "calories": 1660,
+     "protein_g": 109,
+     "carbs_g": 163,
+     "fat_g": 64,
+     "fiber_g": 14.5,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 14.7
+   "fiber_g": 29.2
   },
   "2026-12-29": {
    "date": "2026-12-29",
@@ -24080,4 +24090,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'fb692300dc8d';
+window.MACRO_DATA_VERSION = '5ae24e822459';
