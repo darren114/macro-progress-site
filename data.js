@@ -24099,6 +24099,13 @@ window.MACRO_DATA = {
    "weight_lbs": 0,
    "reps": 21,
    "sets": 1
+  },
+  {
+   "date": "2026-12-29",
+   "exercise": "Smith Squat",
+   "weight_lbs": 141,
+   "reps": 8,
+   "sets": 1
   }
  ],
  "EXCLUDED_DAYS": [
@@ -24108,4 +24115,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'b3df9a398f99';
+window.MACRO_DATA_VERSION = '8774d8e43552';
