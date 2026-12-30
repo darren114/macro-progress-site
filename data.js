@@ -18108,10 +18108,10 @@ window.MACRO_DATA = {
   },
   "2026-12-30": {
    "date": "2026-12-30",
-   "calories": 1636,
-   "protein_g": 63.6,
-   "carbs_g": 222.3,
-   "fat_g": 54.7,
+   "calories": 3096,
+   "protein_g": 138.1,
+   "carbs_g": 404.3,
+   "fat_g": 101.2,
    "meals": [
     {
      "time": "morning",
@@ -18162,9 +18162,19 @@ window.MACRO_DATA = {
      "fat_g": 11,
      "fiber_g": 5.5,
      "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Lunch (Egypt buffet): spaghetti marinara ~150g; small chicken drumstick ~60g; chicken breast meat ~120g; rice ~200g; white beans in tomato sauce ~100g; corn soup ~200ml; dessert eaten (custard slice ~55g, ~30% of chocolate pastry, ~45% of fruit cream cake)",
+     "calories": 1460,
+     "protein_g": 74.5,
+     "carbs_g": 182,
+     "fat_g": 46.5,
+     "fiber_g": 12.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 15.8
+   "fiber_g": 28.3
   }
  },
  "WEIGHT_HISTORY": [
@@ -24304,4 +24314,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '73f716abdc1f';
+window.MACRO_DATA_VERSION = 'db5d42ab34cf';
