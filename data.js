@@ -18108,10 +18108,10 @@ window.MACRO_DATA = {
   },
   "2026-12-30": {
    "date": "2026-12-30",
-   "calories": 1057,
-   "protein_g": 47,
-   "carbs_g": 137.3,
-   "fat_g": 35,
+   "calories": 1636,
+   "protein_g": 63.6,
+   "carbs_g": 222.3,
+   "fat_g": 54.7,
    "meals": [
     {
      "time": "morning",
@@ -18132,9 +18132,39 @@ window.MACRO_DATA = {
      "fat_g": 34,
      "fiber_g": 4,
      "confidence": "medium"
+    },
+    {
+     "time": "morning",
+     "description": "Nature Valley Crunchy Oats 'n Honey granola bar (1 bar 21g)",
+     "calories": 100,
+     "protein_g": 2,
+     "carbs_g": 15,
+     "fat_g": 3.5,
+     "fiber_g": 1,
+     "confidence": "high"
+    },
+    {
+     "time": "snack",
+     "description": "Chex mix, 40g",
+     "calories": 173,
+     "protein_g": 3.6,
+     "carbs_g": 28,
+     "fat_g": 5.2,
+     "fiber_g": 1.6,
+     "confidence": "medium"
+    },
+    {
+     "time": "snack",
+     "description": "Wasabi peas with peanuts, 80g",
+     "calories": 306,
+     "protein_g": 11,
+     "carbs_g": 42,
+     "fat_g": 11,
+     "fiber_g": 5.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 7.7
+   "fiber_g": 15.8
   }
  },
  "WEIGHT_HISTORY": [
@@ -24274,4 +24304,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'cb6320759701';
+window.MACRO_DATA_VERSION = '73f716abdc1f';
