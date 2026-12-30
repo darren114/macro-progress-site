@@ -18068,10 +18068,10 @@ window.MACRO_DATA = {
   },
   "2026-12-29": {
    "date": "2026-12-29",
-   "calories": 1226,
-   "protein_g": 84,
-   "carbs_g": 103.3,
-   "fat_g": 49,
+   "calories": 2961,
+   "protein_g": 134,
+   "carbs_g": 223.3,
+   "fat_g": 132,
    "meals": [
     {
      "time": "morning",
@@ -18092,9 +18092,19 @@ window.MACRO_DATA = {
      "fat_g": 48,
      "fiber_g": 4.2,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Dinner (Egypt, bar/restaurant): 3 glasses red wine (~150ml each); battered potato wedges (~100g) with herb dip; 4 breaded fried chicken wing lollipops with BBQ dip; some nachos with beef mince and cheese (~50g chips); Lays chips 40g; peanuts 25g",
+     "calories": 1735,
+     "protein_g": 50,
+     "carbs_g": 120,
+     "fat_g": 83,
+     "fiber_g": 9,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 7.9
+   "fiber_g": 16.9
   },
   "2026-12-30": {
    "date": "2026-12-30",
@@ -24254,4 +24264,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '654563d11d89';
+window.MACRO_DATA_VERSION = '549f3f6183f8';
