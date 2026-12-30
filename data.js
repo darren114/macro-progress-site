@@ -18108,10 +18108,10 @@ window.MACRO_DATA = {
   },
   "2026-12-30": {
    "date": "2026-12-30",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 1057,
+   "protein_g": 47,
+   "carbs_g": 137.3,
+   "fat_g": 35,
    "meals": [
     {
      "time": "morning",
@@ -18122,9 +18122,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Breakfast (Egypt, packed box): Lamar apple juice 200ml box; sesame bread roll 50g with 15g sliced turkey; 2 small croissants (~40g each); 2 filled pastries, strawberry + custard (~45g each)",
+     "calories": 890,
+     "protein_g": 19,
+     "carbs_g": 129,
+     "fat_g": 34,
+     "fiber_g": 4,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 7.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -24264,4 +24274,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '549f3f6183f8';
+window.MACRO_DATA_VERSION = 'cb6320759701';
