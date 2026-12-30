@@ -18068,10 +18068,10 @@ window.MACRO_DATA = {
   },
   "2026-12-29": {
    "date": "2026-12-29",
-   "calories": 2961,
-   "protein_g": 134,
-   "carbs_g": 223.3,
-   "fat_g": 132,
+   "calories": 3681,
+   "protein_g": 206,
+   "carbs_g": 257.3,
+   "fat_g": 164.5,
    "meals": [
     {
      "time": "morning",
@@ -18102,9 +18102,19 @@ window.MACRO_DATA = {
      "fat_g": 83,
      "fiber_g": 9,
      "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Lunch (Egypt): chicken kebabs 150g; chicken shawarma 150g; rice 100g cooked",
+     "calories": 720,
+     "protein_g": 72,
+     "carbs_g": 34,
+     "fat_g": 32.5,
+     "fiber_g": 0.5,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 16.9
+   "fiber_g": 17.4
   },
   "2026-12-30": {
    "date": "2026-12-30",
@@ -24314,4 +24324,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'db5d42ab34cf';
+window.MACRO_DATA_VERSION = 'b41124eb1a58';
