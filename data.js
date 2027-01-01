@@ -18188,10 +18188,10 @@ window.MACRO_DATA = {
   },
   "2026-12-31": {
    "date": "2026-12-31",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 2107,
+   "protein_g": 149,
+   "carbs_g": 193.3,
+   "fat_g": 80,
    "meals": [
     {
      "time": "morning",
@@ -18202,9 +18202,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "lunch",
+     "description": "Lunch (Nile cruise buffet): breadstick ~12g; plate 1: roast potatoes ~230g, braised beef ~70g, grilled chicken ~90g, fish fillet in sauce ~150g, zucchini, 2 olives; marinara shell pasta (half bowl eaten, ~75g cooked pasta + ~50g sauce); chickpea soup (broth + a few chickpeas, leftover chickpeas excluded); plate 2: grilled chicken tenders ~110g + potatoes ~170g; dessert: 3 strawberries, cream-layer cake slice ~60g, orange mousse/cake ~50g, nut and pineapple tart wedge ~70g (chocolate mousse not eaten)",
+     "calories": 1940,
+     "protein_g": 121,
+     "carbs_g": 185,
+     "fat_g": 79,
+     "fiber_g": 14.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 18.2
   }
  },
  "WEIGHT_HISTORY": [
@@ -24344,4 +24354,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '5dce97c7664c';
+window.MACRO_DATA_VERSION = 'a523d106e17d';
