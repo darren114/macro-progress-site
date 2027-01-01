@@ -18228,10 +18228,10 @@ window.MACRO_DATA = {
   },
   "2027-01-01": {
    "date": "2027-01-01",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 1807,
+   "protein_g": 100,
+   "carbs_g": 129.3,
+   "fat_g": 97,
    "meals": [
     {
      "time": "morning",
@@ -18242,9 +18242,19 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Breakfast (Nile cruise buffet): Danone plain yogurt 70g; Danone Dango strawberry yogurt (70g assumed); 3 sausage pieces ~60g; 2-egg omelet with peppers ~150g; sauteed peppers/onions ~40g; ful beans ~100g; 1 slice ham; 2 strawberries; 4 falafel ~120g; half eggplant slice; hard-boiled egg (white + half yolk); 6 fries ~90g; ketchup ~25g; 2 over-easy eggs",
+     "calories": 1640,
+     "protein_g": 72,
+     "carbs_g": 121,
+     "fat_g": 96,
+     "fiber_g": 21,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 3.7
+   "fiber_g": 24.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -24384,4 +24394,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '88dc6ac0bb1d';
+window.MACRO_DATA_VERSION = '14a1dab38f92';
