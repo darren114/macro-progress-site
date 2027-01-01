@@ -18228,10 +18228,10 @@ window.MACRO_DATA = {
   },
   "2027-01-01": {
    "date": "2027-01-01",
-   "calories": 1807,
-   "protein_g": 100,
-   "carbs_g": 129.3,
-   "fat_g": 97,
+   "calories": 2857,
+   "protein_g": 187,
+   "carbs_g": 216.3,
+   "fat_g": 135.5,
    "meals": [
     {
      "time": "morning",
@@ -18252,9 +18252,19 @@ window.MACRO_DATA = {
      "fat_g": 96,
      "fiber_g": 21,
      "confidence": "low"
+    },
+    {
+     "time": "lunch",
+     "description": "Lunch (Nile cruise buffet): spaghetti marinara ~250g cooked pasta + ~60g sauce; beef kofta 35g; grilled chicken 200g; white fish 60g (grilled); rolled chicken 25g",
+     "calories": 1050,
+     "protein_g": 87,
+     "carbs_g": 87,
+     "fat_g": 38.5,
+     "fiber_g": 5,
+     "confidence": "medium"
     }
    ],
-   "fiber_g": 24.7
+   "fiber_g": 29.7
   }
  },
  "WEIGHT_HISTORY": [
@@ -24394,4 +24404,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '14a1dab38f92';
+window.MACRO_DATA_VERSION = 'b6eb56e72a5f';
