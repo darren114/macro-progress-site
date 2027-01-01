@@ -18427,6 +18427,11 @@ window.MACRO_DATA = {
    "date": "2026-12-26",
    "week": 32,
    "weight_lbs": 164.4
+  },
+  {
+   "date": "2027-01-01",
+   "week": 33,
+   "weight_lbs": 165
   }
  ],
  "WEIGHT_DAILY": [
@@ -19999,6 +20004,34 @@ window.MACRO_DATA = {
   {
    "date": "2026-12-24",
    "steps": 10239
+  },
+  {
+   "date": "2026-12-25",
+   "steps": 12474
+  },
+  {
+   "date": "2026-12-26",
+   "steps": 12474
+  },
+  {
+   "date": "2026-12-27",
+   "steps": 12474
+  },
+  {
+   "date": "2026-12-28",
+   "steps": 12474
+  },
+  {
+   "date": "2026-12-29",
+   "steps": 12474
+  },
+  {
+   "date": "2026-12-30",
+   "steps": 12474
+  },
+  {
+   "date": "2026-12-31",
+   "steps": 12474
   }
  ],
  "MEASUREMENTS": [
@@ -24412,4 +24445,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '50465ccf8f39';
+window.MACRO_DATA_VERSION = 'fa104a316de3';
