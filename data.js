@@ -18188,10 +18188,10 @@ window.MACRO_DATA = {
   },
   "2026-12-31": {
    "date": "2026-12-31",
-   "calories": 2107,
-   "protein_g": 149,
-   "carbs_g": 193.3,
-   "fat_g": 80,
+   "calories": 3742,
+   "protein_g": 236,
+   "carbs_g": 356.3,
+   "fat_g": 149,
    "meals": [
     {
      "time": "morning",
@@ -18212,9 +18212,19 @@ window.MACRO_DATA = {
      "fat_g": 79,
      "fiber_g": 14.5,
      "confidence": "low"
+    },
+    {
+     "time": "dinner",
+     "description": "Dinner (Nile cruise buffet): oxtail soup 2 small bowls (~400ml, lean); chicken Parmesan fillet ~120g; veal ~80g with bulgur stuffing ~50g; 1 calamari ring + tartar; 2 ravioli squares; half potato croquette; beets ~50g; rice pilaf ~90g; crab meat ~40g; dessert: fruit slice, cream and strawberry cup, cream-filled sponge roll, red velvet slice, 1 strawberry (chocolate dessert and strawberry cream dessert not eaten)",
+     "calories": 1635,
+     "protein_g": 87,
+     "carbs_g": 163,
+     "fat_g": 69,
+     "fiber_g": 10,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 18.2
+   "fiber_g": 28.2
   }
  },
  "WEIGHT_HISTORY": [
@@ -24354,4 +24364,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = 'a523d106e17d';
+window.MACRO_DATA_VERSION = '7aabf97e033a';
