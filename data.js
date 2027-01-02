@@ -18228,10 +18228,10 @@ window.MACRO_DATA = {
   },
   "2027-01-01": {
    "date": "2027-01-01",
-   "calories": 2857,
-   "protein_g": 187,
-   "carbs_g": 216.3,
-   "fat_g": 135.5,
+   "calories": 3927,
+   "protein_g": 232,
+   "carbs_g": 311.8,
+   "fat_g": 191.5,
    "meals": [
     {
      "time": "morning",
@@ -18262,9 +18262,19 @@ window.MACRO_DATA = {
      "fat_g": 38.5,
      "fiber_g": 5,
      "confidence": "medium"
+    },
+    {
+     "time": "dinner",
+     "description": "Dinner (McDonald's Egypt), half of each: McTasty; McRoyale; small chicken sandwich (110 EGP, assumed Chicken MACDO); medium fries + light ketchup; 6-piece McNuggets + light sweet and sour sauce",
+     "calories": 1070,
+     "protein_g": 45,
+     "carbs_g": 95.5,
+     "fat_g": 56,
+     "fiber_g": 4.5,
+     "confidence": "low"
     }
    ],
-   "fiber_g": 29.7
+   "fiber_g": 34.2
   },
   "2027-01-02": {
    "date": "2027-01-02",
@@ -24465,4 +24475,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '7923480a8eda';
+window.MACRO_DATA_VERSION = '183be6a557b4';
