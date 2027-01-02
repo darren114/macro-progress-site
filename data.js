@@ -18278,10 +18278,10 @@ window.MACRO_DATA = {
   },
   "2027-01-02": {
    "date": "2027-01-02",
-   "calories": 167,
-   "protein_g": 28,
-   "carbs_g": 8.3,
-   "fat_g": 1,
+   "calories": 387,
+   "protein_g": 44.5,
+   "carbs_g": 17.6,
+   "fat_g": 13.7,
    "meals": [
     {
      "time": "morning",
@@ -18292,6 +18292,16 @@ window.MACRO_DATA = {
      "fat_g": 1,
      "fiber_g": 3.7,
      "confidence": "high"
+    },
+    {
+     "time": "morning",
+     "description": "Danone plain yogurt x2 (70g each, 140g) + 2 hard-boiled medium eggs",
+     "calories": 220,
+     "protein_g": 16.5,
+     "carbs_g": 9.3,
+     "fat_g": 12.7,
+     "fiber_g": 0,
+     "confidence": "medium"
     }
    ],
    "fiber_g": 3.7
@@ -24475,4 +24485,4 @@ window.MACRO_DATA = {
   }
  ]
 };
-window.MACRO_DATA_VERSION = '183be6a557b4';
+window.MACRO_DATA_VERSION = 'fccae687c563';
